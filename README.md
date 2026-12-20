@@ -884,6 +884,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [ZZZZzzzzac/DaggerHeart_Character](https://github.com/ZZZZzzzzac/DaggerHeart_Character) | — | confirmed | — |  |
 | [ZZZZzzzzac/DaggerHeart_Homebrew](https://github.com/ZZZZzzzzac/DaggerHeart_Homebrew) | — | confirmed | — |  |
 | [ZZZZzzzzac/numfi](https://github.com/ZZZZzzzzac/numfi) | — | confirmed | — |  |
+| [DieJiJi/license-switch](https://github.com/DieJiJi/license-switch) | — | confirmed | Python | One-command MIT ↔ MITNC switch with safety checkup: contributor/fork detection, traffic-light batch mode, snapshot undo |
 
 ## Methodology
 
