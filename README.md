@@ -71,6 +71,8 @@ Detail table: the 24 most-starred adopters with retrieved star counts, plus netd
 
 No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 December 2026 (GitHub name search: 0; web search: no adopter list). Related, credited, and not counted as adopters: [nentor/noco-licenses](https://github.com/nentor/noco-licenses) (sibling no-clause license templates) and the license's own adoption guide in [the-shop/mitnc](https://github.com/the-shop/mitnc). If a curated adopter list appears, it will be linked here.
 
+A related but distinct family, also not counted as adopters: the [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses (not OSI/FSF-approved; no SPDX License List identifiers) with copyleft or attribution terms: PerryLink GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, and BYNC-1.0. Full `LicenseRef-PerryLink-*` identifiers and repository URLs are in the index.
+
 ## Full index (807 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
