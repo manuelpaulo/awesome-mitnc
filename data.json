@@ -35,11 +35,11 @@
   {
    "repo": "first-fluke/oh-my-agent",
    "url": "https://github.com/first-fluke/oh-my-agent",
-   "stars": 1520,
+   "stars": 1526,
    "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
    "language": "TypeScript",
    "evidence_class": "confirmed",
-   "evidence": ".claude-plugin/directory/LICENSE",
+   "evidence": "LICENSE",
    "category": "AI & agents",
    "created_at": "2026-01-30"
   },
@@ -79,12 +79,12 @@
   {
    "repo": "first-fluke/fullstack-starter",
    "url": "https://github.com/first-fluke/fullstack-starter",
-   "stars": 234,
+   "stars": 235,
    "description": "Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, and mise",
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Creative & media",
+   "category": "Dev tools & libraries",
    "created_at": "2026-01-07"
   },
   {
@@ -238,7 +238,7 @@
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Other / uncategorised",
+   "category": "Dev tools & libraries",
    "created_at": "2023-01-15"
   },
   {
@@ -465,11 +465,11 @@
    "repo": "gracefullight/modu-da-ai",
    "url": "https://github.com/gracefullight/modu-da-ai",
    "stars": 5,
-   "description": "모두다아이(모두다AI) · '모두의 AI' 이음큐브·에이닷올·톡톡박사에 한 번에 질문하고 답변을 나란히 비교하는 Chrome 확장",
+   "description": "Chrome extension to ask Korea's three free AI services (EeumCube, A.ll, Dr. TalkTalk) at once and compare answers side by side",
    "language": "TypeScript",
    "evidence_class": "confirmed",
    "evidence": "LICENSE",
-   "category": "Other / uncategorised",
+   "category": "AI & agents",
    "created_at": "2026-12-15"
   },
   {
