@@ -884,6 +884,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [ZZZZzzzzac/DaggerHeart_Character](https://github.com/ZZZZzzzzac/DaggerHeart_Character) | — | confirmed | — |  |
 | [ZZZZzzzzac/DaggerHeart_Homebrew](https://github.com/ZZZZzzzzac/DaggerHeart_Homebrew) | — | confirmed | — |  |
 | [ZZZZzzzzac/numfi](https://github.com/ZZZZzzzzac/numfi) | — | confirmed | — |  |
+| [everest-an/mdhub](https://github.com/everest-an/mdhub) | 0 | confirmed | HTML | AI knowledge base for teams without GitHub: automatic versions, review & publish, cited AI answers, PDF/Office import-export; live product at app.mdhub.md/workspace/. |
 
 ## Methodology
 
