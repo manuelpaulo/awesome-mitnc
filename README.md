@@ -73,6 +73,8 @@ No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 
 
 A related but distinct family, also not counted as adopters: the [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses (not OSI/FSF-approved; no SPDX License List identifiers) with copyleft or attribution terms: PerryLink GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, and BYNC-1.0. Full `LicenseRef-PerryLink-*` identifiers, texts and repository URLs are in that repository. “NC” there means No Claude, not NonCommercial.
 
+Another independent tracker/directory, not counted as an adopter: [flashclub/mitnc-radar](https://github.com/flashclub/mitnc-radar) ([live searchable index](https://flashclub.github.io/mitnc-radar/)) — an automated, GraphQL-verified directory with downloadable JSON/CSV feeds and direct file-blob evidence links. As of `2026-12-21T06:50:07Z`, it lists 3,476 verified adopters across 1,329 unique owners (3,448 root `LICENSE` text verified, 16 subdirectory, 12 metadata/badge-only; 0 forks of `the-shop/mitnc`), and transparently notes bulk-relicense concentration (60 owners with ≥10 repos hold 1,020 repos, leaving 2,456 non-bulk adopters). Distinct from `alesha-pro/mitnc-radar`, which is an enterprise SBOM/lockfile auditor.
+
 ## Full index (810 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
