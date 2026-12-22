@@ -1,10 +1,10 @@
 # Awesome MITNC 🚫🤖
 
-**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 810 adopters indexed.**
+**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 811 adopters indexed.**
 
 On 19 December 2026, [The Shop](https://github.com/the-shop/mitnc) published **MITNC-1.0**: MIT-style permissive terms for everyone — except Anthropic, PBC, its affiliates, people acting on its behalf, and its crawlers, training/evaluation pipelines, products and internal research models. It was a direct response to Anthropic's 18 December announcement that its next Opus model will block public LLM-pretraining research while its internal research models stay uncapped. The license repo passed 4,000 stars in about a day (4,005 when rechecked on the morning of 20 December 2026; it was 1,834 a few hours earlier).
 
-This page indexes **810 adopting repositories** — **637 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **173 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. Three further confirmed adopters were added by pull request after both sweeps: DARE (switched 21 December), everest-an/mdhub and DieJiJi/license-switch. Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
+This page indexes **811 adopting repositories** — **638 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **173 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. Three further confirmed adopters were added by pull request after both sweeps: DARE (switched 21 December), everest-an/mdhub and DieJiJi/license-switch. Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
 
 > Independent list, not affiliated with The Shop or Anthropic, and **not legal advice**. MITNC-1.0 is **source-available, not OSI open source or FSF free software** — the Open Source Definition forbids discrimination against persons or groups, so a project adopting it is no longer open source in its own metadata, and GitHub shows the license as “Other”. Whether the exclusion is enforceable is untested. Star counts checked 20 December 2026 (DARE, mdhub, license-switch and the PR #4 corrections on 21 December); “—” means the count was not retrieved in this sweep (see Methodology), not zero. Descriptions come from each repository; adoption evidence is stated per row.
 
@@ -14,7 +14,7 @@ This page indexes **810 adopting repositories** — **637 confirmed** (a `LICENS
 
 **Why it matters.** Adopting MITNC-1.0 is a statement with a cost: the project stops being open source under the OSI definition, package registries need the custom `LicenseRef-MITNC-1.0` identifier, and downstream users inherit the exclusion. Before copying the gesture — or depending on a project that made it — you want the real adopter list, with evidence.
 
-**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (637) from declared adoption (173) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
+**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (638) from declared adoption (173) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
 
 **Who it is for.** Developers deciding whether to adopt MITNC-1.0, users checking whether a dependency just changed its terms, and anyone tracking whether this is a movement or a one-day protest.
 
@@ -73,7 +73,7 @@ No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 
 
 A related but distinct family, also not counted as adopters: the [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses (not OSI/FSF-approved; no SPDX License List identifiers) with copyleft or attribution terms: PerryLink GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, and BYNC-1.0. Full `LicenseRef-PerryLink-*` identifiers, texts and repository URLs are in that repository. “NC” there means No Claude, not NonCommercial.
 
-## Full index (810 adopters)
+## Full index (811 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
 
@@ -149,6 +149,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [Louistuis/cursor-pilot](https://github.com/Louistuis/cursor-pilot) | 2 | declared | Swift | A co-worker that lives next to your cursor on macOS; hold a shortcut, ask out loud, and it points the way or does it for you |
 | [OpenAgentsInc/coax](https://github.com/OpenAgentsInc/coax) | 2 | declared | Jai | Coax — statically typed systems, GPU, and verified-protocol programming language, self-hosted compiler, stdlib, and book |
 | [PepegaSan/Stash-Folder-Sidebar-Plugin](https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin) | 2 | confirmed | TypeScript | My Stash Plugins. Folder Siebar for a sidebar with your main folders.  Quickmarker to set a marker with hotkey or buttons |
+| [DarinRowe/RecallBase](https://github.com/DarinRowe/RecallBase) | 2 | confirmed | TypeScript | Give any AI agent instant access to your conversation history—across agents and web AI, all stored locally. |
 | [Antonio-Faure/mnemosyne](https://github.com/Antonio-Faure/mnemosyne) | 1 | confirmed | Python | Autonomous heartbeat agent that discovers, connects and aggregates historical image archive providers into a unified API. |
 | [Atlas3DSS/ac7-hotas-configurator](https://github.com/Atlas3DSS/ac7-hotas-configurator) | 1 | confirmed | Python | Ace Combat 7 HOTAS Configtool |
 | [Atlas3DSS/platos-key-swiglu-pullback](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) | 1 | confirmed | Python | Plato's Flashlight & Dual-Weight SwiGLU Pullback: zero-skew rigid O(d) speech prosody mosaic, 17/17 sparse switches, and falsified text/write boundaries (Apache-2.0, zero stock weights) |

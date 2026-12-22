@@ -3,8 +3,8 @@
  "license": "MITNC-1.0",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 810,
-  "confirmed_license_file": 637,
+  "adopters_indexed": 811,
+  "confirmed_license_file": 638,
   "declared": 173,
   "mention_only_excluded": 149,
   "detail": 25
@@ -779,6 +779,17 @@
    "evidence": "LICENSE",
    "category": "Other / uncategorised",
    "created_at": "2026-05-18"
+  },
+  {
+   "repo": "DarinRowe/RecallBase",
+   "url": "https://github.com/DarinRowe/RecallBase",
+   "stars": 2,
+   "description": "Give any AI agent instant access to your conversation history—across agents and web AI, all stored locally.",
+   "language": "TypeScript",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-06-28"
   },
   {
    "repo": "Antonio-Faure/mnemosyne",
