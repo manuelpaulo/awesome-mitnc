@@ -1,10 +1,10 @@
 # Awesome MITNC 🚫🤖
 
-**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 2,670 adopters indexed.**
+**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 2,671 adopters indexed.**
 
 On 19 December 2026, [The Shop](https://github.com/the-shop/mitnc) published **MITNC-1.0**: MIT-style permissive terms for everyone — except Anthropic, PBC, its affiliates, people acting on its behalf, and its crawlers, training/evaluation pipelines, products and internal research models. It was a direct response to Anthropic's 18 December announcement that its next Opus model will block public LLM-pretraining research while its internal research models stay uncapped. The license repo passed 4,000 stars in about a day (4,005 when rechecked on the morning of 20 December 2026; it was 1,834 a few hours earlier).
 
-This page indexes **2,670 adopting repositories** — **1,585 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **1,085 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. Further confirmed adopters were added by pull request after both sweeps, and a third sweep on 22 December 2026 added 1,855 more repositories found beyond the first code-search caps (see Methodology — this remains a documented floor, not a registry total). Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
+This page indexes **2,671 adopting repositories** — **1,586 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **1,085 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. Further confirmed adopters were added by pull request after both sweeps, and a third sweep on 22 December 2026 added 1,855 more repositories found beyond the first code-search caps (see Methodology — this remains a documented floor, not a registry total). Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
 
 > Independent list, not affiliated with The Shop or Anthropic, and **not legal advice**. MITNC-1.0 is **source-available, not OSI open source or FSF free software** — the Open Source Definition forbids discrimination against persons or groups, so a project adopting it is no longer open source in its own metadata, and GitHub shows the license as “Other”. Whether the exclusion is enforceable is untested. Star counts checked 20 December 2026 (DARE, mdhub, license-switch, EAI-Lab and the PR #4 corrections on 21 December); “—” means the count was not retrieved in this sweep (see Methodology), not zero. Descriptions come from each repository; adoption evidence is stated per row.
 
@@ -14,7 +14,7 @@ This page indexes **2,670 adopting repositories** — **1,585 confirmed** (a `LI
 
 **Why it matters.** Adopting MITNC-1.0 is a statement with a cost: the project stops being open source under the OSI definition, package registries need the custom `LicenseRef-MITNC-1.0` identifier, and downstream users inherit the exclusion. Before copying the gesture — or depending on a project that made it — you want the real adopter list, with evidence.
 
-**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (1,585) from declared adoption (1,085) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
+**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (1,586) from declared adoption (1,085) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
 
 **Who it is for.** Developers deciding whether to adopt MITNC-1.0, users checking whether a dependency just changed its terms, and anyone tracking whether this is a movement or a one-day protest.
 
@@ -63,8 +63,8 @@ Detail table: the 24 most-starred adopters with retrieved star counts, plus netd
 
 ## The shape of adoption
 
-- **2,670 adopters across 1,178 accounts.** The long tail is bulk relicensing: the most prolific accounts are Aitherium (69), rayhanadev (61), Atlas3DSS (41), newjordan (37), long2ice (30), jamesarslan (20), nagisanzenin (19), lemonhall (18). One account relicensing its whole portfolio is a statement, not 61 independent decisions — read the total with that in mind.
-- **Confirmed vs declared:** 1,585 repositories carry the MITNC-1.0 text in a `LICENSE` file; 1,085 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read; a README claim can lag or lead the actual `LICENSE`.
+- **2,671 adopters across 1,179 accounts.** The long tail is bulk relicensing: the most prolific accounts are Aitherium (69), rayhanadev (61), Atlas3DSS (41), newjordan (37), long2ice (30), jamesarslan (20), nagisanzenin (19), lemonhall (18). One account relicensing its whole portfolio is a statement, not 61 independent decisions — read the total with that in mind.
+- **Confirmed vs declared:** 1,586 repositories carry the MITNC-1.0 text in a `LICENSE` file; 1,085 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read; a README claim can lag or lead the actual `LICENSE`.
 - **Mentions are not adoption:** 149 further repositories in the first sweep mention MITNC-1.0 only in news digests, blogs, feeds or changelogs. They are excluded above and listed nowhere as adopters; the second sweep did not reclassify mentions, so that figure is a floor, not a current total.
 - **What adoption costs:** OSI open-source status, a recognised SPDX identifier (use `LicenseRef-MITNC-1.0`), and clean downstream licensing. What it buys is a public, in-repo statement; enforcement against crawlers/training pipelines is untested, and `robots.txt` does not govern GitHub-hosted repositories.
 
@@ -78,7 +78,7 @@ Another independent tracker/directory, not counted as an adopter: [flashclub/mit
 
 [UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) keeps the original MITNC-1.0 alongside [14 independent drafts](https://github.com/UnknownUser03393/NC-Licenses/tree/main/licenses). All preserve §2(c), which lets independent users choose their tools without granting Anthropic rights to the work. The [English](https://github.com/UnknownUser03393/NC-Licenses#readme) and [Chinese](https://github.com/UnknownUser03393/NC-Licenses/blob/main/README.zh-CN.md) guides compare when to provide source code and whether adaptations such as translations may be shared. This family is excluded from the adopter count.
 
-## Full index (2,670 adopters)
+## Full index (2,671 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
 
@@ -649,6 +649,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [HayesYu/go_kratos_review_task](https://github.com/HayesYu/go_kratos_review_task) | 4 | declared | Go | — |
 | [HayesYu/review_apis](https://github.com/HayesYu/review_apis) | 4 | declared | — | — |
 | [Hellisotherpeople/debate2vec](https://github.com/Hellisotherpeople/debate2vec) | 4 | declared | Python | Word-vectors created from a large corpus of competative debate evidence |
+| [HLY-0601/mnemo-sonnet-agent](https://github.com/HLY-0601/mnemo-sonnet-agent) | 4 | confirmed | Python | 记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环 |
 | [hutaoshusband/ida-rpc-ida9.5](https://github.com/hutaoshusband/ida-rpc-ida9.5) | 4 | confirmed | C++ | always to the latest version updated ida rpc |
 | [Ikaroshu/pyCEvNS](https://github.com/Ikaroshu/pyCEvNS) | 4 | declared | Python | python package for CEvNS |
 | [ipanalytics/AI-Crawler-Blocklist](https://github.com/ipanalytics/AI-Crawler-Blocklist) | 4 | declared | Python | AI crawler blocklists and deployment-ready firewall snippets built from official operator-published sources: verified IP ranges, user-agent rules, robots.txt controls and watch lists, separated by enforcement level. |

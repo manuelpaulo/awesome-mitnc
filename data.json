@@ -3,8 +3,8 @@
  "license": "MITNC-1.0",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 2670,
-  "confirmed_license_file": 1585,
+  "adopters_indexed": 2671,
+  "confirmed_license_file": 1586,
   "declared": 1085,
   "mention_only_excluded": 149,
   "detail": 25
@@ -6224,6 +6224,17 @@
    "evidence": "pyproject.toml",
    "category": "Other / uncategorised",
    "created_at": "2019-10-15"
+  },
+  {
+   "repo": "HLY-0601/mnemo-sonnet-agent",
+   "url": "https://github.com/HLY-0601/mnemo-sonnet-agent",
+   "stars": 4,
+   "description": "记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环",
+   "language": "Python",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-10-25"
   },
   {
    "repo": "hutaoshusband/ida-rpc-ida9.5",
