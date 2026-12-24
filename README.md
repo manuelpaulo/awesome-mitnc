@@ -78,6 +78,8 @@ Another independent tracker/directory, not counted as an adopter: [flashclub/mit
 
 [UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) keeps the original MITNC-1.0 alongside [14 independent drafts](https://github.com/UnknownUser03393/NC-Licenses/tree/main/licenses). All preserve §2(c), which lets independent users choose their tools without granting Anthropic rights to the work. The [English](https://github.com/UnknownUser03393/NC-Licenses#readme) and [Chinese](https://github.com/UnknownUser03393/NC-Licenses/blob/main/README.zh-CN.md) guides compare when to provide source code and whether adaptations such as translations may be shared. This family is excluded from the adopter count.
 
+[Anyone But Anthropic](https://github.com/anyone-but-anthropic) publishes a [guide to MITNC-1.0 and training opt-outs](https://github.com/anyone-but-anthropic/anyone-but-anthropic) that explains which copies of a project a site’s `robots.txt` can cover. Its [agent skill and Python CLI](https://github.com/anyone-but-anthropic/skills) help maintainers audit crawler rules and licensing.
+
 ## Full index (2,670 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
