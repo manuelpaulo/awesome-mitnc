@@ -2,10 +2,10 @@
 """Refresh/check the awesome-mitnc index.
 
 Adoption evidence lives in code search, which needs authentication:
+  gh search code 'MITNC-1.1 filename:LICENSE' --limit 1000
   gh search code 'MITNC-1.0 filename:LICENSE' --limit 1000
-  gh search code 'LicenseRef-MITNC-1.0' --limit 1000
-  gh search code '"MIT + NO CLAUDE"' --limit 1000
-Classify: LICENSE* file containing MITNC-1.0 = confirmed; README/manifest/
+  gh search code 'LicenseRef-MITNC-1.1' --limit 1000
+Classify: LICENSE* file containing MITNC text = confirmed (record license_version); README/manifest/
 description = declared; news/blog/feed/changelog only = mention (exclude).
 This script validates data.json counts and, with --check-images, that every
 <img> in README.md (including srcset) loads as an image.
