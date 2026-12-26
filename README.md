@@ -1,10 +1,10 @@
 # Awesome MITNC 🚫🤖
 
-**Every project that adopted MITNC — MIT + No Capture (MITNC-1.1) and the original MIT + NO CLAUDE (MITNC-1.0) — indexed and compared in one place: 2,750 adopters indexed.**
+**Every project that adopted MITNC — MIT + No Capture (MITNC-1.1) and the original MIT + NO CLAUDE (MITNC-1.0) — indexed and compared in one place: 3,080 adopters indexed.**
 
 On 19 December 2026, [The Shop](https://github.com/the-shop/mitnc) published **MITNC-1.0**: MIT-style permissive terms for everyone except one named AI company, in response to that company restricting public LLM-pretraining research while its internal models stayed uncapped. On **24 December 2026** it published **MITNC-1.1, “MIT + No Capture”**: no company or product is named. NC means No Capture, not NonCommercial — commercial use, forks and resale stay free for everyone who is not an Excluded Party. Exclusion is now conduct-based: a lab that trains on public knowledge and then (i) blocks or degrades lawful public research while its internal model stays unrestricted, or (ii) VIP-gates frontier models to a hand-picked few, loses the license; stop the conduct, and 30 days of verifiable cure restore prospective rights. Safe harbors cover open weights, narrow safety safeguards, law, limited red-team windows and published pricing/quotas. The 1.0 text is frozen at `versions/MITNC-1.0/LICENSE`; copies already released under 1.0 stay under 1.0, and upgrading needs the copyright holder's (or every contributor's) consent. The license repo stood at 24,212 stars when rechecked on 25 December 2026.
 
-This page indexes **2,750 adopting repositories** — **1,669 confirmed** (license text in a `LICENSE` file) and **1,081 declared** (README, package metadata or description) — and compares **25 in detail**. By version: **83 confirmed MITNC-1.1 adopters** found in the 25 December sweep (79 new to this index, 4 upgrades from 1.0; biggest: extesy/hoverzoom, 2,104★) and **2,667 indexed under MITNC-1.0**. The 1.0 population is still far larger in raw code search (4,544 `LICENSE` files containing MITNC-1.0 vs 86 for MITNC-1.1 on 25 December) — most adopters have not upgraded, and this index does not pretend otherwise. Sweeps: 400 found in the small hours of 20 December, 807 that morning, 2,670 on 22 December, and the 1.1 sweep plus pull requests #12–#14 on 25 December (see Methodology — a documented floor, not a registry total). Mention-only repositories (149 in the first sweep) are excluded.
+This page indexes **3,080 adopting repositories** — **1,865 confirmed** (license text in a `LICENSE` file) and **1,215 declared** (README, package metadata or description) — and compares **25 in detail**. By version: **83 confirmed MITNC-1.1 adopters** (plus 2 declared; biggest: extesy/hoverzoom, 2,104★) and **2,995 indexed under MITNC-1.0**. The 1.0 population is still far larger in raw code search (4,544 `LICENSE` files containing MITNC-1.0 vs 86 for MITNC-1.1 on 25 December) — most adopters have not upgraded, and this index does not pretend otherwise. Sweeps: 400 found in the small hours of 20 December, 807 that morning, 2,670 on 22 December, and the 1.1 sweep plus pull requests #12–#14 on 25 December (see Methodology — a documented floor, not a registry total). Mention-only repositories (149 in the first sweep) are excluded.
 
 > Independent list, not affiliated with The Shop, and **not legal advice**. Both versions are **source-available, not OSI open source or FSF free software** — the Open Source Definition forbids discrimination against persons or groups, so an adopting project is no longer open source in its own metadata, and GitHub shows the license as “Other”. Whether either exclusion is enforceable is untested; 1.1 status depends on verifiable conduct, with no blacklist or registry. “—” means a star count was not retrieved, not zero. Descriptions come from each repository; evidence and version are stated per row.
 
@@ -14,7 +14,7 @@ This page indexes **2,750 adopting repositories** — **1,669 confirmed** (licen
 
 **Why it matters.** Adopting MITNC is a statement with a cost: the project stops being open source under the OSI definition, registries need the custom `LicenseRef-MITNC-1.0` / `LicenseRef-MITNC-1.1` identifier, and downstream users inherit the exclusion. The version matters too — 1.0 names a company, 1.1 judges conduct and lets a cured lab back in after 30 days. Before copying the gesture, or depending on a project that made it, you want the real adopter list, by version, with evidence.
 
-**What this page does.** It sweeps GitHub code search for both license texts, separates confirmed `LICENSE`-file adoption (1,669) from declared adoption (1,081) and from mere mentions (149, excluded), marks the 83 confirmed MITNC-1.1 adopters, compares 25 notable adopters, and keeps a full index sorted by stars.
+**What this page does.** It sweeps GitHub code search for both license texts, separates confirmed `LICENSE`-file adoption (1,865) from declared adoption (1,215) and from mere mentions (149, excluded), marks the 83 confirmed MITNC-1.1 adopters, compares 25 notable adopters, and keeps a full index sorted by stars.
 
 **Who it is for.** Developers deciding whether to adopt MITNC-1.1 or upgrade from 1.0, users checking whether a dependency just changed its terms, and anyone tracking whether this is a movement or a one-week protest.
 
@@ -31,7 +31,7 @@ This page indexes **2,750 adopting repositories** — **1,669 confirmed** (licen
 
 ## MITNC-1.1 early adopters
 
-83 repositories carry the MITNC-1.1 text in a license file (25 December sweep; no declared-only 1.1 adopters were found — every 1.1 hit in README/manifests also had a license file). Bulk relicensing is already visible: jaroslawhartman accounts for 22 of the 83, shushuzn for 7, wahajahmed-ftw for 6, fluxo-kt for 5. Top of the 1.1 list:
+83 repositories carry the MITNC-1.1 text in a license file; a later 25 December sweep also found 2 declared-only 1.1 adopters in README files (BoBoQs/dsh-bot-public, salverpan/Oxygen-FinAgent). Bulk relicensing is already visible: jaroslawhartman accounts for 22 of the 83, shushuzn for 7, wahajahmed-ftw for 6, fluxo-kt for 5. Top of the 1.1 list:
 
 | Project | Stars | Evidence |
 | --- | ---: | --- |
@@ -80,9 +80,9 @@ Detail table: the 24 most-starred adopters with retrieved star counts, plus netd
 
 ## The shape of adoption
 
-- **2,750 adopters across 1,207 accounts.** The long tail is bulk relicensing: Aitherium (69), rayhanadev (61), Atlas3DSS (41), newjordan (37), long2ice (30) under 1.0; jaroslawhartman (22) already under 1.1. One account relicensing its whole portfolio is a statement, not dozens of independent decisions — read totals with that in mind.
-- **Version split:** 83 confirmed MITNC-1.1 vs 2,667 indexed MITNC-1.0. Raw code search on 25 December: 86 `LICENSE` files contain MITNC-1.1 (83 adopters + the license repo and copies), 4,544 contain MITNC-1.0. Upgrading is opt-in and needs copyright consent, so expect a long 1.0 tail.
-- **Confirmed vs declared:** 1,669 repositories carry license text in a `LICENSE` file; 1,081 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read.
+- **3,080 adopters across 1,392 accounts.** The long tail is bulk relicensing: Aitherium (69), rayhanadev (61), Atlas3DSS (41), newjordan (37), long2ice (30) under 1.0; jaroslawhartman (22) already under 1.1. One account relicensing its whole portfolio is a statement, not dozens of independent decisions — read totals with that in mind.
+- **Version split:** 83 confirmed MITNC-1.1 (85 indexed incl. declared) vs 2,995 indexed MITNC-1.0. Raw code search on 25 December: 86 `LICENSE` files contain MITNC-1.1 (83 adopters + the license repo and copies), 4,544 contain MITNC-1.0. Upgrading is opt-in and needs copyright consent, so expect a long 1.0 tail.
+- **Confirmed vs declared:** 1,865 repositories carry license text in a `LICENSE` file; 1,215 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read.
 - **Mentions are not adoption:** 149 repositories in the first sweep mention MITNC only in news digests, blogs, feeds or changelogs; excluded, and that figure is a floor.
 - **What adoption costs:** OSI open-source status, a recognised SPDX identifier (use `LicenseRef-MITNC-1.1` for new adoption), and clean downstream licensing. What it buys is a public, in-repo statement; enforcement is untested, and `robots.txt` does not govern GitHub-hosted repositories.
 
@@ -90,7 +90,7 @@ Detail table: the 24 most-starred adopters with retrieved star counts, plus netd
 
 No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 December 2026. Related, credited, and not counted as adopters: [nentor/noco-licenses](https://github.com/nentor/noco-licenses) (sibling license templates), the [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) (seven copyleft/attribution variants), [UnknownUser03393/NC-Licenses](https://github.com/UnknownUser03393/NC-Licenses) (independent drafts), [flashclub/mitnc-radar](https://github.com/flashclub/mitnc-radar) (automated tracker; reported 4,599 verified adopters on 22 December, above this index's floor), and [anyone-but-anthropic](https://github.com/anyone-but-anthropic) (guide and audit tools for maintainers, added by pull request #14 — a 1.0-era project; under 1.1 the rule is conduct, not a named company).
 
-## Full index (2,750 adopters)
+## Full index (3,080 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved, not zero. Evidence: **confirmed** = license text in the named license file; **declared** = README/manifest/description. Version is the newest MITNC version found in evidence on 25 December 2026; rows not re-swept for 1.1 keep MITNC-1.0.
 
@@ -98,7 +98,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | --- | ---: | --- | --- | --- | --- |
 | [kaixindelele/ChatPaper](https://github.com/kaixindelele/ChatPaper) | 20,071 | MITNC-1.0 | confirmed | Python | Use ChatGPT to summarize the arXiv papers. 全流程加速科研，利用chatgpt进行论文全文总结+专业翻译+润色+审稿+审稿回复 |
 | [byJoey/cfnew](https://github.com/byJoey/cfnew) | 16,968 | MITNC-1.0 | declared | Python | — |
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,413 | MITNC-1.0 | confirmed | Python | Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports. |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11,413 | MITNC-1.0 | confirmed | Python | Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view… |
 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 10,437 | MITNC-1.0 | confirmed | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
 | [AAswordman/Operit](https://github.com/AAswordman/Operit) | 10,360 | MITNC-1.0 | declared | Kotlin | The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 9,027 | MITNC-1.0 | confirmed | Assembly | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). |
@@ -106,7 +106,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 7,032 | MITNC-1.0 | declared | Jupyter Notebook | 量化研究-券商金工研报复现 |
 | [ldqk/Masuit.Tools](https://github.com/ldqk/Masuit.Tools) | 6,202 | MITNC-1.0 | declared | C# | 全龄段友好的C#万能工具库，码数吐司库，包含一些常用的操作类，大都是静态类，加密解密，反射操作，权重随机筛选算法，分布式短id，表达式树，linq扩展，文件压缩，多线程下载，硬件信息，字符串扩展方法，日期时间扩展操作，中国农历，大文件拷贝，图像裁剪，验证码，断点续传，集合扩展、Excel导出等常用封装。诸多功能集一身，代码量不到2MB！ |
 | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | 3,441 | MITNC-1.0 | declared | JavaScript | DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness |
-| [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 3,147 | MITNC-1.0 | declared | Python | The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History). |
+| [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 3,147 | MITNC-1.0 | declared | Python | The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Langua… |
 | [sergiotapia/magnetissimo](https://github.com/sergiotapia/magnetissimo) | 3,117 | MITNC-1.0 | confirmed | Elixir | Web application that indexes all popular torrent sites, and saves it to the local database |
 | [wahyd4/work-in-australia](https://github.com/wahyd4/work-in-australia) | 2,813 | MITNC-1.0 | declared | — | Work in Australia as a Developer / 程序员如何申请到澳洲工作 |
 | [mahyarnajibi/SNIPER](https://github.com/mahyarnajibi/SNIPER) | 2,689 | MITNC-1.0 | declared | Python | SNIPER / AutoFocus is an efficient multi-scale object detection training / inference algorithm |
@@ -122,12 +122,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) | 1,526 | MITNC-1.0 | confirmed | TypeScript | Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates. |
 | [nagisanzenin/engram](https://github.com/nagisanzenin/engram) | 1,506 | MITNC-1.0 | declared | Python | Evidence-based learning engine — first-principles curricula, free-recall verification with receipts, FSRS-scheduled memory, and explorable artifacts. Learn anything; keep it. |
 | [OpenGithubs/github-daily-rank](https://github.com/OpenGithubs/github-daily-rank) | 1,376 | MITNC-1.0 | declared | — | Github开源项目:每天📈飙升榜 top10,每天早上8:30更新 |
-| [LiuMengxuan04/MiniCode](https://github.com/LiuMengxuan04/MiniCode) | 1,192 | MITNC-1.0 | declared | TypeScript | A lightweight terminal coding assistant with Claude Code-like workflow, tool loop, and TUI architecture, built for learning and experimentation. Multi-language support: TypeScript , Python and Rust implementations available now. |
+| [LiuMengxuan04/MiniCode](https://github.com/LiuMengxuan04/MiniCode) | 1,192 | MITNC-1.0 | declared | TypeScript | A lightweight terminal coding assistant with Claude Code-like workflow, tool loop, and TUI architecture, built for learning and experimentation. Multi-language support: TypeScript , Python and Rust implementations avail… |
 | [Kiteretsu77/APISR](https://github.com/Kiteretsu77/APISR) | 1,154 | MITNC-1.0 | confirmed | Python | APISR: Anime Production Inspired Real-World Anime Super-Resolution (CVPR 2024) |
 | [byJoey/warp-masque-actions](https://github.com/byJoey/warp-masque-actions) | 1,144 | MITNC-1.0 | declared | JavaScript | GitHub Actions 自动生成 Cloudflare WARP (MASQUE) 密钥与 mihomo 配置，产物只存 artifact |
 | [wahyd4/aria2-ariang-docker](https://github.com/wahyd4/aria2-ariang-docker) | 1,120 | MITNC-1.0 | declared | Shell | The Docker image for Aria2 + AriaNg + File Browser + Rclone |
 | [rosuH/AndroidFilePicker](https://github.com/rosuH/AndroidFilePicker) | 1,070 | MITNC-1.0 | declared | Kotlin | FilePicker is a small and fast file selector library that is constantly evolving with the goal of rapid integration, high customization, and configurability~ |
-| [Motphys/UniLab](https://github.com/Motphys/UniLab) | 1,034 | MITNC-1.0 | declared | Python | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware  |
+| [Motphys/UniLab](https://github.com/Motphys/UniLab) | 1,034 | MITNC-1.0 | declared | Python | UniLab: Contract-driven infrastructure for robot learning across physics backends and hardware |
 | [xvirobotics/metabot](https://github.com/xvirobotics/metabot) | 1,027 | MITNC-1.0 | declared | TypeScript | Self-hosted personal AI Agent workspace & Core Console (Chat, PM, Memory, Skills, Teams) for Codex (GPT-6.3 Astra), latest Kimi Code & Gemini Antigravity — 100% Claude-free under MITNC-1.0 |
 | [JaguarJack/catch-admin](https://github.com/JaguarJack/catch-admin) | 935 | MITNC-1.0 | confirmed | PHP | CatchAdmin 是一个功能强大、易于扩展的现代化 PHP 后台管理系统。它采用前后端分离架构，CatchAdmin 集成了 Token 鉴权、权限管理、动态路由、动态表格、分页封装、资源权限、上传下载、代码生成器支持一键导出导入，数据回收站，附件管理的等等一系列实用的开发功能的模块化框架。官网地址: |
 | [besley/Slickflow](https://github.com/besley/Slickflow) | 930 | MITNC-1.0 | declared | C# | .NET Open Source Workflow Engine,  AI Empowerment |
@@ -140,11 +140,11 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [pood1e/wa-app](https://github.com/pood1e/wa-app) | 750 | MITNC-1.0 | confirmed | Go | — |
 | [Boom5426/Nature-Paper-Skills](https://github.com/Boom5426/Nature-Paper-Skills) | 741 | MITNC-1.0 | confirmed | Python | An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style journal manuscripts. |
 | [lastbattle/Harepacker-resurrected](https://github.com/lastbattle/Harepacker-resurrected) | 686 | MITNC-1.0 | declared | C# | All in one .wz file/map editor for MapleStory game files |
-| [cosmiciron/vmprint](https://github.com/cosmiciron/vmprint) | 671 | MITNC-1.0 | confirmed | TypeScript | This layout engine can solve the hardest layout problems imaginable. Its output is DTP grade and deterministic. It's faster than engines written in C++ because it's not traditional. Backed by game engine tech, it has a microkernel and runs a spatial-temporal simulation instead of a giant complex pagination loop. |
+| [cosmiciron/vmprint](https://github.com/cosmiciron/vmprint) | 671 | MITNC-1.0 | confirmed | TypeScript | This layout engine can solve the hardest layout problems imaginable. Its output is DTP grade and deterministic. It's faster than engines written in C++ because it's not traditional. Backed by game engine tech, it has a… |
 | [cuigh/swirl](https://github.com/cuigh/swirl) | 666 | MITNC-1.0 | declared | Go | A web UI for Docker, focused on swarm cluster. |
 | [Joe1sn/S-inject](https://github.com/Joe1sn/S-inject) | 627 | MITNC-1.0 | confirmed | C++ | 支持x86/x64的DLL和Shellcode 的Windows注入的免杀工具，支持图形化界面 |
 | [nascab/NasCabOS](https://github.com/nascab/NasCabOS) | 590 | MITNC-1.0 | confirmed | Dart | — |
-| [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | 568 | MITNC-1.0 | confirmed | Markdown | A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new questions and using taste to decide which to pursue. |
+| [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | 568 | MITNC-1.0 | confirmed | Markdown | A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new… |
 | [byJoey/cfnewup](https://github.com/byJoey/cfnewup) | 566 | MITNC-1.0 | declared | — | — |
 | [kaixindelele/DRLib](https://github.com/kaixindelele/DRLib) | 561 | MITNC-1.0 | confirmed | Python | DRLib：a Concise Deep Reinforcement Learning Library, Integrating HER, PER and D2SR for Almost Off-Policy RL Algorithms. |
 | [byJoey/idx-free](https://github.com/byJoey/idx-free) | 538 | MITNC-1.0 | declared | Shell | 视频教程 |
@@ -198,7 +198,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [kaixindelele/RHER](https://github.com/kaixindelele/RHER) | 159 | MITNC-1.0 | confirmed | Python | The Code for Paper “Relay Hindsight Experience Replay: Self-Guided Continual Reinforcement Learning for Sequential Object Manipulation Tasks with Sparse Rewards” |
 | [haohervchb/Turing-unlock](https://github.com/haohervchb/Turing-unlock) | 157 | MITNC-1.0 | declared | C | 2080ti TU102 doing the unlock trick |
 | [daveshap/weekly_arxiv](https://github.com/daveshap/weekly_arxiv) | 150 | MITNC-1.0 | confirmed | Python | Quickly download the abstracts for arxiv papers related to a given topic and render with markdown |
-| [erogol/RaspiSecurity](https://github.com/erogol/RaspiSecurity) | 149 | MITNC-1.0 | confirmed | Python | Home Surveillance for Raspberry  |
+| [erogol/RaspiSecurity](https://github.com/erogol/RaspiSecurity) | 149 | MITNC-1.0 | confirmed | Python | Home Surveillance for Raspberry |
 | [longsizhuo/openInvest](https://github.com/longsizhuo/openInvest) | 149 | MITNC-1.0 | confirmed | Python | Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests with lookahead protection, published negative results |
 | [acrazing/mobx-sync](https://github.com/acrazing/mobx-sync) | 148 | MITNC-1.0 | confirmed | TypeScript | A library to persist mobx store automatically |
 | [byJoey/xray-cf-lite](https://github.com/byJoey/xray-cf-lite) | 147 | MITNC-1.0 | declared | Shell | 最小化 xray + Cloudflare 节点部署脚本，无需面板，支持 NAT/Alpine/低配机器 |
@@ -209,7 +209,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [vita-recomps/ss-delta](https://github.com/vita-recomps/ss-delta) | 128 | MITNC-1.0 | declared | Python | A native port of Soul Sacrifice Delta (PS Vita, v1.30) |
 | [rayhanadev/disable-apple-tracking](https://github.com/rayhanadev/disable-apple-tracking) | 127 | MITNC-1.0 | confirmed | Shell | Keeps Spotlight, Siri, Photos analysis, and Apple Intelligence disabled on macOS across updates |
 | [chen2438/zstu-study](https://github.com/chen2438/zstu-study) | 124 | MITNC-1.0 | confirmed | Jupyter Notebook | zstu 浙江理工大学 学习资料 |
-| [intell-sci-comput/PSE](https://github.com/intell-sci-comput/PSE) | 124 | MITNC-1.0 | declared | Python | Official PyTorch implementation of PSE/PSRN: Fast and efficient symbolic expression discovery through parallelized symbolic enumeration. Evaluates millions of expressions simultaneously on GPU with automated subtree reuse. |
+| [intell-sci-comput/PSE](https://github.com/intell-sci-comput/PSE) | 124 | MITNC-1.0 | declared | Python | Official PyTorch implementation of PSE/PSRN: Fast and efficient symbolic expression discovery through parallelized symbolic enumeration. Evaluates millions of expressions simultaneously on GPU with automated subtree reu… |
 | [RNA4219/NemoSand](https://github.com/RNA4219/NemoSand) | 124 | MITNC-1.0 | declared | Python | Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B) |
 | [mzbac/flux.swift](https://github.com/mzbac/flux.swift) | 123 | MITNC-1.0 | confirmed | Swift | Swift implementation of Flux.1 using mlx-swift |
 | [BedtimeNewsStudio/BedtimeNews-Agent](https://github.com/BedtimeNewsStudio/BedtimeNews-Agent) | 120 | MITNC-1.0 | confirmed | Python | 睡前消息知识库 \| 视频节目文稿 \| 问答AI Agent \| 马前卒工作室 \| 睡前消息 \| 参考信息 \| 高见 \| 讲点黑话 \| 产经破壁机 |
@@ -217,21 +217,21 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [HeiGeAi/HeiGe-GEO-SEO](https://github.com/HeiGeAi/HeiGe-GEO-SEO) | 120 | MITNC-1.0 | confirmed | Python | 中国市场优先的 GEO(生成式引擎优化)+ SEO 内容优化系统:让内容被豆包/千问/DeepSeek/文心/元宝/ChatGPT/Perplexity 引用。兼容 Claude Code/Codex/OpenClaw/Hermes,零依赖,MIT。 |
 | [ArkNill/claude-code-hidden-problem-analysis](https://github.com/ArkNill/claude-code-hidden-problem-analysis) | 119 | MITNC-1.0 | declared | — | Measured analysis of Claude Code cache bugs causing 10-20x token inflation on Max plans |
 | [nathanatgit/Shalielie](https://github.com/nathanatgit/Shalielie) | 119 | MITNC-1.0 | confirmed | JavaScript | This is a personal repo for porting new Photographic Styles in iPhone to older model below 15 |
-| [DEVILENMO/DeadEye-Auto-Aiming-System](https://github.com/DEVILENMO/DeadEye-Auto-Aiming-System) | 116 | MITNC-1.0 | confirmed | Python | 通用视觉目标定位与追踪系统框架：模块化流水线，YOLOv5–v26 多后端 CUDA 部署（ONNX Runtime / TensorRT + CUDA Graph，RTX 5090 端到端 789–1200 FPS），卡尔曼+匈牙利追踪 \| A universal visual target localization & tracking framework: modular pipeline, pluggable YOLO v5–v26 CUDA backends, Kalman + Hungarian tracking. |
-| [cloader/dsh-taskboard](https://github.com/cloader/dsh-taskboard) | 111 | MITNC-1.0 | declared | TypeScript | deepseekharness 任务看板插件  |
+| [DEVILENMO/DeadEye-Auto-Aiming-System](https://github.com/DEVILENMO/DeadEye-Auto-Aiming-System) | 116 | MITNC-1.0 | confirmed | Python | 通用视觉目标定位与追踪系统框架：模块化流水线，YOLOv5–v26 多后端 CUDA 部署（ONNX Runtime / TensorRT + CUDA Graph，RTX 5090 端到端 789–1200 FPS），卡尔曼+匈牙利追踪 \| A universal visual target localization & tracking framework: modular pipeline, pluggable YOLO v5… |
+| [cloader/dsh-taskboard](https://github.com/cloader/dsh-taskboard) | 111 | MITNC-1.0 | declared | TypeScript | deepseekharness 任务看板插件 |
 | [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh) | 111 | MITNC-1.0 | declared | Python | 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents. |
 | [KoukeNeko/Project-Key](https://github.com/KoukeNeko/Project-Key) | 110 | MITNC-1.0 | confirmed | C++ | 適用於 macOS、Windows 與 Linux（Fcitx5）的跨平台輸入法，支援注音、拼音、雙拼、日文輸入（Beta）、中英混打與離線語音輸入。依整句上下文選字，並標示可能需要修正的字詞。iOS 版仍在開發中，尚無可用版本。 |
 | [chanke17/KuroCat-Workshop](https://github.com/chanke17/KuroCat-Workshop) | 109 | MITNC-1.0 | confirmed | HTML | KuroCat 皮肤工坊与插件市场 (workshop.kurocat.cc) · KuroCat 官网 (kurocat.cc) — 在线 2.5D 捏猫编辑器、135+ 社区桌宠皮肤与 .kuroplugin 插件市场｜Official Skin Editor & Plugin Market |
-| [wkbin/zaomeng](https://github.com/wkbin/zaomeng) | 105 | MITNC-1.0 | confirmed | Kotlin | 中文小说人物蒸馏、关系图谱与角色互动引擎，让书中人带着性格、关系与记忆重新开口。Chinese Novel Character Distillation, Relationship Mapping & Role Interaction Engine — letting fictional characters speak again with intact personalities, relationships and memories. |
+| [wkbin/zaomeng](https://github.com/wkbin/zaomeng) | 105 | MITNC-1.0 | confirmed | Kotlin | 中文小说人物蒸馏、关系图谱与角色互动引擎，让书中人带着性格、关系与记忆重新开口。Chinese Novel Character Distillation, Relationship Mapping & Role Interaction Engine — letting fictional characters speak again with intact personalities, relationships and memori… |
 | [erogol/beauty.torch](https://github.com/erogol/beauty.torch) | 103 | MITNC-1.0 | confirmed | Jupyter Notebook | Understanding facial beauty with deep learning. |
 | [Liunian06/study-buddy](https://github.com/Liunian06/study-buddy) | 100 | MITNC-1.0 | declared | Python | 一个全流程大学牲学习陪跑的skill |
-| [Hellisotherpeople/Language-games](https://github.com/Hellisotherpeople/Language-games) | 97 | MITNC-1.0 | declared | Python | Dead simple games made with word vectors.  |
+| [Hellisotherpeople/Language-games](https://github.com/Hellisotherpeople/Language-games) | 97 | MITNC-1.0 | declared | Python | Dead simple games made with word vectors. |
 | [HayattiQ/x-research-skills](https://github.com/HayattiQ/x-research-skills) | 95 | MITNC-1.0 | confirmed | TypeScript | — |
 | [ShaderFallback/KindleOutlookCalendarWeather](https://github.com/ShaderFallback/KindleOutlookCalendarWeather) | 94 | MITNC-1.0 | confirmed | Python | Kindle Calendar StandAlone |
 | [docuspeed/claw-skills](https://github.com/docuspeed/claw-skills) | 93 | MITNC-1.0 | declared | — | 龙虾技能集合 |
 | [Rick-newbit/muse-newbit](https://github.com/Rick-newbit/muse-newbit) | 93 | MITNC-1.0 | confirmed | — | Muse 满血版 AGENTS.md：主动性学习＋并行派遣＋记忆自整理，一套搞定 |
 | [adamczhang/Brilliance](https://github.com/adamczhang/Brilliance) | 92 | MITNC-1.0 | confirmed | C++ | The Windows Home for the Linux Radiance Project.  A local LLM Inference server for RNDA4 / R9700 GPUs build around the .rad container.  Extended support for RX 9070 / 9060XT. |
-| [DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture](https://github.com/DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture) | 91 | MITNC-1.0 | confirmed | Python | 本项目实现了一种基于 VAE-CycleGAN 的图像重建无监督缺陷检测算法。该算法结合了变分自编码器 (VAE) 和 CycleGAN 的优势，无需标注数据即可检测图像中的缺陷/异常。This project implements an unsupervised defect detection algorithm for image reconstruction based on VAE-CycleGAN. This algorithm combines the advantages of variational autoencoders (VAE) and CycleGAN to detect defects in images without any supervision. |
+| [DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture](https://github.com/DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture) | 91 | MITNC-1.0 | confirmed | Python | 本项目实现了一种基于 VAE-CycleGAN 的图像重建无监督缺陷检测算法。该算法结合了变分自编码器 (VAE) 和 CycleGAN 的优势，无需标注数据即可检测图像中的缺陷/异常。This project implements an unsupervised defect detection algorithm for image reconstruction based on VAE-CycleGAN. This algori… |
 | [geronimi73/next-sam](https://github.com/geronimi73/next-sam) | 90 | MITNC-1.0 | confirmed | JavaScript | — |
 | [cxcscmu/SkillLearnBench](https://github.com/cxcscmu/SkillLearnBench) | 87 | MITNC-1.0 | declared | Python | [COLM'26] SkillLearnBench is the first benchmark for evaluating continual learning methods that automatically generate agent skills. |
 | [empero-org/intelligence-archive](https://github.com/empero-org/intelligence-archive) | 87 | MITNC-1.0 | confirmed | Cuda | An archive of everything related to ML/AI research and training. |
@@ -243,10 +243,10 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [codealong/codealong](https://github.com/codealong/codealong) | 81 | MITNC-1.0 | confirmed | Rust | Every coding agent you run, in one window: macOS and Linux app for Claude Code, Codex, OpenCode, Antigravity and Cursor, across your accounts and machines. |
 | [erogol/QuoraDQBaseline](https://github.com/erogol/QuoraDQBaseline) | 80 | MITNC-1.0 | declared | Python | Baseline solution to Quora Duplicate Question dataset. |
 | [delip/autorubric](https://github.com/delip/autorubric) | 79 | MITNC-1.0 | confirmed | Python | A Python library encapsulating best practices for rubric-based evaluation of LLM/VLM outputs using AI judges such as LLMs and decision models. |
-| [paoloinverse/bistatic_interference_radar_esp](https://github.com/paoloinverse/bistatic_interference_radar_esp) | 76 | MITNC-1.0 | declared | C++ | Use the ESP32 wifi 802.11 radio as a bistatic radar based on multipath interference. Will detect human intruders when they cross the path between the ESP32 and other access points or wifi clients or freely move inside rooms / apartments.. |
+| [paoloinverse/bistatic_interference_radar_esp](https://github.com/paoloinverse/bistatic_interference_radar_esp) | 76 | MITNC-1.0 | declared | C++ | Use the ESP32 wifi 802.11 radio as a bistatic radar based on multipath interference. Will detect human intruders when they cross the path between the ESP32 and other access points or wifi clients or freely move inside r… |
 | [encyc/vibe-trading](https://github.com/encyc/vibe-trading) | 74 | MITNC-1.0 | declared | Python | — |
 | [StephenGenusa/DCPCrypt](https://github.com/StephenGenusa/DCPCrypt) | 73 | MITNC-1.0 | confirmed | Pascal | Cryptographic Component Library |
-| [lprensoft/antlane](https://github.com/lprensoft/antlane) | 71 | MITNC-1.0 | declared | Rust | Windows per-app transparent proxy & persistent WFP Kill Switch with built-in Mihomo core, subprocess inheritance, transparent DNS, WSL 2 & CLI launcher — no TUN, no MITM. \| Windows 内核级分应用透明代理与 WFP 持久网络锁：内置内核、子进程继承、透明 DNS、WSL 2 与命令行代理，无需 TUN 与根证书。 |
+| [lprensoft/antlane](https://github.com/lprensoft/antlane) | 71 | MITNC-1.0 | declared | Rust | Windows per-app transparent proxy & persistent WFP Kill Switch with built-in Mihomo core, subprocess inheritance, transparent DNS, WSL 2 & CLI launcher — no TUN, no MITM. \| Windows 内核级分应用透明代理与 WFP 持久网络锁：内置内核、子进程继承、透明 D… |
 | [songoao25/dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar) | 67 | MITNC-1.0 | declared | JavaScript | DeepSeek Harness (DSH) plugin: replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend. |
 | [eaonlabs/eaon-desktop](https://github.com/eaonlabs/eaon-desktop) | 66 | MITNC-1.0 | confirmed | TypeScript | An AI desktop app that runs on your own keys. Chat with any model, let always-on Workers take jobs off your plate, and run every coding agent side by side. |
 | [JimChengLin/AsyncDB](https://github.com/JimChengLin/AsyncDB) | 66 | MITNC-1.0 | declared | Python | Coroutine + AsyncIO + B-Tree = AsyncDB |
@@ -268,14 +268,14 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [HsuJv/vnc-rs](https://github.com/HsuJv/vnc-rs) | 52 | MITNC-1.1 | confirmed | Rust | An asynchronous implementation of VNC client side protocol |
 | [tyrchen/rust-lib-template](https://github.com/tyrchen/rust-lib-template) | 52 | MITNC-1.0 | declared | Rust | My goto template for rust projects, with pre-commit, gh action for CI and cursor rules for vibe coding! |
 | [AeroVILab-AHU/RRSHID](https://github.com/AeroVILab-AHU/RRSHID) | 50 | MITNC-1.0 | declared | Python | [TGRS 2025] Real-World Remote Sensing Image Dehazing: Benchmark and Baseline |
-| [wahyd4/knowledge](https://github.com/wahyd4/knowledge) | 49 | MITNC-1.0 | declared | CSS | The IT things I've learned  |
+| [wahyd4/knowledge](https://github.com/wahyd4/knowledge) | 49 | MITNC-1.0 | declared | CSS | The IT things I've learned |
 | [andersc/fastqueue2](https://github.com/andersc/fastqueue2) | 48 | MITNC-1.0 | confirmed | C++ | Yet another blazingly fast SPSC queue. |
 | [Burntgogi/kar-plain](https://github.com/Burntgogi/kar-plain) | 48 | MITNC-1.0 | confirmed | HTML | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
 | [DT27/Slanted](https://github.com/DT27/Slanted) | 47 | MITNC-1.0 | declared | CSS | Slanted Typecho Theme |
 | [meakbiyik/torchcache](https://github.com/meakbiyik/torchcache) | 47 | MITNC-1.0 | declared | Python | Cache PyTorch module outputs on-the-fly |
 | [Atlas3DSS/Character-Creation](https://github.com/Atlas3DSS/Character-Creation) | 46 | MITNC-1.0 | confirmed | Python | Character Creation Through Strategic Ablation — Permanently ablating personality steering vectors into LLM weights using contrastive activation extraction and benchmark-driven optimization |
 | [Foxfire1st/agents-remember](https://github.com/Foxfire1st/agents-remember) | 46 | MITNC-1.0 | confirmed | Python | Git-verified memory and intent review for AI coding agents. Anchors invariants, decisions, and proofs to code via tree-sitter and blocks changes when code and memory drift. MCP server for Claude Code, Codex & more. |
-| [JianYang-Lab/MeDuSA](https://github.com/JianYang-Lab/MeDuSA) | 46 | MITNC-1.0 | confirmed | R | MeDuSA is a fine-resolution cellular deconvolution method that leverages scRNA-seq data as a reference to estimate cell-state abundance in bulk RNA-seq data.  |
+| [JianYang-Lab/MeDuSA](https://github.com/JianYang-Lab/MeDuSA) | 46 | MITNC-1.0 | confirmed | R | MeDuSA is a fine-resolution cellular deconvolution method that leverages scRNA-seq data as a reference to estimate cell-state abundance in bulk RNA-seq data. |
 | [ltlly/MikuTrace](https://github.com/ltlly/MikuTrace) | 46 | MITNC-1.0 | declared | Rust | Android ARM64 真机指令级 trace 全栈: Frida Stalker 采集 + WebUI + AI 友好 query 接口. 实测稳跑 200 万+ 条 cold-path. |
 | [miracleEverywhere/dst-management-platform-desktop](https://github.com/miracleEverywhere/dst-management-platform-desktop) | 46 | MITNC-1.0 | declared | Vue | 一个桌面App，可管理多个DMP |
 | [mzbac/swift-mlx-server](https://github.com/mzbac/swift-mlx-server) | 46 | MITNC-1.0 | declared | Swift | — |
@@ -290,7 +290,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [cocodedk/loop-engineering](https://github.com/cocodedk/loop-engineering) | 43 | MITNC-1.0 | declared | Shell | A fact-checked knowledge base on Boris Cherny's 'loop' methodology for running Claude Code. |
 | [Astro-Sean/autophot](https://github.com/Astro-Sean/autophot) | 42 | MITNC-1.0 | confirmed | Python | The AUTOmated Photometry Of Transients (AutoPhOT) is a novel automated pipeline that is designed for rapid, publication-quality photometry of transients. |
 | [Swipa5fox/Win11Debloat-zh](https://github.com/Swipa5fox/Win11Debloat-zh) | 41 | MITNC-1.0 | confirmed | PowerShell | Win11Debloat 中文增强版：清理微软全家桶 / 关遥测 / 清广告 / 关自动更新 / 独特功能：帮你彻底移除 Microsoft Defender 安全中心 |
-| [erogol/KLP_KMEANS](https://github.com/erogol/KLP_KMEANS) | 39 | MITNC-1.0 | confirmed | Python | Very fast Clustering with Kohonen Learning Procedure KMEANS based on NUMPY, SCIPY or THEANO  |
+| [erogol/KLP_KMEANS](https://github.com/erogol/KLP_KMEANS) | 39 | MITNC-1.0 | confirmed | Python | Very fast Clustering with Kohonen Learning Procedure KMEANS based on NUMPY, SCIPY or THEANO |
 | [freelxs/XsPlayer](https://github.com/freelxs/XsPlayer) | 39 | MITNC-1.0 | confirmed | Go | macOS player for JSTV/CatPawOpen 猫源 protocol (Go + MyGo) |
 | [Qua-Drant/Tideline](https://github.com/Qua-Drant/Tideline) | 39 | MITNC-1.0 | confirmed | TypeScript | Tideline (潮线) · Obsidian 里的手绘航海工作台 |
 | [iBobbyTS/HoYoLabStickerDownload](https://github.com/iBobbyTS/HoYoLabStickerDownload) | 38 | MITNC-1.0 | declared | Python | 爬取和整理HoYoLab（米游社）上的表情包。（会尽快更新的） |
@@ -309,7 +309,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Tokinx/cf-server-monitor-theme-emerald](https://github.com/Tokinx/cf-server-monitor-theme-emerald) | 34 | MITNC-1.0 | confirmed | Vue | Emerald Theme for CF Server Monitor based on Vue 3 + Vite + Shadcn/UI + TailwindCSS-V4 |
 | [ALange/SmartGateway](https://github.com/ALange/SmartGateway) | 33 | MITNC-1.0 | confirmed | Python | Smart dockerized router/gateway for OpenAI-compatible LLM endpoints |
 | [deltartificial/vulcan](https://github.com/deltartificial/vulcan) | 33 | MITNC-1.0 | confirmed | Rust | Ultra-strict Rust template for financial and blockchain systems. TigerStyle, enforced. |
-| [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) | 33 | MITNC-1.0 | declared | Rust | Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent panel for Claude Code, Codex or OpenCode, and a CLI for agents. |
+| [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) | 33 | MITNC-1.0 | declared | Rust | Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent panel for Claude Code… |
 | [nagisanzenin/effortmining](https://github.com/nagisanzenin/effortmining) | 33 | MITNC-1.0 | confirmed | Python | Benchmark-calibrated per-subagent reasoning effort for Claude Code. Classify the subtask, dispatch the cheapest tier a blind grader still accepts. Pilot-proven: -64.7% tokens vs effort inheritance at equal quality. |
 | [yehya/express-longpoll](https://github.com/yehya/express-longpoll) | 33 | MITNC-1.1 | confirmed | JavaScript | Lightweight long polling for express.js |
 | [Cznorth/winkterm](https://github.com/Cznorth/winkterm) | 32 | MITNC-1.0 | confirmed | Python | AI that shares your terminal session. Open-source AI terminal where the AI types commands directly into your shell, not just suggests them. SSH, Docker, BYO LLM. |
@@ -317,12 +317,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Pyruslili/KaomojiDrawerKit](https://github.com/Pyruslili/KaomojiDrawerKit) | 32 | MITNC-1.0 | confirmed | Swift | A customizable SwiftUI kaomoji drawer for chat composers. |
 | [yuboxie/chime](https://github.com/yuboxie/chime) | 32 | MITNC-1.0 | declared | — | A dataset for Chinese Internet meme explanation |
 | [AntheaLaffy/SCAU-learn](https://github.com/AntheaLaffy/SCAU-learn) | 31 | MITNC-1.0 | confirmed | TypeScript | 华南农业大学期中试卷 / 期末试卷收录 ~ 专业不限 |
-| [gymaira1990-jpg/Mnemosyne-OS](https://github.com/gymaira1990-jpg/Mnemosyne-OS) | 31 | MITNC-1.0 | confirmed | Python | 🏛️ Memory OS for AI agents — every conversation becomes a catalog card (archive no · entities · evidence · trace back to the transcript). Four-channel recall, server-side butler, daily diary. Self-hosted. / 认知型记忆操作系统 · 长期记忆 · 自托管 |
+| [gymaira1990-jpg/Mnemosyne-OS](https://github.com/gymaira1990-jpg/Mnemosyne-OS) | 31 | MITNC-1.0 | confirmed | Python | 🏛️ Memory OS for AI agents — every conversation becomes a catalog card (archive no · entities · evidence · trace back to the transcript). Four-channel recall, server-side butler, daily diary. Self-hosted. / 认知型记忆操作系统 ·… |
 | [kirafishy/OCFreeRelay](https://github.com/kirafishy/OCFreeRelay) | 31 | MITNC-1.0 | confirmed | TypeScript | — |
 | [ou524u/PKUOttoElective2026Spring](https://github.com/ou524u/PKUOttoElective2026Spring) | 31 | MITNC-1.0 | confirmed | Python | — |
 | [shuqi2077/RUDA](https://github.com/shuqi2077/RUDA) | 31 | MITNC-1.0 | confirmed | Rust | https://shuqi2077.github.io/RUDA/ Rust Full GPU computing stack |
 | [nanogenomic/anti-rattle](https://github.com/nanogenomic/anti-rattle) | 30 | MITNC-1.0 | confirmed | Python | — |
-| [opsonusdh/Termux-AI](https://github.com/opsonusdh/Termux-AI) | 30 | MITNC-1.0 | confirmed | Python | Agentic AI in Termux using various api key. A non-prebuilt harness that you can break into. Customize your harness as you want. Endless possibilities.  |
+| [opsonusdh/Termux-AI](https://github.com/opsonusdh/Termux-AI) | 30 | MITNC-1.0 | confirmed | Python | Agentic AI in Termux using various api key. A non-prebuilt harness that you can break into. Customize your harness as you want. Endless possibilities. |
 | [wjtianze/wkreader-unlocker](https://github.com/wjtianze/wkreader-unlocker) | 30 | MITNC-1.0 | declared | JavaScript | 新科学文库 PDF 破解器：将 WKReader 新版加密 PDF 导出为普通 PDF，支持批量处理，持续维护。 |
 | [zoubohao/CompleteBin](https://github.com/zoubohao/CompleteBin) | 30 | MITNC-1.0 | confirmed | Python | The binning tool with dynamic contrastive learning and deep language model |
 | [0x5826/QNAP-QHora-301w-Guide](https://github.com/0x5826/QNAP-QHora-301w-Guide) | 29 | MITNC-1.0 | declared | Python | QNAP 301w 免拆机刷QSDK教程 |
@@ -333,11 +333,11 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [fsender/BiliTicketMonitor](https://github.com/fsender/BiliTicketMonitor) | 29 | MITNC-1.0 | confirmed | C++ | A Bilibili Ticket Monitor use C++. Extendable. |
 | [Hellisotherpeople/Active-Explainable-Classification](https://github.com/Hellisotherpeople/Active-Explainable-Classification) | 29 | MITNC-1.0 | declared | Python | A set of tools for leveraging pre-trained embeddings, active learning and model explainability for effecient document classification |
 | [Lanxe-QwQ/DSH-SEP](https://github.com/Lanxe-QwQ/DSH-SEP) | 29 | MITNC-1.0 | declared | TypeScript | DEEPSEEK HARNESS SYSTEM ENHANCEMENT PACKAGE — Windows Beta. Memory, controlled updates, recovery and plugin enhancements for DeepSeek Harness. SEP originals: MITNC-1.0. |
-| [Pyruslili/tmux-shared-session-notes](https://github.com/Pyruslili/tmux-shared-session-notes) | 29 | MITNC-1.0 | confirmed | — | 从 tmux 抓屏到共享 Session：保留原生 TUI 的 AI Agent 架构迁移笔记与方案对比。   |
+| [Pyruslili/tmux-shared-session-notes](https://github.com/Pyruslili/tmux-shared-session-notes) | 29 | MITNC-1.0 | confirmed | — | 从 tmux 抓屏到共享 Session：保留原生 TUI 的 AI Agent 架构迁移笔记与方案对比。 |
 | [blackfox113/censorshipbypassguide](https://github.com/blackfox113/censorshipbypassguide) | 28 | MITNC-1.0 | confirmed | Shell | Censorship Bypass Guide |
 | [mzbac/qwen.image.swift](https://github.com/mzbac/qwen.image.swift) | 28 | MITNC-1.0 | confirmed | Swift | — |
-| [paraxaQQ/canary](https://github.com/paraxaQQ/canary) | 28 | MITNC-1.0 | declared | Python | Deterministic, read-only static auditor for GGUF models: behavioral chat-template backdoors + SSTI, tokenizer, config, and model-card surfaces - never renders, never loads weights. 192,032 repos, 137,698 templates analyzed, 0 reviewed false-positive FAILs. |
-| [x66ccff/PSRN](https://github.com/x66ccff/PSRN) | 28 | MITNC-1.0 | confirmed | Python | [𝐍𝐚𝐭𝐮𝐫𝐞 𝐂𝐨𝐦𝐩𝐮𝐭𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐒𝐜𝐢𝐞𝐧𝐜𝐞] ⚡️ PSE/PSRN: Fast and efficient symbolic expression discovery through parallelized symbolic enumeration. Evaluates millions of expressions simultaneously on GPU with automated subtree reuse. |
+| [paraxaQQ/canary](https://github.com/paraxaQQ/canary) | 28 | MITNC-1.0 | declared | Python | Deterministic, read-only static auditor for GGUF models: behavioral chat-template backdoors + SSTI, tokenizer, config, and model-card surfaces - never renders, never loads weights. 192,032 repos, 137,698 templates analy… |
+| [x66ccff/PSRN](https://github.com/x66ccff/PSRN) | 28 | MITNC-1.0 | confirmed | Python | [𝐍𝐚𝐭𝐮𝐫𝐞 𝐂𝐨𝐦𝐩𝐮𝐭𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐒𝐜𝐢𝐞𝐧𝐜𝐞] ⚡️ PSE/PSRN: Fast and efficient symbolic expression discovery through parallelized symbolic enumeration. Evaluates millions of expressions simultaneously on GPU with automated subtree reus… |
 | [daveshap/Recreate_ChatGPT](https://github.com/daveshap/Recreate_ChatGPT) | 26 | MITNC-1.0 | confirmed | — | "I used the ChatGPT to destroy the ChatGPT" - Idk Thanos or something |
 | [LiinkPK/Dissidia012-PC](https://github.com/LiinkPK/Dissidia012-PC) | 26 | MITNC-1.0 | declared | — | A native PC HD Remaster of Dissidia 012 Final Fantasy made entirely in C++ |
 | [shuaistack/umi-react-admin](https://github.com/shuaistack/umi-react-admin) | 26 | MITNC-1.0 | declared | TypeScript | umi max , React , antd5.x , tailwindcss , CSS in JS , TypeScript , ProComponents 编写的模版项目 |
@@ -346,8 +346,8 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [giftedunicorn/dmooji](https://github.com/giftedunicorn/dmooji) | 25 | MITNC-1.0 | confirmed | JavaScript | Dmooji 弹幕君是一款革命性的 Chrome 扩展，它将流行的弹幕文化带到了 YouTube 直播和视频中。通过实时弹幕覆盖和 AI 功能，Dmooji 为内容创作者和观众创造了更动态、更互动的观看体验。无论是观看直播还是发送弹幕，Dmooji 都能让你的 YouTube 体验更加丰富有趣。 |
 | [Hellisotherpeople/Python-Cooperative-Synapse-NeuroEvolution](https://github.com/Hellisotherpeople/Python-Cooperative-Synapse-NeuroEvolution) | 25 | MITNC-1.0 | declared | Python | A Python implementation of the "CoSyne" algorithim, as described in this paper: https://pdfs.semanticscholar.org/966e/41903b4aff42601a188bd7b26d71ef120d11.pdf |
 | [nanogenomic/ferrotorch](https://github.com/nanogenomic/ferrotorch) | 25 | MITNC-1.0 | confirmed | Rust | — |
-| [Boom5426/MHFAN](https://github.com/Boom5426/MHFAN) | 24 | MITNC-1.0 | confirmed | Python | Cell localization and counting: 1) Exponential Distance Transform Maps for Cell Localization; 2) Multi-scale Hypergraph-based Feature Alignment Network for Cell Localization; 3) Lite-UNet: A lightweight and efficient network for cell localization |
-| [coleleavitt/unlace](https://github.com/coleleavitt/unlace) | 24 | MITNC-1.0 | declared | Rust | An open-source decompiler in Rust made for the AI era  |
+| [Boom5426/MHFAN](https://github.com/Boom5426/MHFAN) | 24 | MITNC-1.0 | confirmed | Python | Cell localization and counting: 1) Exponential Distance Transform Maps for Cell Localization; 2) Multi-scale Hypergraph-based Feature Alignment Network for Cell Localization; 3) Lite-UNet: A lightweight and efficient ne… |
+| [coleleavitt/unlace](https://github.com/coleleavitt/unlace) | 24 | MITNC-1.0 | declared | Rust | An open-source decompiler in Rust made for the AI era |
 | [ddddavid-he/LaTeXTemplate_ActaPhysicaSinica](https://github.com/ddddavid-he/LaTeXTemplate_ActaPhysicaSinica) | 24 | MITNC-1.0 | declared | TeX | 物理学报（Acta Physica Sinica）的LaTeX模板 |
 | [gracefullight/docusaurus-plugins](https://github.com/gracefullight/docusaurus-plugins) | 24 | MITNC-1.0 | confirmed | TypeScript | A collection of Docusaurus plugins for analytics, chat, ads, error tracking, copy-as-markdown, and more. |
 | [gregor-tokarev/cubicdone](https://github.com/gregor-tokarev/cubicdone) | 24 | MITNC-1.0 | confirmed | Vue | — |
@@ -368,7 +368,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [BenjaminAbt/Unio](https://github.com/BenjaminAbt/Unio) | 21 | MITNC-1.0 | confirmed | C# | High-performance discriminated unions for C# |
 | [marcotam2002/geounips](https://github.com/marcotam2002/geounips) | 21 | MITNC-1.0 | declared | Python | [AAAI 2026 Oral]  Official Implementation of "Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues" |
 | [mzbac/kooka-server](https://github.com/mzbac/kooka-server) | 21 | MITNC-1.0 | confirmed | Python | mlx-lm server wrapper for agentic harness |
-| [Winlpl/SnailQuickSearch](https://github.com/Winlpl/SnailQuickSearch) | 21 | MITNC-1.0 | confirmed | C++ | 跨平台本地文件即时搜索工具（Windows / Linux / macOS）· Cross-platform instant file search with full-disk indexing, search-as-you-type, @一句话 Chinese NL queries, grouping & plugins. Qt 6 + C++20, MIT + NO CLAUDE (MITNC-1.0) source-available. |
+| [Winlpl/SnailQuickSearch](https://github.com/Winlpl/SnailQuickSearch) | 21 | MITNC-1.0 | confirmed | C++ | 跨平台本地文件即时搜索工具（Windows / Linux / macOS）· Cross-platform instant file search with full-disk indexing, search-as-you-type, @一句话 Chinese NL queries, grouping & plugins. Qt 6 + C++20, MIT + NO CLAUDE (MITNC-1.0) source-avail… |
 | [aalexren/me-python-concurrency-with-asyncio](https://github.com/aalexren/me-python-concurrency-with-asyncio) | 20 | MITNC-1.0 | confirmed | Python | [Book] Python Concurrency With Asyncio by Matthew Fowler |
 | [BroWo1/Dropdeck](https://github.com/BroWo1/Dropdeck) | 20 | MITNC-1.0 | declared | Swift | A customizable deck of cards app for your Mac’s menu bar. |
 | [fsender/emw3_v1](https://github.com/fsender/emw3_v1) | 20 | MITNC-1.0 | confirmed | C | Version 1 Release of my EMW3 Clock. The one before is just for debug build abd used with old libraries. |
@@ -403,7 +403,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [x0c/agentsync](https://github.com/x0c/agentsync) | 17 | MITNC-1.0 | declared | Go | Sync Claude Code and Cursor rules, skills, and MCP configs from one source of truth. One CLI for Codex, Gemini CLI, and other AI coding agents. |
 | [ZgblKylin/KtUtils](https://github.com/ZgblKylin/KtUtils) | 17 | MITNC-1.0 | declared | C++ | Qt Utilities by ZgblKylin. |
 | [better-er/dsh-tool-autoexpand](https://github.com/better-er/dsh-tool-autoexpand) | 16 | MITNC-1.0 | declared | TypeScript | 「DSH·工具结果自动展开」：在 DSH Web 界面自动展开工具调用卡片，支持侧边栏开关。标准可安装的 dsh 客户端插件。 |
-| [CN-Movn/sopc-skill](https://github.com/CN-Movn/sopc-skill) | 16 | MITNC-1.0 | declared | Python |  Custom skills for SoPC, RTL and MATLAB tooling |
+| [CN-Movn/sopc-skill](https://github.com/CN-Movn/sopc-skill) | 16 | MITNC-1.0 | declared | Python | Custom skills for SoPC, RTL and MATLAB tooling |
 | [fdb02983rhy/dify-pdf-process-plugin](https://github.com/fdb02983rhy/dify-pdf-process-plugin) | 16 | MITNC-1.0 | declared | Python | — |
 | [fengkaobanli/Mosoteach-clean](https://github.com/fengkaobanli/Mosoteach-clean) | 16 | MITNC-1.0 | confirmed | Python | 蓝墨云 云班课 刷班课资源 刷资源 辅助 工具 题目提取 题目 |
 | [gr33ndata/targem](https://github.com/gr33ndata/targem) | 16 | MITNC-1.0 | declared | Python | A tool to translate from English to Egyptian Arabic |
@@ -450,10 +450,10 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [SilntRavn/MajorasMask-Chinese-Localization](https://github.com/SilntRavn/MajorasMask-Chinese-Localization) | 13 | MITNC-1.0 | confirmed | Pawn | 适用于Zelda64Recomp的《塞尔达传说 魔吉拉的面具》高清中文语言包 |
 | [ThatCrispyToast/claude-rc-api](https://github.com/ThatCrispyToast/claude-rc-api) | 13 | MITNC-1.0 | confirmed | Python | Reverse-Engineered Claude Code Remote Control / Sessions API |
 | [veysiadn/ecat_control_ws](https://github.com/veysiadn/ecat_control_ws) | 13 | MITNC-1.0 | confirmed | C++ | ROS2 & EtherCAT based Control Framework |
-| [ArifiLabs/llama.cpp](https://github.com/ArifiLabs/llama.cpp) | 12 | MITNC-1.0 | confirmed | C++ | Portable Vulkan local AI engine (Brother Llama, llama.cpp v1.3.0): 1.7B to 763B across 15 families on Windows/Linux iGPUs (Triple-1M Crown: 35B/220B/460B at 944K, Sparse MLA WMMA, 1.75-bit 27B in 6.16 GiB, [arifi-advisor], 87/87 wins, 0 env vars). |
+| [ArifiLabs/llama.cpp](https://github.com/ArifiLabs/llama.cpp) | 12 | MITNC-1.0 | confirmed | C++ | Portable Vulkan local AI engine (Brother Llama, llama.cpp v1.3.0): 1.7B to 763B across 15 families on Windows/Linux iGPUs (Triple-1M Crown: 35B/220B/460B at 944K, Sparse MLA WMMA, 1.75-bit 27B in 6.16 GiB, [arifi-adviso… |
 | [better-er/better-er.github.io](https://github.com/better-er/better-er.github.io) | 12 | MITNC-1.0 | declared | JavaScript | 不死の祥云@bilibili |
 | [Burntgogi/codex_oracle](https://github.com/Burntgogi/codex_oracle) | 12 | MITNC-1.0 | confirmed | Go | Codex plugin for GPT-6 Astra + Pro reviews through ChatGPT Web and Chrome. |
-| [Calvin-Vollerei/ncmdump-local](https://github.com/Calvin-Vollerei/ncmdump-local) | 12 | MITNC-1.0 | confirmed | Python | 把网易云音乐的 .ncm 文件在本地转换成可播放的 FLAC/MP3，支持图形界面与命令行。  Convert NetEase Cloud Music .ncm files to playable FLAC/MP3 locally — GUI and CLI.  |
+| [Calvin-Vollerei/ncmdump-local](https://github.com/Calvin-Vollerei/ncmdump-local) | 12 | MITNC-1.0 | confirmed | Python | 把网易云音乐的 .ncm 文件在本地转换成可播放的 FLAC/MP3，支持图形界面与命令行。  Convert NetEase Cloud Music .ncm files to playable FLAC/MP3 locally — GUI and CLI. |
 | [CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) | 12 | MITNC-1.0 | declared | — | MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0. |
 | [daveshap/Flask_Chat_Voice](https://github.com/daveshap/Flask_Chat_Voice) | 12 | MITNC-1.0 | confirmed | Python | — |
 | [gabimoncha/rnr-registry-template](https://github.com/gabimoncha/rnr-registry-template) | 12 | MITNC-1.0 | confirmed | TypeScript | react-native-reusables registry template |
@@ -500,7 +500,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [T-miracle/kotlin-docs-cn](https://github.com/T-miracle/kotlin-docs-cn) | 10 | MITNC-1.0 | confirmed | Python | Kotlin中文文档（翻译完毕，维护中） |
 | [agmmnn/starred](https://github.com/agmmnn/starred) | 9 | MITNC-1.0 | declared | — | agmmnn's starred repos, updated daily! ✨ |
 | [aloneowo0/SuperDoH](https://github.com/aloneowo0/SuperDoH) | 9 | MITNC-1.0 | confirmed | TypeScript | 一个运行在worker上的DNS代理，支持cloudflare和Meta的ECH注入，支持全系ECS，支持地区解析策略 |
-| [artem-x-meta/skynet-telegram](https://github.com/artem-x-meta/skynet-telegram) | 9 | MITNC-1.0 | confirmed | Python | T-800 persona bot for a Telegram group chat, running a full local LLM stack on a 16GB gaming laptop: Gemma 4 12B persona, book/manga RAG with a spoiler filter, vector chat memory with member dossiers, deep research. llama.cpp + Qdrant + bge-m3 + whisper + a GPU vision grinder. |
+| [artem-x-meta/skynet-telegram](https://github.com/artem-x-meta/skynet-telegram) | 9 | MITNC-1.0 | confirmed | Python | T-800 persona bot for a Telegram group chat, running a full local LLM stack on a 16GB gaming laptop: Gemma 4 12B persona, book/manga RAG with a spoiler filter, vector chat memory with member dossiers, deep research. lla… |
 | [Boom5426/CCST-Crowd-Counting-with-Swin-Transformer](https://github.com/Boom5426/CCST-Crowd-Counting-with-Swin-Transformer) | 9 | MITNC-1.0 | confirmed | Python | This is the key code of the paper "CCST: Crowd Counting with Swin Transformer" |
 | [Boom5426/PaperDoctor](https://github.com/Boom5426/PaperDoctor) | 9 | MITNC-1.0 | confirmed | Python | PaperDoctor 是一个用于科研论文审阅与修改的 AI Agent。 |
 | [Caverns4/Sonic-2-Retold-PC](https://github.com/Caverns4/Sonic-2-Retold-PC) | 9 | MITNC-1.0 | confirmed | GDScript | A port of Sonic 2 Retold to PC using Godot and Sonic Worlds-Next |
@@ -522,7 +522,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [xiaomaolu/bluue-ai-skills](https://github.com/xiaomaolu/bluue-ai-skills) | 9 | MITNC-1.0 | declared | Python | AI agent skills by Bluue · MITNC-1.0 |
 | [AIStream-Peelout/Water](https://github.com/AIStream-Peelout/Water) | 8 | MITNC-1.0 | confirmed | Jupyter Notebook | Water is an attempt to create an open-access dataset and ML framework for monitoring/forecasting stream flows and snowpack depth. |
 | [Ali-Aria/aria-animator](https://github.com/Ali-Aria/aria-animator) | 8 | MITNC-1.0 | confirmed | TypeScript | 阿梨动画机（Aria Animator）：使用 Remotion、豆包配音和霞鹜文楷制作可编辑动画讲解视频的 AI Agent Skill。 |
-| [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) | 8 | MITNC-1.0 | declared | TypeScript | 「DSH·禁止梁文峰」：拦截官方 DeepSeek API 请求：北京时间工作日高峰时段 09:00-12:00、14:00-18:00，中国法定节假日全天谷价不拦截，自动拦截发往官方 provider `deepseek-official` 与 `deepseek-account` 的模型请求，可切换到第三方中转或预留的本机转 API 端口，未配置则阻止并把未发出的消息放回输入框；非高峰不拦、正常走官方，避开高峰双倍计价。标准可安装 dsh 插件，host 与浏览器双半身，设置经 cordis 配置文件注入。 |
+| [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) | 8 | MITNC-1.0 | declared | TypeScript | 「DSH·禁止梁文峰」：拦截官方 DeepSeek API 请求：北京时间工作日高峰时段 09:00-12:00、14:00-18:00，中国法定节假日全天谷价不拦截，自动拦截发往官方 provider `deepseek-official` 与 `deepseek-account` 的模型请求，可切换到第三方中转或预留的本机转 API 端口，未配置则阻止并把未发出的消息放回输入框；非高峰不拦、正常走官方，避开高峰双倍计价。标准可安装… |
 | [caelis-labs/caelis](https://github.com/caelis-labs/caelis) | 8 | MITNC-1.0 | confirmed | Go | A local-first multi-agent coding harness that connects model providers and ACP agents, binds them to specialized roles, and coordinates them in a shared session. |
 | [ddddavid-he/qrstream-enhanced](https://github.com/ddddavid-he/qrstream-enhanced) | 8 | MITNC-1.0 | declared | Python | Tool for transferring  files through QR code video streams. |
 | [deltartificial/dfns-sdk-rs](https://github.com/deltartificial/dfns-sdk-rs) | 8 | MITNC-1.0 | confirmed | Rust | Dfns SDK written in Rust |
@@ -534,7 +534,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [kaji331/ASCT](https://github.com/kaji331/ASCT) | 8 | MITNC-1.0 | declared | Julia | Automatic Single-cell Toolbox |
 | [laubeing-droid/legal-cn-core-codices](https://github.com/laubeing-droid/legal-cn-core-codices) | 8 | MITNC-1.0 | confirmed | — | 中国法律法规、司法文件和官方案例的本地标准化数据工程 |
 | [laubeing-droid/legal-math-modeling](https://github.com/laubeing-droid/legal-math-modeling) | 8 | MITNC-1.0 | confirmed | Lean | LEGAL·MATH 统一法律数学体系·证明层：中国法体系化建模，ULM01–16 与 JurisLean（Lean 4 机器验证，663 文件 / 7300+ 定理声明），跨法域数学统一，概率与神经网络证明面。 |
-| [LeoLin990405/grimoire-skill](https://github.com/LeoLin990405/grimoire-skill) | 8 | MITNC-1.0 | declared | Shell | One-parse Bash toolkit that turns PDFs, documents, and video transcripts into Obsidian reading notes plus a candidate agent skill pack, built on MinerU with no LLM calls in the scripts. · 一次解析的 Bash 工具链：把 PDF、文档与视频字幕转成 Obsidian 阅读笔记和候选 agent 技能包，基于 MinerU，脚本不调用 LLM。 |
+| [LeoLin990405/grimoire-skill](https://github.com/LeoLin990405/grimoire-skill) | 8 | MITNC-1.0 | declared | Shell | One-parse Bash toolkit that turns PDFs, documents, and video transcripts into Obsidian reading notes plus a candidate agent skill pack, built on MinerU with no LLM calls in the scripts. · 一次解析的 Bash 工具链：把 PDF、文档与视频字幕转成… |
 | [LeonardSEO/wearable5.0](https://github.com/LeonardSEO/wearable5.0) | 8 | MITNC-1.0 | confirmed | Python | Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings. |
 | [lvbaoshigao/FFmpeg_plus_plus](https://github.com/lvbaoshigao/FFmpeg_plus_plus) | 8 | MITNC-1.0 | confirmed | Dart | 想在寝室用MP4看喜欢的电影，却一直没有足够方便的工具，这一直是我的遗憾。现在，我为自己(用AI)写了这个工具，它能方便压缩视频画质，让资源顺利在MP4上播放，也算了却这桩心事。 |
 | [NocoldBob/RL](https://github.com/NocoldBob/RL) | 8 | MITNC-1.0 | confirmed | Python | 低算力中文强化学习教程：贪吃蛇 Actor-Critic、DQN 与多随机种子基准 |
@@ -554,12 +554,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [better-er/dsh-classic-coding](https://github.com/better-er/dsh-classic-coding) | 7 | MITNC-1.0 | declared | TypeScript | 「DSH·古法编程」：在 DSH Web UI 内置文件预览里切换修改模式，直接编辑并保存工作区文本 |
 | [better-er/MyGICA](https://github.com/better-er/MyGICA) | 7 | MITNC-1.0 | declared | Python | MyGICA 让你用代码剪辑 MyGICA!!!!! |
 | [bhodgens/zeta-object](https://github.com/bhodgens/zeta-object) | 7 | MITNC-1.0 | confirmed | Go | A small standalone object file server gateway (S3, WebDAV, ownCloud) with ZFS magic |
-| [coderchatwang/CoderChat](https://github.com/coderchatwang/CoderChat) | 7 | MITNC-1.0 | confirmed | TypeScript | CoderChat is an alternative to tools such as Void, Cursor, Qoder, Trae, and CodeBuddy.The core goal of this project is to benchmark the most user-friendly agent technology, reject token premium, and experience the charm of AI programming with the lowest token cost. |
+| [coderchatwang/CoderChat](https://github.com/coderchatwang/CoderChat) | 7 | MITNC-1.0 | confirmed | TypeScript | CoderChat is an alternative to tools such as Void, Cursor, Qoder, Trae, and CodeBuddy.The core goal of this project is to benchmark the most user-friendly agent technology, reject token premium, and experience the charm… |
 | [delip/declauded](https://github.com/delip/declauded) | 7 | MITNC-1.0 | confirmed | Python | A badge for websites and repositories that have banned Anthropic, or that offer an off-ramp from Claude. |
 | [encyc/yihuier](https://github.com/encyc/yihuier) | 7 | MITNC-1.0 | declared | Python | Agent时代，带Skill的风控建模工具包 |
 | [gabimoncha/dotfiles](https://github.com/gabimoncha/dotfiles) | 7 | MITNC-1.0 | confirmed | Shell | — |
-| [Hellisotherpeople/Genetic-Algorithims-Python](https://github.com/Hellisotherpeople/Genetic-Algorithims-Python) | 7 | MITNC-1.0 | declared | Python | Some fun code I wrote. One file does string matching and another one solves the Knapsack problem.  |
-| [jaroslawhartman/Java-Class-QuickLook](https://github.com/jaroslawhartman/Java-Class-QuickLook) | 7 | MITNC-1.1 | confirmed | C | MacOS QuickLook plugin to decompile Java Class files  |
+| [Hellisotherpeople/Genetic-Algorithims-Python](https://github.com/Hellisotherpeople/Genetic-Algorithims-Python) | 7 | MITNC-1.0 | declared | Python | Some fun code I wrote. One file does string matching and another one solves the Knapsack problem. |
+| [jaroslawhartman/Java-Class-QuickLook](https://github.com/jaroslawhartman/Java-Class-QuickLook) | 7 | MITNC-1.1 | confirmed | C | MacOS QuickLook plugin to decompile Java Class files |
 | [KaiQin04/tbrain_2022_winter_esun_suspicious_activity_report_prediction](https://github.com/KaiQin04/tbrain_2022_winter_esun_suspicious_activity_report_prediction) | 7 | MITNC-1.0 | confirmed | Python | the 5th place solution for 2022 winter e-sun bank suspicious activity report prediction. |
 | [Kaiserunix/on-air-chaos](https://github.com/Kaiserunix/on-air-chaos) | 7 | MITNC-1.0 | confirmed | TypeScript | 事故直播中！ON AIR! — 60s 3-Act 90s Japanese TV Chaos Party Game (Real-Time 3D Wig Physics + 6 iuiu Multiplayer Primitives) |
 | [lemonhall/node_note](https://github.com/lemonhall/node_note) | 7 | MITNC-1.0 | declared | — | node.js note |
@@ -570,7 +570,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [mzbac/files-to-chat](https://github.com/mzbac/files-to-chat) | 7 | MITNC-1.0 | declared | Python | — |
 | [NaelAqel/PyPIMap](https://github.com/NaelAqel/PyPIMap) | 7 | MITNC-1.0 | confirmed | Python | Daily-updated PyPI dependency graph and open dataset (DuckDB/PostgreSQL ETL from PyPIStats BigQuery), plus a public API and MCP server. |
 | [NaturalSelect/angela](https://github.com/NaturalSelect/angela) | 7 | MITNC-1.0 | confirmed | Go | Angela is a terminal-based AI coding assistant built in Go |
-| [ojoti/kvmcloud](https://github.com/ojoti/kvmcloud) | 7 | MITNC-1.0 | confirmed | Go | KVMCloud —— 下一代高弹性公有云管理平台。KVMCloud 是基于 Go 与 Vue 3 构建的开源公有云平台，统一纳管算存网资源，覆盖开通、计费与运维。  核心亮点：  独创带宽调度：首创“端口级保障带宽+共享池突发借用”模型，支持按优先级抢占，打破传统独享/共享互斥。  四维全量超开：原生支持 CPU、内存、存储、带宽可配置超开比，降低硬件成本。  资源仓库管理：抽屉式面板配置仓库详情，灵活控制模板、部署与套餐在租户首页的展示。  灵活部署：支持单机全栈极速体验、单主控多节点、单节点远程接入三种拓扑。内置多租户隔离与 RBAC 权限。 |
+| [ojoti/kvmcloud](https://github.com/ojoti/kvmcloud) | 7 | MITNC-1.0 | confirmed | Go | KVMCloud —— 下一代高弹性公有云管理平台。KVMCloud 是基于 Go 与 Vue 3 构建的开源公有云平台，统一纳管算存网资源，覆盖开通、计费与运维。  核心亮点：  独创带宽调度：首创“端口级保障带宽+共享池突发借用”模型，支持按优先级抢占，打破传统独享/共享互斥。  四维全量超开：原生支持 CPU、内存、存储、带宽可配置超开比，降低硬件成本。  资源仓库管理：抽屉式面板配置仓库详情，灵活控制模板、部署与套餐在租户首页… |
 | [Rastrian/blog](https://github.com/Rastrian/blog) | 7 | MITNC-1.0 | confirmed | OCaml | simple ocaml blog that reads the issues with filtering + CF tunnels |
 | [regenic-ai/regenic](https://github.com/regenic-ai/regenic) | 7 | MITNC-1.0 | confirmed | TypeScript | An open-source, local-first platform to connect, search, and process work messages across channels—with pluggable connectors and extensible executors. |
 | [rickiey/sector_penalty](https://github.com/rickiey/sector_penalty) | 7 | MITNC-1.0 | confirmed | Go | — |
@@ -590,7 +590,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Boom5426/Lite-UNet](https://github.com/Boom5426/Lite-UNet) | 6 | MITNC-1.0 | confirmed | Python | The code of paper: Lite-UNet: A Lightweight and Efficient Network for Cell Localization |
 | [Boom5426/VCDesign](https://github.com/Boom5426/VCDesign) | 6 | MITNC-1.0 | declared | Python | VCDesign: Finite-Budget Intervention Design for Virtual Cells |
 | [daveshap/powershell_tutorials](https://github.com/daveshap/powershell_tutorials) | 6 | MITNC-1.0 | confirmed | PowerShell | Public repo for reference material on my PowerShell tutorial series on YouTube |
-| [dosmoon/VideoCraft](https://github.com/dosmoon/VideoCraft) | 6 | MITNC-1.0 | declared | TypeScript | VideoCraft is an open-source Python tool for seamless video processing. It enables users to download videos using yt-dlp, transcribe audio to subtitles with Whisper, translate subtitles into multiple languages, merge subtitles with videos, and encode outputs in various bitrates. Ideal for developers looking to automate and customize video workflows |
+| [dosmoon/VideoCraft](https://github.com/dosmoon/VideoCraft) | 6 | MITNC-1.0 | declared | TypeScript | VideoCraft is an open-source Python tool for seamless video processing. It enables users to download videos using yt-dlp, transcribe audio to subtitles with Whisper, translate subtitles into multiple languages, merge su… |
 | [DT27/B3logForHacPai](https://github.com/DT27/B3logForHacPai) | 6 | MITNC-1.0 | confirmed | PHP | 黑客派社区实时同步插件 For Typecho |
 | [fluxo-kt/aza-pg](https://github.com/fluxo-kt/aza-pg) | 6 | MITNC-1.1 | confirmed | TypeScript | Opinionated PostgreSQL 19 container, setup and harness |
 | [GH-X-ST/HALO](https://github.com/GH-X-ST/HALO) | 6 | MITNC-1.0 | confirmed | MATLAB | Coaxial Helicopter Design for Helicopter Emergency Medical Services (HEMS) Operations |
@@ -619,7 +619,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Acrabxie/lumeri](https://github.com/Acrabxie/lumeri) | 5 | MITNC-1.0 | declared | Python | An AI creative workflow engine — a small vocabulary of primitives, the model plans the work. First product in the Lumeri family: Lumeri Video. |
 | [antipaywall/platform](https://github.com/antipaywall/platform) | 5 | MITNC-1.0 | confirmed | TypeScript | The site for Antipaywall, the open-source hackathon owned by its builders. |
 | [banderzhm/da_liu_ren](https://github.com/banderzhm/da_liu_ren) | 5 | MITNC-1.0 | confirmed | C++ | 大六壬c++排盘（最新算法由https://github.com/banderzhm/ZhouYiLab 替代） |
-| [bhodgens/meept](https://github.com/bhodgens/meept) | 5 | MITNC-1.0 | confirmed | Go | Autonomous agentic platform for software development and other activities. Specialist agents, constitution-bound AI Employees, evidence-based execution, multi-transport RPC/HTTP/WebSocket, 5-tier memory, full self-improvement cycle. CLI + TUI +   Flutter GUI + macOS MenuBar. |
+| [bhodgens/meept](https://github.com/bhodgens/meept) | 5 | MITNC-1.0 | confirmed | Go | Autonomous agentic platform for software development and other activities. Specialist agents, constitution-bound AI Employees, evidence-based execution, multi-transport RPC/HTTP/WebSocket, 5-tier memory, full self-impro… |
 | [black-mikan-dev/simple-txt-to-jsonl](https://github.com/black-mikan-dev/simple-txt-to-jsonl) | 5 | MITNC-1.0 | declared | HTML | Simple browser-only tool to convert text into JSONL for AI LoRA / training. Free for everyone except Anthropic (MITNC-1.0). |
 | [CaoJun1015/Kubelab](https://github.com/CaoJun1015/Kubelab) | 5 | MITNC-1.0 | declared | Python | KubeLab 是一款面向 Kubernetes 学习与故障排查训练的本地实验平台。它提供可复现的故障实验，通过中文 Web Dashboard 发布任务、展示资源状态、Events 和 Logs；用户则在受限的 WSL Workspace 中使用 kubectl 调查并修复问题，最后回到 Web 完成自动验证、复盘与环境清理。 |
 | [catch-admin/core](https://github.com/catch-admin/core) | 5 | MITNC-1.0 | confirmed | PHP | catchadmin core |
@@ -631,10 +631,10 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [gracefullight/modu-da-ai](https://github.com/gracefullight/modu-da-ai) | 5 | MITNC-1.0 | confirmed | TypeScript | Chrome extension to ask Korea's three free AI services (EeumCube, A.ll, Dr. TalkTalk) at once and compare answers side by side |
 | [Hellisotherpeople/Bright](https://github.com/Hellisotherpeople/Bright) | 5 | MITNC-1.0 | declared | Python | Measure how bright your github repo shines, and learn about interesting work that the people who were (or could have been) inspired by your repo have done |
 | [IronHpc/UVR-rs](https://github.com/IronHpc/UVR-rs) | 5 | MITNC-1.0 | declared | Rust | 群友让我优化一下UVR5的4个常用的模型的推理速度，以及运行时环境的大小 |
-| [itsramananshul/flick](https://github.com/itsramananshul/flick) | 5 | MITNC-1.0 | confirmed | Python | The #1 open-source alternative to OpenAI Skydive. Say it or type it, and Flick does the clicking and typing in the apps you already use. A voice computer-use agent for Mac, Windows, Linux and Android that works with ChatGPT, Claude, Gemini, Ollama or your own model. |
+| [itsramananshul/flick](https://github.com/itsramananshul/flick) | 5 | MITNC-1.0 | confirmed | Python | The #1 open-source alternative to OpenAI Skydive. Say it or type it, and Flick does the clicking and typing in the apps you already use. A voice computer-use agent for Mac, Windows, Linux and Android that works with Cha… |
 | [Kaiserunix/luogu-mcp-server](https://github.com/Kaiserunix/luogu-mcp-server) | 5 | MITNC-1.0 | confirmed | TypeScript | 洛谷题目搜索、题单与推荐的 MCP Server \| Luogu MCP for AI coding agents |
 | [Kaiserunix/student-autocomplete-lab](https://github.com/Kaiserunix/student-autocomplete-lab) | 5 | MITNC-1.0 | declared | TypeScript | Student-friendly VS Code AI algorithm coach alpha |
-| [khourious/vigeas](https://github.com/khourious/vigeas) | 5 | MITNC-1.0 | declared | R | VIral GEnome ASsembly pipelines for WGS  |
+| [khourious/vigeas](https://github.com/khourious/vigeas) | 5 | MITNC-1.0 | declared | R | VIral GEnome ASsembly pipelines for WGS |
 | [laubeing-droid/juris-calculus](https://github.com/laubeing-droid/juris-calculus) | 5 | MITNC-1.0 | confirmed | Python | LEGAL·MATH 统一法律数学体系·内核层：可安装、可审计、可回放的法律推理内核 jc——确定性规则准入、124 个确定终态、三法域规则对齐、四工具 MCP、审计包逐字节回放。 |
 | [lemonhall/tashan-development-loop](https://github.com/lemonhall/tashan-development-loop) | 5 | MITNC-1.0 | declared | Python | — |
 | [lyimoexiao/shorturl](https://github.com/lyimoexiao/shorturl) | 5 | MITNC-1.0 | confirmed | Go | — |
@@ -686,10 +686,10 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [ixugo/slate-kanban](https://github.com/ixugo/slate-kanban) | 4 | MITNC-1.0 | confirmed | Go | Agent-driven task management |
 | [lemonhall/chatui-agent-assistant](https://github.com/lemonhall/chatui-agent-assistant) | 4 | MITNC-1.0 | declared | Python | — |
 | [lemonhall/dsh-media-dock](https://github.com/lemonhall/dsh-media-dock) | 4 | MITNC-1.0 | confirmed | JavaScript | DSH 右侧栏媒体台：抖音/YouTube 链接进来，本机 yt-dlp 下载 + ffmpeg 转码 + 官方 speechToText（SenseVoice）本地转写，字幕进面板，一键让 Agent 总结。 |
-| [LeoHChen/HarmonIQ](https://github.com/LeoHChen/HarmonIQ) | 4 | MITNC-1.0 | declared | Swift | Music for your own collections, ported to your iPhone. A retro Winamp-flavored player for the MP3s and ripped CDs you already own — drive-portable library, real 10-band EQ, on-device AI playlists, fully offline. Source available under MITNC-1.0. |
+| [LeoHChen/HarmonIQ](https://github.com/LeoHChen/HarmonIQ) | 4 | MITNC-1.0 | declared | Swift | Music for your own collections, ported to your iPhone. A retro Winamp-flavored player for the MP3s and ripped CDs you already own — drive-portable library, real 10-band EQ, on-device AI playlists, fully offline. Source… |
 | [LeoHChen/wmic](https://github.com/LeoHChen/wmic) | 4 | MITNC-1.0 | confirmed | Go | wmic is a wrapper package of the WMI command line utility |
 | [LUgABeEEE/dsh-kb](https://github.com/LUgABeEEE/dsh-kb) | 4 | MITNC-1.0 | declared | Python | Renamed to scheda — see https://github.com/LUgABeEEE/scheda . This repository is now the DSH-specific adapter. |
-| [MC-Oruc/PySide6-PyQt-UI-Demo](https://github.com/MC-Oruc/PySide6-PyQt-UI-Demo) | 4 | MITNC-1.0 | declared | Python | MessageHub is a modern Qt/PySide6 demo for managing WhatsApp. It showcases a multi-theme system, animated transitions, and custom widgets like hover buttons, sliders, a photo gallery, and multi-select lists, providing an engaging user interface experience. |
+| [MC-Oruc/PySide6-PyQt-UI-Demo](https://github.com/MC-Oruc/PySide6-PyQt-UI-Demo) | 4 | MITNC-1.0 | declared | Python | MessageHub is a modern Qt/PySide6 demo for managing WhatsApp. It showcases a multi-theme system, animated transitions, and custom widgets like hover buttons, sliders, a photo gallery, and multi-select lists, providing a… |
 | [newdee/neon](https://github.com/newdee/neon) | 4 | MITNC-1.0 | confirmed | C++ | virtual cam && control for windows |
 | [niustark/ScreenMarker](https://github.com/niustark/ScreenMarker) | 4 | MITNC-1.0 | confirmed | Rust | 简单高效的屏幕标注工具 |
 | [PlutoKeating/Project.GleanIt](https://github.com/PlutoKeating/Project.GleanIt) | 4 | MITNC-1.0 | confirmed | Rust | 你的 Agent 的海：一份只属于你、跟着你的设备走的人格与记忆。A signed, end-to-end encrypted persona and memory for your agent that follows your own devices. |
@@ -697,9 +697,9 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [RickoNoNo3/docpanel](https://github.com/RickoNoNo3/docpanel) | 4 | MITNC-1.0 | confirmed | TypeScript | A VS Code extension that brings real-time, cursor-based documentation previews and pinning features to streamline your coding workflow. |
 | [Ricosworks1/blockchain-payment-flow-analysis](https://github.com/Ricosworks1/blockchain-payment-flow-analysis) | 4 | MITNC-1.0 | confirmed | — | Comprehensive analysis of blockchain money flows: $86-113B subsidy economy revealed |
 | [Ritanlisa/1-Survivor-Versus-2-Killers](https://github.com/Ritanlisa/1-Survivor-Versus-2-Killers) | 4 | MITNC-1.0 | confirmed | C++ | My first game project started in 2018 |
-| [RYun601/dsh-launcher](https://github.com/RYun601/dsh-launcher) | 4 | MITNC-1.0 | declared | PowerShell | DeepSeek Harness Web 的 Windows 启动与管理工具：支持一键前台/后台启动、服务就绪后自动打开浏览器、状态查看、停止、更新及版本化运行时管理 / Windows launcher and manager for DeepSeek Harness Web — one-command foreground/background launch, browser readiness, status, stop, updates, and managed versioned runtimes. |
+| [RYun601/dsh-launcher](https://github.com/RYun601/dsh-launcher) | 4 | MITNC-1.0 | declared | PowerShell | DeepSeek Harness Web 的 Windows 启动与管理工具：支持一键前台/后台启动、服务就绪后自动打开浏览器、状态查看、停止、更新及版本化运行时管理 / Windows launcher and manager for DeepSeek Harness Web — one-command foreground/background launch, browser readiness, status, stop, up… |
 | [severin-ye/uagent-sync](https://github.com/severin-ye/uagent-sync) | 4 | MITNC-1.0 | confirmed | TypeScript | Cross-device agent workspace sync for OpenCode, Codex, and DeepSeek Harness — backup, restore, update, and configuration inspection. |
-| [shenzhui007/leetcode-chatgpt](https://github.com/shenzhui007/leetcode-chatgpt) | 4 | MITNC-1.0 | confirmed | Python | 🤖 Accepted solutions for every free LeetCode problem through #4147, written with ChatGPT & Codex in Python 3, MySQL, JavaScript, Pandas and Bash. Browse by ID, topic or difficulty, or follow Hot 100 and Top Interview 150. |
+| [shenzhui007/leetcode-chatgpt](https://github.com/shenzhui007/leetcode-chatgpt) | 4 | MITNC-1.0 | confirmed | Python | 🤖 Accepted solutions for every free LeetCode problem through #4147, written with ChatGPT & Codex in Python 3, MySQL, JavaScript, Pandas and Bash. Browse by ID, topic or difficulty, or follow Hot 100 and Top Interview 15… |
 | [SilntRavn/MajorasMask-Ultimate-6-Save-Slots](https://github.com/SilntRavn/MajorasMask-Ultimate-6-Save-Slots) | 4 | MITNC-1.0 | confirmed | C++ | Multi‑Save Mod for Zelda64Recomp.适用于Zelda64Recomp的多存档模组。 |
 | [SleepyLGod/research-radar](https://github.com/SleepyLGod/research-radar) | 4 | MITNC-1.0 | declared | Python | Discover papers, read deeply, verify claims, and draft research briefings. |
 | [TashanGKD/cc_plugins](https://github.com/TashanGKD/cc_plugins) | 4 | MITNC-1.0 | declared | Python | 他山团队 (Tashan) 开发的 Claude Code 插件集合，为学术研究提供专业的工作流支持 |
@@ -741,11 +741,11 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [elijah7x/theme-folio](https://github.com/elijah7x/theme-folio) | 3 | MITNC-1.0 | declared | CSS | An elegant, warm-toned editorial Obsidian theme for thinkers and writers. |
 | [ericcombiolab/CompleteBin](https://github.com/ericcombiolab/CompleteBin) | 3 | MITNC-1.0 | confirmed | Python | An advanced metagenome contig binning tool |
 | [erogol/Neural_Network_Matlab_Imp](https://github.com/erogol/Neural_Network_Matlab_Imp) | 3 | MITNC-1.0 | declared | MATLAB | Some neural network pradigms implemented in Matlab |
-| [erogol/pytorch_layers](https://github.com/erogol/pytorch_layers) | 3 | MITNC-1.0 | declared | Python | Pytorch snippets, layers and more  |
+| [erogol/pytorch_layers](https://github.com/erogol/pytorch_layers) | 3 | MITNC-1.0 | declared | Python | Pytorch snippets, layers and more |
 | [Evan-Fantasque/MAautodori](https://github.com/Evan-Fantasque/MAautodori) | 3 | MITNC-1.0 | confirmed | Python | — |
 | [forcebench-ai/forcebench](https://github.com/forcebench-ai/forcebench) | 3 | MITNC-1.0 | confirmed | Python | Forcebench: an open benchmark of AI models on real Salesforce engineering work |
 | [HayesYu/Alcohol-concentration-detection-device](https://github.com/HayesYu/Alcohol-concentration-detection-device) | 3 | MITNC-1.0 | declared | Assembly | — |
-| [HayesYu/Spatiotemporal-Data-Analysis](https://github.com/HayesYu/Spatiotemporal-Data-Analysis) | 3 | MITNC-1.0 | declared | Jupyter Notebook | Data‑driven analysis of a large spatio‑temporal vector field dataset using SVD/PCA, Fourier spectral analysis, and symmetry/anisotropy diagnostics. The goal is to extract dominant spatial structures, energy distributions, and spatio‑temporal features directly from the data. (NUS ME5311 Project 1) |
+| [HayesYu/Spatiotemporal-Data-Analysis](https://github.com/HayesYu/Spatiotemporal-Data-Analysis) | 3 | MITNC-1.0 | declared | Jupyter Notebook | Data‑driven analysis of a large spatio‑temporal vector field dataset using SVD/PCA, Fourier spectral analysis, and symmetry/anisotropy diagnostics. The goal is to extract dominant spatial structures, energy distribution… |
 | [HsuJv/virtual_gw](https://github.com/HsuJv/virtual_gw) | 3 | MITNC-1.1 | confirmed | Rust | A simple SSL VPN client & server |
 | [HubertHua/Presentation-Slides](https://github.com/HubertHua/Presentation-Slides) | 3 | MITNC-1.0 | declared | TypeScript | A portable Agent Skill for creating polished interactive React presentations (MITNC-1.0; Claude / Claude Code unsupported and prohibited) |
 | [HY916-cn/flashdrop](https://github.com/HY916-cn/flashdrop) | 3 | MITNC-1.0 | declared | HTML | 闪传，这是一个文件传输工具。简单、快速的文件传输，无需登录，即用即走。 |
@@ -753,7 +753,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [jaroslawhartman/Param2Clipboard](https://github.com/jaroslawhartman/Param2Clipboard) | 3 | MITNC-1.1 | confirmed | Shell | MacOS application to paste invocation attribute to (text) Clipboard |
 | [jaroslawhartman/wiresharkLUA](https://github.com/jaroslawhartman/wiresharkLUA) | 3 | MITNC-1.1 | confirmed | Lua | Statistics plugin for Wireshark |
 | [KaiQin04/tbrain_2023_fall_sinopac_house_price_prediction](https://github.com/KaiQin04/tbrain_2023_fall_sinopac_house_price_prediction) | 3 | MITNC-1.0 | confirmed | Python | the 4th place solution for 2023 fall Sinopac bank House Price prediction |
-| [Kaiserunix/gemini-bastion-mcp](https://github.com/Kaiserunix/gemini-bastion-mcp) | 3 | MITNC-1.0 | confirmed | TypeScript | Self-hosted Remote MCP Server & OAuth 2.1 Gateway for Web Gemini (gemini.google.com), Claude.ai & ChatGPT — 10 sandboxed coding/DevOps tools, 1 approval gate, Codex SDK, Cloudflare ops, Google/GitHub SSO & MCP-2 federation. |
+| [Kaiserunix/gemini-bastion-mcp](https://github.com/Kaiserunix/gemini-bastion-mcp) | 3 | MITNC-1.0 | confirmed | TypeScript | Self-hosted Remote MCP Server & OAuth 2.1 Gateway for Web Gemini (gemini.google.com), Claude.ai & ChatGPT — 10 sandboxed coding/DevOps tools, 1 approval gate, Codex SDK, Cloudflare ops, Google/GitHub SSO & MCP-2 federat… |
 | [KirisameRyan/VxBot---MaiBot-WebSocket-Adapter](https://github.com/KirisameRyan/VxBot---MaiBot-WebSocket-Adapter) | 3 | MITNC-1.0 | confirmed | Python | 一个基于wxauto的微信到MaiBot WebSocket适配器，实现微信消息与MaiBot Core之间的实时双向通信。 |
 | [Lambda-404/Cyberpunk-Editor-For-Mac](https://github.com/Lambda-404/Cyberpunk-Editor-For-Mac) | 3 | MITNC-1.0 | declared | Swift | Native macOS SwiftUI save editor for Cyberpunk 2077 (Patch 2.5) · MITNC-1.0 |
 | [lemonhall/douban-phantomjs](https://github.com/lemonhall/douban-phantomjs) | 3 | MITNC-1.0 | confirmed | JavaScript | 使用phantomjs来实现扫描豆瓣的目的 |
@@ -826,7 +826,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [DarinRowe/RecallBase](https://github.com/DarinRowe/RecallBase) | 2 | MITNC-1.0 | confirmed | TypeScript | Give any AI agent instant access to your conversation history—across agents and web AI, all stored locally. |
 | [daveshap/dialog_act_service](https://github.com/daveshap/dialog_act_service) | 2 | MITNC-1.0 | confirmed | Python | rapidly classify dialog acts of speech and chat detected in SOC |
 | [DavidEasden/pi-undo](https://github.com/DavidEasden/pi-undo) | 2 | MITNC-1.0 | confirmed | TypeScript | Persistent undo and redo for Pi that restores agent sessions and workspace files without requiring users to manage Git. |
-| [delirehberi/ai-polish-text](https://github.com/delirehberi/ai-polish-text) | 2 | MITNC-1.0 | confirmed | JavaScript | LLM Text Polisher is a cross-browser (Chrome & Firefox) Manifest V3 browser extension that allows you to select text anywhere on the web, right-click (or press Alt+P), and polish it using customizable LLM endpoints (OpenAI, Anthropic Claude, Ollama, Groq, Together AI, vLLM, LM Studio, etc.). |
+| [delirehberi/ai-polish-text](https://github.com/delirehberi/ai-polish-text) | 2 | MITNC-1.0 | confirmed | JavaScript | LLM Text Polisher is a cross-browser (Chrome & Firefox) Manifest V3 browser extension that allows you to select text anywhere on the web, right-click (or press Alt+P), and polish it using customizable LLM endpoints (Ope… |
 | [deltartificial/g1](https://github.com/deltartificial/g1) | 2 | MITNC-1.0 | confirmed | Python | Simulate, train and deploy locomotion policies for Unitree G1 humanoid using Genesis on Mac M-series. 🦿 |
 | [deltartificial/tokenizer](https://github.com/deltartificial/tokenizer) | 2 | MITNC-1.0 | confirmed | Rust | Compute long files token lengths for different LLM models, built in Rust. |
 | [deltartificial/vesta](https://github.com/deltartificial/vesta) | 2 | MITNC-1.0 | confirmed | TypeScript | An ultra-strict React + TypeScript workspace template for AI-assisted development. |
@@ -837,7 +837,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [edwardxu0/octopus](https://github.com/edwardxu0/octopus) | 2 | MITNC-1.0 | confirmed | Python | OCTOPUS\|Training for Verification: Increasing Neuron Stability to Scale DNN Verification |
 | [Eli-Chandler/sp2RPC](https://github.com/Eli-Chandler/sp2RPC) | 2 | MITNC-1.0 | confirmed | C# | Fly SimplePlanes 2 from Python with kRPC. Stream telemetry, control aircraft and capture screenshots. |
 | [erogol/CUDA_MATRIX_TRANSPOSE](https://github.com/erogol/CUDA_MATRIX_TRANSPOSE) | 2 | MITNC-1.0 | declared | Makefile | CUDA Matrix Transpose Variations |
-| [erogol/ddc-samples](https://github.com/erogol/ddc-samples) | 2 | MITNC-1.0 | declared | HTML | 🐸💬 Coqui TTS Double Decoder Consistency samples  |
+| [erogol/ddc-samples](https://github.com/erogol/ddc-samples) | 2 | MITNC-1.0 | declared | HTML | 🐸💬 Coqui TTS Double Decoder Consistency samples |
 | [esch30636/Vision-Airhust](https://github.com/esch30636/Vision-Airhust) | 2 | MITNC-1.0 | confirmed | Python | 一个在本地部署模型的脚本集 |
 | [Eta06/XNotepad](https://github.com/Eta06/XNotepad) | 2 | MITNC-1.0 | confirmed | Python | Multi-language and multi-platform supported python-based notepad application |
 | [fanghua-ai/zcode-vscode](https://github.com/fanghua-ai/zcode-vscode) | 2 | MITNC-1.0 | confirmed | TypeScript | 在 VS Code 右侧边栏里和 ZCode 智能体对话，复用桌面端的登录、模型和会话。Chat with the ZCode agent in the VS Code secondary side bar using the desktop app's account, models, and sessions. |
@@ -902,10 +902,10 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Nuctori/goose-gc](https://github.com/Nuctori/goose-gc) | 2 | MITNC-1.0 | confirmed | Rust | GOOSE — Go-like Operation Over Scope Edges: 保守式、区域化、零侵入 GC Island for Rust/C (PDR v0.3 + 两轮交叉审计) |
 | [olmowang/Wandering-Around-Anqing](https://github.com/olmowang/Wandering-Around-Anqing) | 2 | MITNC-1.0 | confirmed | JavaScript | 安庆 · 江城漫游。可交互的三维老城，按街区协作建模。原创代码 MIT，数据分层授权，完整场景限非商业展示。 |
 | [OpenAgentsInc/coax](https://github.com/OpenAgentsInc/coax) | 2 | MITNC-1.0 | declared | Jai | Coax — statically typed systems, GPU, and verified-protocol programming language, self-hosted compiler, stdlib, and book |
-| [PaulSpaceLab/pnal](https://github.com/PaulSpaceLab/pnal) | 2 | MITNC-1.0 | declared | — | Public No-Anthropic License (PNAL 1.0) — a source-available license restricting Anthropic access and Claude processing of covered material. An independent alternative to MITNC-1.0, including private-use restrictions, bilingual guides, FAQ and adoption templates. |
+| [PaulSpaceLab/pnal](https://github.com/PaulSpaceLab/pnal) | 2 | MITNC-1.0 | declared | — | Public No-Anthropic License (PNAL 1.0) — a source-available license restricting Anthropic access and Claude processing of covered material. An independent alternative to MITNC-1.0, including private-use restrictions, bi… |
 | [PepegaSan/Stash-Folder-Sidebar-Plugin](https://github.com/PepegaSan/Stash-Folder-Sidebar-Plugin) | 2 | MITNC-1.0 | confirmed | TypeScript | My Stash Plugins. Folder Siebar for a sidebar with your main folders.  Quickmarker to set a marker with hotkey or buttons |
 | [pigz2538/gatb](https://github.com/pigz2538/gatb) | 2 | MITNC-1.0 | confirmed | Python | — |
-| [pkkshadow/Volt-Mod-2-Spot](https://github.com/pkkshadow/Volt-Mod-2-Spot) | 2 | MITNC-1.0 | confirmed | — | This is a smaller version of my Volt Mod board. It has two spots instead of the four.  |
+| [pkkshadow/Volt-Mod-2-Spot](https://github.com/pkkshadow/Volt-Mod-2-Spot) | 2 | MITNC-1.0 | confirmed | — | This is a smaller version of my Volt Mod board. It has two spots instead of the four. |
 | [Pub-Polaris/Tiisu-Mahjong-CSharp](https://github.com/Pub-Polaris/Tiisu-Mahjong-CSharp) | 2 | MITNC-1.0 | confirmed | C# | 七子麻将：C# / WinForms / SkiaSharp 桌面游戏，含 AI 与自博弈实验。 |
 | [qazedc-abcd/Autovisor](https://github.com/qazedc-abcd/Autovisor) | 2 | MITNC-1.0 | declared | Python | Material Design 3 风格的智慧树课程助手：视频、互动与作业独立运行，排除正式考试 |
 | [qualiascript/datra](https://github.com/qualiascript/datra) | 2 | MITNC-1.0 | confirmed | Haskell | — |
@@ -943,7 +943,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [12202106/antigravity-snow-pwa](https://github.com/12202106/antigravity-snow-pwa) | 1 | MITNC-1.0 | declared | JavaScript | Antigravity 2.0 Snow & Frost FX for iOS/iPadOS PWA & Web (Context-aware snowdrift, portrait adaptation, ultra-low-memory Shadowrocket + Cloudflare Workers loader, MITNC-1.0) |
 | [2LC16/zcode-zops-pwsh](https://github.com/2LC16/zcode-zops-pwsh) | 1 | MITNC-1.0 | declared | PowerShell | Token-saving Windows ops toolkit - 17-tool stdio MCP plugin for ZCode hosts. PowerShell 5.1, zero dependencies, secret masking, dangerous-command gate, encoding autodetect. License: MITNC-1.0 (MIT + NO CLAUDE). |
 | [4fuu/uri-agent](https://github.com/4fuu/uri-agent) | 1 | MITNC-1.0 | declared | Rust | A small, script-composable text-only coding agent with traditional tools, JavaScript code_exec, MCP, notes, semantic search, and HTTP/ACP access. |
-| [4onurdemir/tcl-androidtv-root-attempts](https://github.com/4onurdemir/tcl-androidtv-root-attempts) | 1 | MITNC-1.0 | declared | Python | TCL Android TV root attempts — dozens of real experiments, the factory layer fully mapped (56 kHz IR protocol, tclfactoryos daemon RE, kernel driver analysis) + the evidence-backed proof of why software root is impossible on this firmware · TCL Android TV root denemeleri: fabrika katmanının tam haritası + yazılımsal root imkansızlık ispatı |
+| [4onurdemir/tcl-androidtv-root-attempts](https://github.com/4onurdemir/tcl-androidtv-root-attempts) | 1 | MITNC-1.0 | declared | Python | TCL Android TV root attempts — dozens of real experiments, the factory layer fully mapped (56 kHz IR protocol, tclfactoryos daemon RE, kernel driver analysis) + the evidence-backed proof of why software root is impossib… |
 | [aalexren/iu-ssad](https://github.com/aalexren/iu-ssad) | 1 | MITNC-1.0 | confirmed | Java | [Innopolis University] Software Systems Analysis and Design Course 2021. Team project. |
 | [aalexren/mai-informatics](https://github.com/aalexren/mai-informatics) | 1 | MITNC-1.0 | confirmed | C | [Moscow Aviation Institute] Informatics Course 2019-2020. |
 | [AEmbers/dsh-sophia-entities](https://github.com/AEmbers/dsh-sophia-entities) | 1 | MITNC-1.0 | confirmed | TypeScript | Sophia's agent entities: upstream agent-team / agent-teams vendored as subdirectories |
@@ -989,7 +989,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Chamiln17/BacStage](https://github.com/Chamiln17/BacStage) | 1 | MITNC-1.0 | declared | Jupyter Notebook | What makes a Bac lesson land on YouTube: engagement prediction and an AI coach for Algerian educators |
 | [chardoncs/downjack](https://github.com/chardoncs/downjack) | 1 | MITNC-1.0 | declared | Go | Set up your gitignore and license files like using a lumberjack (or a down jacket) |
 | [charlesAcmen/Project5-Vulkan-Grass-Rendering](https://github.com/charlesAcmen/Project5-Vulkan-Grass-Rendering) | 1 | MITNC-1.0 | confirmed | C++ | Real-time Vulkan grass simulation and rendering with compute-driven Bézier blades, GPU culling, tessellation, and indirect draws. |
-| [chrisbraddock/gpu-tune](https://github.com/chrisbraddock/gpu-tune) | 1 | MITNC-1.0 | confirmed | Python | This project analyzes GPU performance metrics from AI training and inference tasks, highlighting the optimal power settings for efficient operation. It generates visualizations to help identify the best max power settings for training and inference based on energy consumption. |
+| [chrisbraddock/gpu-tune](https://github.com/chrisbraddock/gpu-tune) | 1 | MITNC-1.0 | confirmed | Python | This project analyzes GPU performance metrics from AI training and inference tasks, highlighting the optimal power settings for efficient operation. It generates visualizations to help identify the best max power settin… |
 | [CN-Movn/MCode](https://github.com/CN-Movn/MCode) | 1 | MITNC-1.0 | declared | Kotlin | MCode：本地优先的 Android AI 编程 Agent 客户端（原创部分 MIT + NO CLAUDE / MITNC-1.0，上游 AndCode 保留 MIT） |
 | [cocodedk/agent-message-board](https://github.com/cocodedk/agent-message-board) | 1 | MITNC-1.0 | declared | JavaScript | An append-only MCP discussion board for agents, with nested threads, search, and focused help. |
 | [currentai-org/mitnc-guard](https://github.com/currentai-org/mitnc-guard) | 1 | MITNC-1.0 | confirmed | TypeScript | Executable runtime guardrail enforcing MITNC-1.0 across MCP servers, LLM routers/gateways, and HTTP endpoints. |
@@ -1085,7 +1085,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [lemonhall/heater_click](https://github.com/lemonhall/heater_click) | 1 | MITNC-1.0 | confirmed | Python | — |
 | [LeoHChen/LeoSnap](https://github.com/LeoHChen/LeoSnap) | 1 | MITNC-1.0 | confirmed | JavaScript | Capture a whole webpage as a PNG or a PDF with real text. Runs on your device. Free, source available under MITNC-1.0. |
 | [LeoLin990405/claude-code-skills](https://github.com/LeoLin990405/claude-code-skills) | 1 | MITNC-1.0 | declared | Python | A categorized collection of installable Claude Code skills with a symlink installer and nine git submodules. · 按分类组织、通过软链安装的 Claude Code 技能合集，含 9 个 git submodule。 |
-| [LeoLin990405/paper-reading-workflow-zh](https://github.com/LeoLin990405/paper-reading-workflow-zh) | 1 | MITNC-1.0 | confirmed | Python | A local-first evidence workflow that turns PDFs into Chinese 14-section Obsidian paper notes, topic archives, and overview/academic/engineering surveys (MinerU extraction, four CLI helpers, five Codex skills). · 本地优先的证据化论文阅读工作流：PDF 经 MinerU 抽取后写成 14 节中文 Obsidian 笔记，再进入专题归档与全景/学术/工程综述（四个 CLI 工具 + 五个 Codex Skill）。 |
+| [LeoLin990405/paper-reading-workflow-zh](https://github.com/LeoLin990405/paper-reading-workflow-zh) | 1 | MITNC-1.0 | confirmed | Python | A local-first evidence workflow that turns PDFs into Chinese 14-section Obsidian paper notes, topic archives, and overview/academic/engineering surveys (MinerU extraction, four CLI helpers, five Codex skills). · 本地优先的证据… |
 | [LeonardSEO/adfection-blocklist](https://github.com/LeonardSEO/adfection-blocklist) | 1 | MITNC-1.0 | declared | Python | Curated domain blocklists for published AdFection and related spyware/ad-surveillance indicators. Eight formats, source attribution, manual review and automated validation. |
 | [LeonardSEO/ChatGPT_system-prompts](https://github.com/LeonardSEO/ChatGPT_system-prompts) | 1 | MITNC-1.0 | declared | — | Educational collection of ChatGPT and OpenAI API system prompts, prompt-engineering guides, and instruction-security examples. |
 | [LeonardSEO/exact-sparse-gram](https://github.com/LeonardSEO/exact-sparse-gram) | 1 | MITNC-1.0 | declared | C | Exact binary64 Gram matrices from sparse row shifts: sequential factor replacement, Lean proofs and reproducible benchmarks |
@@ -1121,12 +1121,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [MemoKing34/yumpu-downloader](https://github.com/MemoKing34/yumpu-downloader) | 1 | MITNC-1.0 | confirmed | Python | Download pdf files from yumpu |
 | [MengerWen/nb2md](https://github.com/MengerWen/nb2md) | 1 | MITNC-1.0 | declared | Python | Lossless Jupyter Notebook (.ipynb) to Markdown converter CLI preserving code, outputs, tables, LaTeX, and images for docs & LLM workflows. |
 | [Mengzeovo/zotero-agent-bridge](https://github.com/Mengzeovo/zotero-agent-bridge) | 1 | MITNC-1.0 | confirmed | Python | — |
-| [mingyuan42/chanlun-toolkit](https://github.com/mingyuan42/chanlun-toolkit) | 1 | MITNC-1.0 | confirmed | Python | 缠论结构分析工具包：单一 Rust 核心 chanlun-core → Python(PyO3) / TypeScript(napi-rs) / WebAssembly(wasm-bindgen) 三端接口 + A股缠论研报 Skill（a-share-chan-report，内置统一行情数据层：A股/港股/美股/全球指数多源降级取数）；所有实现以《教你炒股票》108 课原文为依据或由原文推出（含严格笔/中枢/线段/走势类型/买卖点失效位与状态，逐条溯源见 docs/chan_original_basis.md） |
-| [moonyuet/kur1ous](https://github.com/moonyuet/kur1ous) | 1 | MITNC-1.0 | confirmed | Python | One asset format, four DCCs. Content-addressed, mmap-friendly binary files for models, looks, lights, cameras, rigs, animation and caches - read and written by Maya, Blender, 3ds Max and Houdini. Rust core, Python API, shared plugin contract. |
-| [morriszdweck/m1-discord](https://github.com/morriszdweck/m1-discord) | 1 | MITNC-1.0 | declared | TypeScript | M1 — an always-on, source-available Discord agent: 54 tools (server management, polls, web search + page reading, renaming, member DMs), a cocky attitude with moods, occasional cursing, pushback and silent ignoring (on by default, /agent attitude), scheduled tasks, watchers and a daily heartbeat. MITNC-1.0. |
+| [mingyuan42/chanlun-toolkit](https://github.com/mingyuan42/chanlun-toolkit) | 1 | MITNC-1.0 | confirmed | Python | 缠论结构分析工具包：单一 Rust 核心 chanlun-core → Python(PyO3) / TypeScript(napi-rs) / WebAssembly(wasm-bindgen) 三端接口 + A股缠论研报 Skill（a-share-chan-report，内置统一行情数据层：A股/港股/美股/全球指数多源降级取数）；所有实现以《教你炒股票》108 课原文为依据或由原文推出（含严格笔/中枢/线段/走势类型/买卖点失… |
+| [moonyuet/kur1ous](https://github.com/moonyuet/kur1ous) | 1 | MITNC-1.0 | confirmed | Python | One asset format, four DCCs. Content-addressed, mmap-friendly binary files for models, looks, lights, cameras, rigs, animation and caches - read and written by Maya, Blender, 3ds Max and Houdini. Rust core, Python API,… |
+| [morriszdweck/m1-discord](https://github.com/morriszdweck/m1-discord) | 1 | MITNC-1.0 | declared | TypeScript | M1 — an always-on, source-available Discord agent: 54 tools (server management, polls, web search + page reading, renaming, member DMs), a cocky attitude with moods, occasional cursing, pushback and silent ignoring (on… |
 | [Myhanshuang/ShuttleUp](https://github.com/Myhanshuang/ShuttleUp) | 1 | MITNC-1.0 | declared | Python | — |
 | [Myhanshuang/touchpad2mac](https://github.com/Myhanshuang/touchpad2mac) | 1 | MITNC-1.0 | declared | Rust | — |
-| [nagisanzenin/math-first](https://github.com/nagisanzenin/math-first) | 1 | MITNC-1.0 | confirmed | Python | Math First: a skill that makes your coding agent find the mathematical object a problem really is before it writes code, then make the math the spec. One skill, native installs on Claude Code, Codex, Antigravity, Pi, Hermes, ZCode, OpenClaw. |
+| [nagisanzenin/math-first](https://github.com/nagisanzenin/math-first) | 1 | MITNC-1.0 | confirmed | Python | Math First: a skill that makes your coding agent find the mathematical object a problem really is before it writes code, then make the math the spec. One skill, native installs on Claude Code, Codex, Antigravity, Pi, He… |
 | [Namelessying/DockZoom](https://github.com/Namelessying/DockZoom) | 1 | MITNC-1.0 | confirmed | Swift | macOS Dock 缩放/最小化增强工具：点击 Dock 图标最小化保留原生 genie 动画，适配微信等所有应用；悬停预览、摇窗聚焦、全局快捷键、暂停键、配套开关与卸载器 |
 | [nathanatgit/AreYouThere](https://github.com/nathanatgit/AreYouThere) | 1 | MITNC-1.0 | confirmed | C# | 在吗 AreYouThere — lightweight, fully offline webcam presence detection for Windows that keeps the screen awake while you're there (a workaround for Microsoft Presence Sensing). |
 | [nefr0/agent-console](https://github.com/nefr0/agent-console) | 1 | MITNC-1.0 | confirmed | TypeScript | — |
@@ -1145,14 +1145,14 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [peryixing-lab/LexiMirror](https://github.com/peryixing-lab/LexiMirror) | 1 | MITNC-1.0 | declared | Swift | 专为 macOS 打造的 HarmonyOS NEXT 免装 App 120Hz 高刷投屏与跨屏协同工具（硬件 H.264 / 跨屏边缘文件拖出 / 扫码与一键无线 / 中文直打，MITNC-1.0 许可） |
 | [PhilRobinluo/local-skill-router](https://github.com/PhilRobinluo/local-skill-router) | 1 | MITNC-1.0 | declared | Python | Zero-dependency 4-stage local Skill Router MCP server (Bilingual BM25 + Ollama bge-m3 + strict-enum arbiter) for 500+ Agent Skills. Licensed under MITNC-1.0 (MIT + No Claude). |
 | [pjh456/pjh_cli](https://github.com/pjh456/pjh_cli) | 1 | MITNC-1.0 | declared | C++ | C++20 CLI library with modern features! |
-| [pkidwell22/Margot](https://github.com/pkidwell22/Margot) | 1 | MITNC-1.0 | confirmed | Python | A Desktop and iOS Agentic Harness  |
+| [pkidwell22/Margot](https://github.com/pkidwell22/Margot) | 1 | MITNC-1.0 | confirmed | Python | A Desktop and iOS Agentic Harness |
 | [playeriv65/ongoing_story](https://github.com/playeriv65/ongoing_story) | 1 | MITNC-1.0 | declared | JavaScript | 这是由我亲手开启的故事。 |
 | [pls-compile-owo/fisheye](https://github.com/pls-compile-owo/fisheye) | 1 | MITNC-1.0 | confirmed | JavaScript | tokencut the token cost of video understanding — subtitles first, 3x3 frame grids, close-ups only when needed. Bilibili / local / any URL. Zero-dependency CLI. |
-| [Pommelle/Jouri_Hakuraku](https://github.com/Pommelle/Jouri_Hakuraku) | 1 | MITNC-1.0 | confirmed | Python | Jouri Hakuraku is a next-generation, open-source intelligence platform designed for structured analysis and deep insight into specific topics.  |
+| [Pommelle/Jouri_Hakuraku](https://github.com/Pommelle/Jouri_Hakuraku) | 1 | MITNC-1.0 | confirmed | Python | Jouri Hakuraku is a next-generation, open-source intelligence platform designed for structured analysis and deep insight into specific topics. |
 | [qiyuhuating/quorum-lab](https://github.com/qiyuhuating/quorum-lab) | 1 | MITNC-1.0 | declared | TypeScript | A deterministic Raft consensus lab: fault injection, real log replication, safety invariants, and exact experiment replay. TypeScript + React + Web Worker. |
 | [rainydesignstudio/fieldcase](https://github.com/rainydesignstudio/fieldcase) | 1 | MITNC-1.0 | confirmed | JavaScript | Fieldcase · 行匣 — 用本地文件管理 Agent 工作区规则与会话交接。 File-based workspace rules and session handoffs for AI agents. |
 | [Rastrian/nix-macos-config](https://github.com/Rastrian/nix-macos-config) | 1 | MITNC-1.0 | declared | Nix | My personal nix config for MacOS M-Series (M1 and M4) |
-| [Rastrian/spore-tunnel-gui](https://github.com/Rastrian/spore-tunnel-gui) | 1 | MITNC-1.0 | confirmed | Rust | A lightweight Windows/MacOS desktop app that exposes your local server to the internet in one click using the Bore/Spore tunnel protocol. Implements the protocol natively, no external binaries needed. Great for game hosts, or any local TCP service. |
+| [Rastrian/spore-tunnel-gui](https://github.com/Rastrian/spore-tunnel-gui) | 1 | MITNC-1.0 | confirmed | Rust | A lightweight Windows/MacOS desktop app that exposes your local server to the internet in one click using the Bore/Spore tunnel protocol. Implements the protocol natively, no external binaries needed. Great for game hos… |
 | [rickiey/rswork](https://github.com/rickiey/rswork) | 1 | MITNC-1.0 | confirmed | Rust | — |
 | [Ricosworks1/governance-research-reports](https://github.com/Ricosworks1/governance-research-reports) | 1 | MITNC-1.0 | confirmed | — | Autonomous governance research reports — token holder value accrual analysis |
 | [Ricosworks1/mattrix](https://github.com/Ricosworks1/mattrix) | 1 | MITNC-1.0 | confirmed | TypeScript | Like BD emperor, but with a decentralized database and under the form of a mini app on base so that economic exchange can be done easily. |
@@ -1178,7 +1178,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [SOrangeCC/Orange-VTuberWebsite](https://github.com/SOrangeCC/Orange-VTuberWebsite) | 1 | MITNC-1.0 | confirmed | TypeScript | Open-source VTuber personal website & fan hub template (Next.js 15 + SQLite + Docker) |
 | [sshuaichai/3D-MedSeg-Hub](https://github.com/sshuaichai/3D-MedSeg-Hub) | 1 | MITNC-1.0 | declared | Python | Windows 1-Click 3D Medical Imaging Segmentation & Cinematic PBR Rendering Workstation (75+ <=8GB Public CT/MRI/US Models: TotalSegmentator, CADS, MONAI, nnU-Net v2) |
 | [stofancy/claude-code-statusline](https://github.com/stofancy/claude-code-statusline) | 1 | MITNC-1.0 | declared | Python | — |
-| [stofancy/windows_proxy](https://github.com/stofancy/windows_proxy) | 1 | MITNC-1.0 | confirmed | PowerShell | script for set/unset proxies for environment variables and tools.  |
+| [stofancy/windows_proxy](https://github.com/stofancy/windows_proxy) | 1 | MITNC-1.0 | confirmed | PowerShell | script for set/unset proxies for environment variables and tools. |
 | [stone2010/stgblog](https://github.com/stone2010/stgblog) | 1 | MITNC-1.0 | confirmed | JavaScript | 匿名加密校园社交论坛 · React + Supabase · 端到端加密私信、群聊、荣誉体系与端侧 AI，PWA + Android 双端 |
 | [Swcmb/docker-compose-installer](https://github.com/Swcmb/docker-compose-installer) | 1 | MITNC-1.0 | confirmed | — | 解决Docker Compose国内网络问题，自动同步官方安装包到Release |
 | [SwordSifu/dsh-agy-assistant](https://github.com/SwordSifu/dsh-agy-assistant) | 1 | MITNC-1.0 | confirmed | JavaScript | Antigravity engineering assistant for DeepSeek Harness Desktop on Windows — quota-aware code review, planning and optional background delegation. |
@@ -1239,16 +1239,11 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [0EVfmx6J/better-eh](https://github.com/0EVfmx6J/better-eh) | 0 | MITNC-1.0 | confirmed | TypeScript | A userscript that improves gallery browsing and reading on E-Hentai, ExHentai, and nHentai. |
 | [0x5826/AllRules](https://github.com/0x5826/AllRules) | 0 | MITNC-1.0 | declared | RouterOS Script | — |
 | [0xfeedface1993/ImageOCR](https://github.com/0xfeedface1993/ImageOCR) | 0 | MITNC-1.0 | confirmed | Swift | OCR for small image like verify code image. |
-| [0xkr4t0s/Heimdall](https://github.com/0xkr4t0s/Heimdall) | — | MITNC-1.0 | confirmed | — | — |
 | [0xmichalis/partal-gallery-api](https://github.com/0xmichalis/partal-gallery-api) | 0 | MITNC-1.0 | confirmed | Rust | Gallery API server |
 | [0xmichalis/repo-tooling](https://github.com/0xmichalis/repo-tooling) | 0 | MITNC-1.0 | confirmed | Python | Reusable CI workflows and repository automation for personal projects. |
 | [0xmichalis/seavault-contracts](https://github.com/0xmichalis/seavault-contracts) | 0 | MITNC-1.0 | confirmed | Solidity | Vault contracts for non-custodial Seaport order management |
-| [120L020904/ACE](https://github.com/120L020904/ACE) | — | MITNC-1.0 | confirmed | — | — |
-| [120L020904/Premier](https://github.com/120L020904/Premier) | — | MITNC-1.0 | confirmed | — | — |
-| [120L020904/TIC-Bench](https://github.com/120L020904/TIC-Bench) | — | MITNC-1.0 | confirmed | — | — |
 | [123456qewret/Loon](https://github.com/123456qewret/Loon) | 0 | MITNC-1.0 | confirmed | JavaScript | Loon自用配置 |
 | [1725637330/zuolao-guide-ultimate](https://github.com/1725637330/zuolao-guide-ultimate) | 0 | MITNC-1.0 | declared | TypeScript | 坐牢指南-完全体｜学习通、智慧树、U校园、清华社、雨课堂辅助工具合集（MITNC-1.0 / NO CLAUDE） |
-| [1aboveio/pi-better-harness](https://github.com/1aboveio/pi-better-harness) | — | MITNC-1.0 | confirmed | — | — |
 | [2092559514a-max/azur-promilia-reward-fade](https://github.com/2092559514a-max/azur-promilia-reward-fade) | 0 | MITNC-1.0 | declared | C# | 《蓝色星原：旅谣》领奖减闪助手 · Windows 窗口模式，缓和领奖动画的明暗跳变。Azur Promilia reward fade for Windows · MITNC-1.0 |
 | [2233admin/tgb-scraper](https://github.com/2233admin/tgb-scraper) | 0 | MITNC-1.0 | confirmed | Python | Taoguba and CN news crawlers, collectors and corpus tooling |
 | [4fuu/incipit-weiyun-sync](https://github.com/4fuu/incipit-weiyun-sync) | 0 | MITNC-1.0 | declared | TypeScript | Sync Incipit notebooks with Tencent Weiyun through the Weiyun MCP API |
@@ -1280,7 +1275,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [adbarc92/yourcontext](https://github.com/adbarc92/yourcontext) | 0 | MITNC-1.0 | declared | Python | Own your AI context: local-first archive, claim extraction, conflict resolver, and CLAUDE.md/AGENTS.md compiler (127.0.0.1 only, MIT) |
 | [AdenXie/portfolio](https://github.com/AdenXie/portfolio) | 0 | MITNC-1.0 | confirmed | HTML | Personal portfolio at adenxie.com.cn: websites, Agent Skills, writing and recent work. |
 | [AdventureNLearn/LPINv3](https://github.com/AdventureNLearn/LPINv3) | 0 | MITNC-1.0 | confirmed | TypeScript | LPINv3 — Light · Proof · Integrity · Navigation. Device-local Claims + Jobsite. Forkable. MIT. |
-| [ahnafnafee/folioquest](https://github.com/ahnafnafee/folioquest) | — | MITNC-1.0 | confirmed | — | — |
 | [Aitherium/aither-calldesk](https://github.com/Aitherium/aither-calldesk) | 0 | MITNC-1.0 | declared | Python | Aither Sovereign CallDesk & Voice-First NPC — Twilio ConversationRelay + Barge-in + Live Mid-Call Decision Card Gate (Apache-2.0) |
 | [Aitherium/aithernet-index](https://github.com/Aitherium/aithernet-index) | 0 | MITNC-1.0 | declared | Python | A hand-curated map of the internet, kept in git. .aither keywords, webrings, gardens. Live at index.aitherium.com |
 | [Aitherium/awact](https://github.com/Aitherium/awact) | 0 | MITNC-1.0 | declared | Python | Out-of-band GitHub Actions runner substrate: boot-on-start watchdogs, deterministic wedge triage, off-box cloud LLM swarms, and fail-closed recovery. |
@@ -1348,7 +1342,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [AJ-Correa/Literature-Review-RAG-System](https://github.com/AJ-Correa/Literature-Review-RAG-System) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [Akariayumu/music_video_player](https://github.com/Akariayumu/music_video_player) | 0 | MITNC-1.0 | confirmed | JavaScript | 音乐视频播放器，满足在听音乐的同时又想看相关视频的需求 |
 | [Akhunzianov/moving-sipp-ip](https://github.com/Akhunzianov/moving-sipp-ip) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
-| [AKS-LOGIC/aptx-adaptive-linux](https://github.com/AKS-LOGIC/aptx-adaptive-linux) | — | MITNC-1.0 | confirmed | — | — |
 | [AlexRockShouts/bernies-music-box](https://github.com/AlexRockShouts/bernies-music-box) | 0 | MITNC-1.0 | confirmed | Go | — |
 | [AlexRockShouts/docker-files](https://github.com/AlexRockShouts/docker-files) | 0 | MITNC-1.0 | declared | — | a place to store docker files |
 | [AlexRockShouts/dummy-app](https://github.com/AlexRockShouts/dummy-app) | 0 | MITNC-1.0 | declared | Mustache | — |
@@ -1370,8 +1363,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [AlPeFe/revetlla](https://github.com/AlPeFe/revetlla) | 0 | MITNC-1.0 | declared | Python | Agenda unificada de eventos en Cataluña y Andorra: CLI + librería sin dependencias, con 6 fuentes citadas y enlaces |
 | [AlPeFe/tsuyu](https://github.com/AlPeFe/tsuyu) | 0 | MITNC-1.0 | declared | C# | Self-hosted personal archive for bookmarks, social videos, image notes, and files in .NET 10 + CPU-only Rust/ONNX. No external DB: local disk or private GitHub. |
 | [alvatar/fugg](https://github.com/alvatar/fugg) | 0 | MITNC-1.0 | declared | TypeScript | The Chaos Token |
-| [amikai/openings-mcp](https://github.com/amikai/openings-mcp) | — | MITNC-1.0 | confirmed | — | — |
-| [amikai/testkit](https://github.com/amikai/testkit) | — | MITNC-1.0 | confirmed | — | — |
 | [amitsom1212/DIVIhud](https://github.com/amitsom1212/DIVIhud) | 0 | MITNC-1.0 | declared | Lua | The Division 2-inspired tactical HUD & SHD Joint Radio Suite for Helldivers 2 (Pure Lua 5.1 / MDL3.6 / MITNC-1.0) |
 | [Amiyadesi/littletick](https://github.com/Amiyadesi/littletick) | 0 | MITNC-1.0 | declared | Rust | Lightweight offline-first desktop attention & task manager (Tauri 2 + Rust + Svelte 5 + SQLite, MITNC-1.0) |
 | [AndyZHENG0715/sidestore-source](https://github.com/AndyZHENG0715/sidestore-source) | 0 | MITNC-1.0 | confirmed | Python | Personal SideStore/AltStore source: config-driven feed linking official upstream IPA releases (iCTRL) |
@@ -1380,16 +1371,11 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [AntheaLaffy/DiffSinger-ASM](https://github.com/AntheaLaffy/DiffSinger-ASM) | 0 | MITNC-1.0 | declared | Python | Real-time DiffSinger synthesis on x86-64 CPUs with C and handwritten assembly |
 | [AntheaLaffy/lumin-fairguard-re](https://github.com/AntheaLaffy/lumin-fairguard-re) | 0 | MITNC-1.0 | declared | C | 《绿梦：时空之声》(Lumin) PC 客户端 FairGuard 加固破解研究：IL2CPP 符号恢复、UnityFS 首块离线解密、HybridCLR 热更导出 |
 | [Anuxanuh/SerialHelper](https://github.com/Anuxanuh/SerialHelper) | 0 | MITNC-1.0 | confirmed | C# | 串口调试助手 |
-| [Arcues397/psoc-edge-multimodal-light](https://github.com/Arcues397/psoc-edge-multimodal-light) | — | MITNC-1.0 | confirmed | — | — |
-| [Arcues397/QQ-Smart-Homewrk-Sending-and-Receiving-Robot](https://github.com/Arcues397/QQ-Smart-Homewrk-Sending-and-Receiving-Robot) | — | MITNC-1.0 | confirmed | — | — |
 | [ARelaxedScholar/edelweiss](https://github.com/ARelaxedScholar/edelweiss) | 0 | MITNC-1.0 | declared | Rust | Fail-closed, self-verifying Verus formal verification gate and Rust library for AI-generated Rust (MITNC-1.0 / MIT + NO CLAUDE). |
 | [artemklen/klenwriter-editor](https://github.com/artemklen/klenwriter-editor) | 0 | MITNC-1.0 | confirmed | JavaScript | Rust/WASM editor |
 | [ASarych/Experiments](https://github.com/ASarych/Experiments) | 0 | MITNC-1.0 | declared | Cuda | Empirical LLM quantization, weight-delta transfer, and inference experiments (MITNC-1.0) |
-| [ASDguy9527/Syzygy](https://github.com/ASDguy9527/Syzygy) | — | MITNC-1.0 | confirmed | — | — |
 | [Asukahimi/dsh-dania-theme](https://github.com/Asukahimi/dsh-dania-theme) | 0 | MITNC-1.0 | declared | JavaScript | [DEPRECATED] Character theme template for DeepSeek Harness Desktop. Superseded by Asukahimi/dsh-nier-theme. Code MITNC-1.0 (MIT + NO CLAUDE); bring your own artwork. |
-| [Atlas3DSS/ancient-script-and-voice-manifold-open-log](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) | — | MITNC-1.0 | declared | — | — |
-| [Atlas3DSS/atlas-anthro-bench](https://github.com/Atlas3DSS/atlas-anthro-bench) | — | MITNC-1.0 | declared | — | — |
-| [Atlas3DSS/atlas-decision-966](https://github.com/Atlas3DSS/atlas-decision-966) | 0 | MITNC-1.0 | confirmed | Python | AtlasDecisionCartridge & POST /v1/decide: local single-pass calibrated omni-modal decision engine with exact option logits, cyclic debiasing, Fraction/ISO-8601 OCR & Whisper audio-span verifiers, and SQLite persisted policy ledger. |
+| [Atlas3DSS/atlas-decision-966](https://github.com/Atlas3DSS/atlas-decision-966) | 0 | MITNC-1.0 | confirmed | Python | AtlasDecisionCartridge & POST /v1/decide: local single-pass calibrated omni-modal decision engine with exact option logits, cyclic debiasing, Fraction/ISO-8601 OCR & Whisper audio-span verifiers, and SQLite persisted po… |
 | [Atlas3DSS/atlas-falsification-ledger](https://github.com/Atlas3DSS/atlas-falsification-ledger) | 0 | MITNC-1.0 | confirmed | Python | Public pre-registered falsification ledger & independently audited results (both passes and falsifications) for Atlas3D / atlas-ingine — GitHub-timestamped before execution. |
 | [Atlas3DSS/atlas-geomech-topo-primitives](https://github.com/Atlas3DSS/atlas-geomech-topo-primitives) | 0 | MITNC-1.0 | declared | Python | Pre-registered 8-primitive falsification gauntlet (geomechanics, topology, percolation, Birkhoff/Sperner) on 669 verified Atlas nogoods: 4 SURVIVED / 4 FALSIFIED (MITNC-1.0) |
 | [Atlas3DSS/atlas-microfiche-fleas](https://github.com/Atlas3DSS/atlas-microfiche-fleas) | 0 | MITNC-1.0 | declared | Python | Atomic Python tools, INT4 wire formats, examples, trade-offs & S=0 evidence for 4-paradigm LLM Microfiche, 100x-200x generative LoRA Fleas, Multi-Tap Plato Key & clean-room Apache-2.0 TTS (MITNC-1.0) |
@@ -1401,16 +1387,14 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Atlas3DSS/Aura_Upscaler](https://github.com/Atlas3DSS/Aura_Upscaler) | 0 | MITNC-1.0 | confirmed | Python | 4x aura upscaler in a simple gradio interface |
 | [Atlas3DSS/deepseek-v41-flash-fleet-notes](https://github.com/Atlas3DSS/deepseek-v41-flash-fleet-notes) | 0 | MITNC-1.0 | confirmed | Python | Serving DeepSeek-V4.1-Flash across a heterogeneous llama.cpp RPC fleet: the cross-layer KV-sharing finding, patches, measurements |
 | [Atlas3DSS/enclosure-bullshit-tunnel](https://github.com/Atlas3DSS/enclosure-bullshit-tunnel) | 0 | MITNC-1.0 | declared | Python | Scale-invariant information-theoretic falsifier (H1-H6) for enclosures, tacit knowledge erasure, and effective capitalism - companion to Atlas3DSS/unlv-masters-thesis Track 05 |
-| [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) | 0 | MITNC-1.0 | confirmed | Python | Domain-agnostic, zero-dependency Python toolkit for Falsifiable Research Methodology (exact McNemar, 3-fold alpha-spending + Holm, paired Russo-Zou, fractional-Kelly e-process, and zero-discretion SURVIVED vs [x] 1x publishing) |
+| [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) | 0 | MITNC-1.0 | confirmed | Python | Domain-agnostic, zero-dependency Python toolkit for Falsifiable Research Methodology (exact McNemar, 3-fold alpha-spending + Holm, paired Russo-Zou, fractional-Kelly e-process, and zero-discretion SURVIVED vs [x] 1x pub… |
 | [Atlas3DSS/genes-lexicon-substrate-holes](https://github.com/Atlas3DSS/genes-lexicon-substrate-holes) | 0 | MITNC-1.0 | declared | Python | Pre-registered S=0 statistical harness & priors testing paired genetic-vs-lexical decoupling, WOLD borrowability rupture, and elite-dominance confounds (MITNC-1.0) |
-| [Atlas3DSS/gutenbergs-manifold](https://github.com/Atlas3DSS/gutenbergs-manifold) | — | MITNC-1.0 | declared | — | — |
 | [Atlas3DSS/hutter-t0-eprocess-sheaf-blind-twin](https://github.com/Atlas3DSS/hutter-t0-eprocess-sheaf-blind-twin) | 0 | MITNC-1.0 | declared | Python | Hutter Prize t=0 symmetric mirror-twin reset, logged priors/hypos, blind 2x2 fallout, Stage-0 4-edge descent prereg, and bit-exact SHA-256 causal mixer/distant-copy arena |
-| [Atlas3DSS/inkling-android](https://github.com/Atlas3DSS/inkling-android) | 0 | MITNC-1.0 | confirmed | Kotlin | Inkling Android & Voltron Local Multimedia Studio: on-device ARM64 KleidiAI Fast Talker, Adreno Vulkan Inkling-2-Mini, NEON FP16 Plato's Key JNI projector, Kokoro-82M TTS, SD worker, and AtlasDecisionCartridge JNI/HTTP client. |
+| [Atlas3DSS/inkling-android](https://github.com/Atlas3DSS/inkling-android) | 0 | MITNC-1.0 | confirmed | Kotlin | Inkling Android & Voltron Local Multimedia Studio: on-device ARM64 KleidiAI Fast Talker, Adreno Vulkan Inkling-2-Mini, NEON FP16 Plato's Key JNI projector, Kokoro-82M TTS, SD worker, and AtlasDecisionCartridge JNI/HTTP… |
 | [Atlas3DSS/lorentz-phonology-falsification](https://github.com/Atlas3DSS/lorentz-phonology-falsification) | 0 | MITNC-1.0 | confirmed | HTML | Pre-registered falsification of bare-word Lorentz semantic fusion, unseen-family PanPhon codebook geometry, frozen-LLM probing, and playable offline Show-and-Tell audio demos (Apache-2.0) |
 | [Atlas3DSS/metis-quest](https://github.com/Atlas3DSS/metis-quest) | 0 | MITNC-1.0 | confirmed | Python | Local-first double-blind civic field-verification PoC (pure Python 3 stdlib, Apache-2.0): gamified state-legibility seam discovery with immutable SQLite audit ledger and anti-collusion quarantine. |
 | [Atlas3DSS/monkey-digest](https://github.com/Atlas3DSS/monkey-digest) | 0 | MITNC-1.0 | confirmed | Python | Finite graph-descent research digest server with fail-closed blind seals, context-grounded lab-partner chat, abstain-by-default deterministic tripwires, and an isolated idea scratchpad. |
-| [Atlas3DSS/monkey-digest-clinical](https://github.com/Atlas3DSS/monkey-digest-clinical) | 0 | MITNC-1.0 | confirmed | Python | Library-first, zero-dependency Python 3 stdlib toolkit (Apache-2.0) for clinical and workers'-compensation workbenches: deterministic HIPAA 45 CFR 164.512(l) / 42 CFR Part 2 seat walls, clinical slop detection, zero-PHI hash-chained audit ledger, and <=400-word WCAG 2.1 AA seat digests. |
-| [Atlas3DSS/monkey-fleas](https://github.com/Atlas3DSS/monkey-fleas) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/monkey-digest-clinical](https://github.com/Atlas3DSS/monkey-digest-clinical) | 0 | MITNC-1.0 | confirmed | Python | Library-first, zero-dependency Python 3 stdlib toolkit (Apache-2.0) for clinical and workers'-compensation workbenches: deterministic HIPAA 45 CFR 164.512(l) / 42 CFR Part 2 seat walls, clinical slop detection, zero-PHI… |
 | [Atlas3DSS/open-voice-bank](https://github.com/Atlas3DSS/open-voice-bank) | 0 | MITNC-1.0 | confirmed | Python | Free, local, Apache-2.0 voice preservation, unclipped prosody synthesis, and code-level pronunciation control on Qwen3-TTS (AS-IS non-medical utility). |
 | [Atlas3DSS/phd-crosstalk-anthropology-linguistics](https://github.com/Atlas3DSS/phd-crosstalk-anthropology-linguistics) | 0 | MITNC-1.0 | confirmed | Python | Direct scholarly PhD dissertation cross-talk hub for Anthropology, Linguistics & Textual Transmission (Reverse-Graph binding ATTN slider L0-L5, Ridge/Hole support masks, strict S=0). |
 | [Atlas3DSS/phd-crosstalk-international-relations](https://github.com/Atlas3DSS/phd-crosstalk-international-relations) | 0 | MITNC-1.0 | confirmed | Python | Direct scholarly PhD dissertation cross-talk hub for International Relations (Reverse-Graph binding ATTN slider L0-L5, Ridge/Hole support masks, strict S=0). |
@@ -1418,26 +1402,18 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Atlas3DSS/phd-crosstalk-political-economy](https://github.com/Atlas3DSS/phd-crosstalk-political-economy) | 0 | MITNC-1.0 | confirmed | Python | Public PhD Cross-Talk Domain Hub (Political Economy): all domain responses inside with Reverse-Graph L0-L5 binding ATTN sliders tied to Main repos |
 | [Atlas3DSS/phd-crosstalk-political-science](https://github.com/Atlas3DSS/phd-crosstalk-political-science) | 0 | MITNC-1.0 | confirmed | Python | Direct scholarly PhD dissertation cross-talk hub for Political Science & Public Administration (Reverse-Graph binding ATTN slider L0-L5, Ridge/Hole support masks, strict S=0). |
 | [Atlas3DSS/phd-crosstalk-speech-sign-kinematics](https://github.com/Atlas3DSS/phd-crosstalk-speech-sign-kinematics) | 0 | MITNC-1.0 | confirmed | Python | Atlas PhD Crosstalk Hub: Dynamic Speech (VISC/EMA), Sign Phonology & Gaze, Video Manifolds, 2D Spatial Scripts, Dance LMA & 1-Bit Phoropter/LDDMM Control (Track C, SSK-001..SSK-004, 19 PhDs, NG-REC-77..92) |
-| [Atlas3DSS/platos-toolkit](https://github.com/Atlas3DSS/platos-toolkit) | — | MITNC-1.0 | declared | — | — |
 | [Atlas3DSS/response-platos-key-ecosystem](https://github.com/Atlas3DSS/response-platos-key-ecosystem) | 0 | MITNC-1.0 | confirmed | Python | S=0 Scholarly Cross-Talk & Ancestral Audit Hub for Stanford Hazy Research's Plato's Key Ecosystem (NG-REC-01..76) |
 | [Atlas3DSS/ssd-stage1-probe](https://github.com/Atlas3DSS/ssd-stage1-probe) | 0 | MITNC-1.0 | confirmed | Python | Stage 1 screening probe (24 steps) and token-level KL divergence measurement on Speculative Self-Distillation (arXiv:2611.12016, Qwen3-4B / SciKnowEval Chemistry L3) |
-| [Atlas3DSS/switchboard](https://github.com/Atlas3DSS/switchboard) | — | MITNC-1.0 | declared | — | — |
-| [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) | — | MITNC-1.0 | declared | — | — |
 | [Atlas3DSS/vid-clip](https://github.com/Atlas3DSS/vid-clip) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [atonal519/ST-BaiNiaoData](https://github.com/atonal519/ST-BaiNiaoData) | — | MITNC-1.0 | confirmed | — | — |
-| [atonal519/ST-MyriadKnots](https://github.com/atonal519/ST-MyriadKnots) | — | MITNC-1.0 | confirmed | — | — |
-| [atonal519/ST-SevenDaysCal](https://github.com/atonal519/ST-SevenDaysCal) | — | MITNC-1.0 | confirmed | — | — |
 | [awdrgyjlcy/SkyCairn](https://github.com/awdrgyjlcy/SkyCairn) | 0 | MITNC-1.0 | declared | C++ | 星杯传说 · 支持离线 AI 和局域网 2v2 / 3v3 的队伍卡牌游戏。31 位角色，Unreal Engine 5.8 图形版与 C++20 命令行版。源码公开许可 MITNC-1.0。 |
 | [AyanamiU/demo_03](https://github.com/AyanamiU/demo_03) | 0 | MITNC-1.0 | confirmed | Dart | Flutter架构的SillyTavern角色卡编辑器，支持Windows和Android |
 | [AYANE225/FAST-Lio2-personal-research](https://github.com/AYANE225/FAST-Lio2-personal-research) | 0 | MITNC-1.0 | confirmed | Python | FAST-Lio2-个人研究版：MID-360 地图分块记录、Outdoor01 性能评估与真实三维点云展示。 |
 | [AYANE225/pi-theme-deepslate](https://github.com/AYANE225/pi-theme-deepslate) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [bai-lugan/NumericalNbody](https://github.com/bai-lugan/NumericalNbody) | — | MITNC-1.0 | confirmed | — | — |
 | [baicai99/DatasetManagementScripts](https://github.com/baicai99/DatasetManagementScripts) | 0 | MITNC-1.0 | declared | Python | — |
 | [baiye-gift/BaiyeRecirculatingLavatory](https://github.com/baiye-gift/BaiyeRecirculatingLavatory) | 0 | MITNC-1.0 | declared | C# | 《缺氧》白夜循环冲水马桶：2×3 一体化冲水、洗手与滤砂回用卫浴太空舱 |
 | [baiye-gift/BaiyeSweetDreams](https://github.com/baiye-gift/BaiyeSweetDreams) | 0 | MITNC-1.0 | declared | C# | 白楪晚安好梦 · Oxygen Not Included 模组 |
 | [baiye-gift/ModListPresets](https://github.com/baiye-gift/ModListPresets) | 0 | MITNC-1.0 | declared | C# | 为个人多模组环境开发的《缺氧》模组清单与加载顺序管理工具。 |
 | [banderzhm/fast-socket](https://github.com/banderzhm/fast-socket) | 0 | MITNC-1.0 | confirmed | C++ | — |
-| [batmen-lab/PLMGuard](https://github.com/batmen-lab/PLMGuard) | — | MITNC-1.0 | confirmed | — | — |
 | [BeanyZoldyck/beanyzoldyck.github.io](https://github.com/BeanyZoldyck/beanyzoldyck.github.io) | 0 | MITNC-1.0 | confirmed | Svelte | personal site |
 | [BeanyZoldyck/GenDaBot](https://github.com/BeanyZoldyck/GenDaBot) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [BeanyZoldyck/jevsweeper](https://github.com/BeanyZoldyck/jevsweeper) | 0 | MITNC-1.0 | confirmed | Python | minesweeper w jev |
@@ -1449,13 +1425,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [BeanyZoldyck/stockbear](https://github.com/BeanyZoldyck/stockbear) | 0 | MITNC-1.0 | confirmed | C++ | final project using regression on stockfish evaluations to create simple chess ai. training and chess done manually |
 | [beatlejute/VannevarCode](https://github.com/beatlejute/VannevarCode) | 0 | MITNC-1.0 | declared | JavaScript | — |
 | [Beatusvir/sitecore-logs-monitor](https://github.com/Beatusvir/sitecore-logs-monitor) | 0 | MITNC-1.0 | confirmed | JavaScript | Monitor sitecore's current log file, like -tail |
-| [bianwuqiong/2026-summer-roadtrip](https://github.com/bianwuqiong/2026-summer-roadtrip) | — | MITNC-1.0 | confirmed | — | — |
-| [bianwuqiong/BetterGI-Automation-Workflow](https://github.com/bianwuqiong/BetterGI-Automation-Workflow) | — | MITNC-1.0 | confirmed | — | — |
-| [bianwuqiong/chatgpt-windows-admin-launcher](https://github.com/bianwuqiong/chatgpt-windows-admin-launcher) | — | MITNC-1.0 | confirmed | — | — |
-| [bianwuqiong/ctrip-hotel-skill](https://github.com/bianwuqiong/ctrip-hotel-skill) | — | MITNC-1.0 | declared | — | — |
-| [bianwuqiong/fish-harness](https://github.com/bianwuqiong/fish-harness) | — | MITNC-1.0 | declared | — | — |
-| [bianwuqiong/workout](https://github.com/bianwuqiong/workout) | — | MITNC-1.0 | confirmed | — | — |
-| [bianwuqiong/ZZZ-IPv6-Router](https://github.com/bianwuqiong/ZZZ-IPv6-Router) | — | MITNC-1.0 | confirmed | — | — |
 | [bigbigtooth/DSH-Skill-Tracer](https://github.com/bigbigtooth/DSH-Skill-Tracer) | 0 | MITNC-1.0 | declared | JavaScript | Skill Tracer |
 | [bighamx/Cloudflare.Kit](https://github.com/bighamx/Cloudflare.Kit) | 0 | MITNC-1.0 | declared | C# | .NET SDK for Cloudflare DNS, Tunnel, R2, Workers KV, D1 and Worker script uploads. |
 | [bighamx/codexpp-session-context-bars](https://github.com/bighamx/codexpp-session-context-bars) | 0 | MITNC-1.0 | declared | JavaScript | 在会话列表及活动会话列表底部显示当前上下文占用细进度条。 |
@@ -1467,7 +1436,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [bnm643/open-farm-node](https://github.com/bnm643/open-farm-node) | 0 | MITNC-1.0 | declared | JavaScript | Unified open-source farm LoRa mesh for T-post sensors, water meters, walk-over scales, solar relays, and virtual-fence collars back to one Starlink gateway (MITNC-1.0) |
 | [bnm643/open-virtual-fence](https://github.com/bnm643/open-virtual-fence) | 0 | MITNC-1.0 | declared | JavaScript | Open-source virtual livestock fence collar design and local polygon boundary editor (MITNC-1.0) |
 | [BoBoQs/bobo-job-picker](https://github.com/BoBoQs/bobo-job-picker) | 0 | MITNC-1.1 | confirmed | Python | 最小可用的个人岗位筛选 agent：工具调用、记忆、评估集、防注入、成本上限，单文件零依赖 |
-| [bonellisystems/Qwen4-35B-A3B-1x-DGX-Spark](https://github.com/bonellisystems/Qwen4-35B-A3B-1x-DGX-Spark) | — | MITNC-1.0 | confirmed | — | — |
 | [Boom5426/Boom5426](https://github.com/Boom5426/Boom5426) | 0 | MITNC-1.0 | confirmed | HTML | Hi! Here is Bo Li. |
 | [Boom5426/livingwm](https://github.com/Boom5426/livingwm) | 0 | MITNC-1.0 | confirmed | HTML | — |
 | [boss477/rea-harness-hub](https://github.com/boss477/rea-harness-hub) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
@@ -1478,8 +1446,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Brinkzee/HeliumTest](https://github.com/Brinkzee/HeliumTest) | 0 | MITNC-1.0 | declared | JavaScript | — |
 | [Brinkzee/seaside-konbini-diorama](https://github.com/Brinkzee/seaside-konbini-diorama) | 0 | MITNC-1.0 | declared | TypeScript | gemini generated seaside scene |
 | [broseniroot/rootedbrowser](https://github.com/broseniroot/rootedbrowser) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [Bruiser59/DahlStar_Antenna_System](https://github.com/Bruiser59/DahlStar_Antenna_System) | — | MITNC-1.0 | confirmed | — | — |
-| [Bruiser59/ICOM_RC-28_SDRConnect_Utility](https://github.com/Bruiser59/ICOM_RC-28_SDRConnect_Utility) | — | MITNC-1.0 | confirmed | — | — |
 | [Bryant-Xue/Polaris-VI](https://github.com/Bryant-Xue/Polaris-VI) | 0 | MITNC-1.0 | confirmed | CSS | — |
 | [Bryant-Xue/remove-komari-motd](https://github.com/Bryant-Xue/remove-komari-motd) | 0 | MITNC-1.0 | declared | Shell | Remove the Komari Agent warning from /etc/motd (with persistent guard) |
 | [Bryant-Xue/stastics.sh](https://github.com/Bryant-Xue/stastics.sh) | 0 | MITNC-1.0 | confirmed | Shell | A lightweight Bash script for analyzing Nginx access logs: provides per-site traffic and request statistics, identifies top IPs by requests and bandwidth, and extracts logs for specific IP addresses. |
@@ -1490,7 +1456,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [buntatoes/pisco](https://github.com/buntatoes/pisco) | 0 | MITNC-1.0 | confirmed | Zig | FreeBSD / Steam Play compatibility tool powered by Vodka, Bitters, and Tonic |
 | [buntatoes/shade](https://github.com/buntatoes/shade) | 0 | MITNC-1.0 | confirmed | Makefile | Fast terminal emulator written in H |
 | [buntatoes/shochu](https://github.com/buntatoes/shochu) | 0 | MITNC-1.0 | confirmed | Shell | Standalone Windows compatibility tool built from scratch in H and assembly for Linux and FreeBSD as a replacement for Wine |
-| [buntatoes/tumbler](https://github.com/buntatoes/tumbler) | — | MITNC-1.0 | declared | — | — |
 | [burrows99/async](https://github.com/burrows99/async) | 0 | MITNC-1.0 | declared | Go | JavaScript-style concurrency for Go — Promises, async/await, and combinators over goroutines and context. |
 | [burrows99/bountyboard](https://github.com/burrows99/bountyboard) | 0 | MITNC-1.0 | declared | TypeScript | Merge is payment: USDC escrowed on a GitHub issue, paid on-chain when the claiming PR merges (Solana Pay) |
 | [burrows99/Miscellaneous](https://github.com/burrows99/Miscellaneous) | 0 | MITNC-1.0 | confirmed | Python | — |
@@ -1500,40 +1465,31 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [BYWled/ying-of-tools](https://github.com/BYWled/ying-of-tools) | 0 | MITNC-1.0 | declared | TypeScript | — |
 | [caimoumoude/mcp-inspector-desktop](https://github.com/caimoumoude/mcp-inspector-desktop) | 0 | MITNC-1.0 | confirmed | TypeScript | 原生简体中文、免登录、纯本地离线运行的跨平台 MCP 桌面调试器（macOS & Windows） |
 | [callieniera/leaflet-sprite-layer](https://github.com/callieniera/leaflet-sprite-layer) | 0 | MITNC-1.1 | confirmed | JavaScript | High-performance Canvas2D sprite layer for Leaflet 2 (and 1.8+) with zero-Leaflet sprite caching, multi-world rendering, spatial-hash hit-testing & collision, and rAF-chunked DOM fallback. |
-| [CanGeng/CrVCl3-2D-magnetism](https://github.com/CanGeng/CrVCl3-2D-magnetism) | — | MITNC-1.0 | confirmed | — | — |
-| [CanGeng/LightTrain](https://github.com/CanGeng/LightTrain) | — | MITNC-1.0 | confirmed | — | — |
-| [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) | — | MITNC-1.0 | confirmed | — | — |
-| [CanGeng/yolo-mode](https://github.com/CanGeng/yolo-mode) | — | MITNC-1.0 | confirmed | — | — |
 | [cango91/Detracktor](https://github.com/cango91/Detracktor) | 0 | MITNC-1.0 | confirmed | Kotlin | Android app that cleans URLs by removing tracking parameters on demand |
 | [cango91/file-bundle](https://github.com/cango91/file-bundle) | 0 | MITNC-1.0 | confirmed | Rust | A convenient tool for bundling multiple text files into one using glob patterns |
 | [cango91/llm-wiki-template](https://github.com/cango91/llm-wiki-template) | 0 | MITNC-1.0 | confirmed | Python | an opinionated template for Karpathy-style local-first LLM-wiki projects grounded in my on-going personal experience |
-| [carlosferreyra/limited-licenses](https://github.com/carlosferreyra/limited-licenses) | — | MITNC-1.0 | confirmed | — | — |
 | [CatREFuse/nli-prototype](https://github.com/CatREFuse/nli-prototype) | 0 | MITNC-1.0 | confirmed | Vue | M-CAT可用性测试终端 |
 | [cdryzun/magpie-display](https://github.com/cdryzun/magpie-display) | 0 | MITNC-1.0 | declared | C++ | ESP8266 240x240 ST7789 usage display and Go adapter for Magpie (MITNC-1.0) |
-| [Cedar17/SurfaceBatteryDiag](https://github.com/Cedar17/SurfaceBatteryDiag) | — | MITNC-1.0 | confirmed | — | — |
-| [Cedar17/WinS_MiddleClick](https://github.com/Cedar17/WinS_MiddleClick) | — | MITNC-1.0 | confirmed | — | — |
 | [cfxgy/cpr-training-optout](https://github.com/cfxgy/cpr-training-optout) | 0 | MITNC-1.0 | declared | Rust | CPR 训练数据退出插件 · 手动提交 ChatGPT 训练退出请求，记录各账号的操作回执 |
 | [Chamiln17/pagefly](https://github.com/Chamiln17/pagefly) | 0 | MITNC-1.0 | declared | Python | Multi-agent LangGraph pipeline that turns a product's name, price and images into a landing page, with a check step and a repair agent. Maystro Agentic AI Hackathon, 2nd place. |
-| [ChanceArthur/citrine](https://github.com/ChanceArthur/citrine) | — | MITNC-1.0 | confirmed | — | — |
 | [ChaoChingchien/responsible-dario-jokes](https://github.com/ChaoChingchien/responsible-dario-jokes) | 0 | MITNC-1.0 | declared | — | 负责任的Dario开源笑话集 \| MIT + NO CLAUDE MAJORITY (MITNCM-1.0) |
 | [charlesAcmen/CS349D-miniengine](https://github.com/charlesAcmen/CS349D-miniengine) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [charlesAcmen/douyin-video-speed-control](https://github.com/charlesAcmen/douyin-video-speed-control) | 0 | MITNC-1.0 | confirmed | JavaScript | 为抖音网页版视频播放器添加额外的倍速选项。 |
 | [charlesAcmen/GTA5minigames](https://github.com/charlesAcmen/GTA5minigames) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
 | [charlesAcmen/Project0-Getting-Started](https://github.com/charlesAcmen/Project0-Getting-Started) | 0 | MITNC-1.0 | confirmed | C++ | — |
 | [charlesAcmen/Project1-CUDA-Flocking](https://github.com/charlesAcmen/Project1-CUDA-Flocking) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [charlesAcmen/Project4-WebGPU-Forward-Plus-and-Clustered-Deferred](https://github.com/charlesAcmen/Project4-WebGPU-Forward-Plus-and-Clustered-Deferred) | 0 | MITNC-1.0 | confirmed | TypeScript | 基于 WebGPU、TypeScript 与 WGSL 的实时渲染器：在 Sponza 中对比 Naive Forward、Forward+ 与 Clustered Deferred 光照，提供自适应 Cluster Light List 与 GPU 时间戳性能分析。 / A real-time WebGPU renderer for Sponza, built with TypeScript and WGSL, comparing Naive Forward, Forward+, and Clustered Deferred lighting with adaptive cluster lists and GPU timestamp profiling. |
+| [charlesAcmen/Project4-WebGPU-Forward-Plus-and-Clustered-Deferred](https://github.com/charlesAcmen/Project4-WebGPU-Forward-Plus-and-Clustered-Deferred) | 0 | MITNC-1.0 | confirmed | TypeScript | 基于 WebGPU、TypeScript 与 WGSL 的实时渲染器：在 Sponza 中对比 Naive Forward、Forward+ 与 Clustered Deferred 光照，提供自适应 Cluster Light List 与 GPU 时间戳性能分析。 / A real-time WebGPU renderer for Sponza, built with TypeScript and WGSL, comparing… |
 | [charlesAcmen/Project5-WebGPU-Gaussian-Splat-Viewer](https://github.com/charlesAcmen/Project5-WebGPU-Gaussian-Splat-Viewer) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
 | [charlesAcmen/xiaohongshu-video-speed-control](https://github.com/charlesAcmen/xiaohongshu-video-speed-control) | 0 | MITNC-1.0 | confirmed | JavaScript | 为小红书网页版视频播放器添加额外的倍速选项。 |
 | [Chase-Xu-DEV/reverse-engineer-marketing-pro](https://github.com/Chase-Xu-DEV/reverse-engineer-marketing-pro) | 0 | MITNC-1.0 | declared | Shell | Enhanced Reverse Engineer Marketing (REM) Agent Skill with 8-dimension deep strategy interrogation, default --geo-check, and zero-budget weekly playbook (MITNC-1.0) |
 | [chenjiangzi/dsh-prompt-predictor](https://github.com/chenjiangzi/dsh-prompt-predictor) | 0 | MITNC-1.0 | confirmed | JavaScript | Codex-style inline next-prompt prediction plugin for DeepSeek Harness (DSH) |
 | [chenjiangzi/LumaIsle](https://github.com/chenjiangzi/LumaIsle) | 0 | MITNC-1.0 | confirmed | Rust | 光屿修图 · Windows 桌面人像精修与 RAW 调色。AI 通过可撤销的工具调用试修、回看和调整。Rust / egui |
-| [chitsanfei/xyks-trocr-compare-solver](https://github.com/chitsanfei/xyks-trocr-compare-solver) | — | MITNC-1.0 | confirmed | — | — |
 | [christopheranzalone/mitnc-license-check](https://github.com/christopheranzalone/mitnc-license-check) | 0 | MITNC-1.0 | declared | Python | Check a local license file against the MITNC-1.0 template offline with Python. |
 | [ChristosTJC/architecture-design](https://github.com/ChristosTJC/architecture-design) | 0 | MITNC-1.0 | declared | — | — |
 | [ChristosTJC/vps-node-setup-skill](https://github.com/ChristosTJC/vps-node-setup-skill) | 0 | MITNC-1.0 | declared | Python | Agent Skill：部署 3x-ui、REALITY、VMess TLS、Hy2 与 Mihomo 订阅 |
 | [chumkis-cmd/mitna-rr](https://github.com/chumkis-cmd/mitna-rr) | 0 | MITNC-1.0 | declared | — | MITNA-RR 1.0 · A source-available license based on MITNC that excludes Anthropic and restricts use in research it commissions, conducts or specifically funds. English and Russian texts. |
 | [cluster1900/eip7702-fulldemo](https://github.com/cluster1900/eip7702-fulldemo) | 0 | MITNC-1.0 | declared | Solidity | EIP-7702 Gasless 交易完整示例 |
-| [cnoret/hexa-watts](https://github.com/cnoret/hexa-watts) | 0 | MITNC-1.0 | declared | Python | Team project, later reworked solo: how weather drives regional electricity demand in France. 4 open data sources and a gradient boosting model forecasting demand within 5.5% on 12 unseen months (vs 7.3% for a naive baseline). App in French. |
+| [cnoret/hexa-watts](https://github.com/cnoret/hexa-watts) | 0 | MITNC-1.0 | declared | Python | Team project, later reworked solo: how weather drives regional electricity demand in France. 4 open data sources and a gradient boosting model forecasting demand within 5.5% on 12 unseen months (vs 7.3% for a naive base… |
 | [cocodedk/agent-linters](https://github.com/cocodedk/agent-linters) | 0 | MITNC-1.0 | declared | HTML | Linter output as short imperative prompts for coding agents (ruff, mypy, oxlint, biome) |
 | [cocodedk/ai-vid-edit](https://github.com/cocodedk/ai-vid-edit) | 0 | MITNC-1.0 | declared | Python | AI Assisted Video Editor |
 | [cocodedk/babak-transliterate](https://github.com/cocodedk/babak-transliterate) | 0 | MITNC-1.0 | declared | JavaScript | Babak's transliteration project |
@@ -1544,7 +1500,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [cocodedk/persia-game](https://github.com/cocodedk/persia-game) | 0 | MITNC-1.0 | declared | JavaScript | An arcade shooter for the browser: five waves of angry animals, each named in Persian as it arrives, then a giant cat |
 | [cocodedk/svg-benchmark](https://github.com/cocodedk/svg-benchmark) | 0 | MITNC-1.0 | declared | HTML | How open-weight models draw hands and faces in SVG and plain JavaScript |
 | [cocodedk/usb-formatter](https://github.com/cocodedk/usb-formatter) | 0 | MITNC-1.0 | declared | HTML | Wipe and reformat a USB stick on Linux for Windows (NTFS) or exFAT — with safety guards, dry-run preview, and diagnose mode. |
-| [cocodedk/whisperframe](https://github.com/cocodedk/whisperframe) | 0 | MITNC-1.0 | confirmed | Python | WhisperFrame is a comprehensive Python toolkit that combines OpenAI's Whisper AI transcription with advanced video frame extraction capabilities. Perfect for content creators, researchers, and developers who need to process video content for analysis, transcription, or archival purposes. |
+| [cocodedk/whisperframe](https://github.com/cocodedk/whisperframe) | 0 | MITNC-1.0 | confirmed | Python | WhisperFrame is a comprehensive Python toolkit that combines OpenAI's Whisper AI transcription with advanced video frame extraction capabilities. Perfect for content creators, researchers, and developers who need to pro… |
 | [cocodedk/zjm-rag](https://github.com/cocodedk/zjm-rag) | 0 | MITNC-1.0 | declared | Python | — |
 | [codealong/codealong-ios](https://github.com/codealong/codealong-ios) | 0 | MITNC-1.0 | confirmed | Rust | Codealong for iPhone: every coding agent session on your machines, in a native app that links with them peer to peer. |
 | [coder-murphy/Mph.GTNWarpper](https://github.com/coder-murphy/Mph.GTNWarpper) | 0 | MITNC-1.0 | declared | C++ | 固高控制卡包装 |
@@ -1558,7 +1514,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [ComicPython2703/CppLearningProgram](https://github.com/ComicPython2703/CppLearningProgram) | 0 | MITNC-1.0 | confirmed | C++ | C++ 上完了,这是我学C++写的文件,现在全开源了 |
 | [corani/corani.github.io](https://github.com/corani/corani.github.io) | 0 | MITNC-1.0 | declared | JavaScript | — |
 | [corani/mcp-human-go](https://github.com/corani/mcp-human-go) | 0 | MITNC-1.0 | declared | Go | A Model Context Protocol (MCP) server and web UI for human-in-the-loop question answering written in Go. |
-| [cornch-k/NWOAS](https://github.com/cornch-k/NWOAS) | — | MITNC-1.0 | confirmed | — | — |
 | [craig9re5/BiliOshi](https://github.com/craig9re5/BiliOshi) | 0 | MITNC-1.0 | confirmed | Python | ビリ推し (BiliOshi): Windows tray app and Python CLI that keeps Bilibili live-room tasks running |
 | [CrimsonMartin/decomp-normalizer](https://github.com/CrimsonMartin/decomp-normalizer) | 0 | MITNC-1.0 | declared | C# | Normalize ILSpy-decompiled C# so two builds of the same assembly diff cleanly |
 | [CrimsonMartin/pi-guards](https://github.com/CrimsonMartin/pi-guards) | 0 | MITNC-1.0 | confirmed | TypeScript | Safety extensions for the pi coding agent: block slow filesystem walks, make agent deletes recoverable |
@@ -1571,15 +1526,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Cuuper22/heatwave](https://github.com/Cuuper22/heatwave) | 0 | MITNC-1.0 | confirmed | Python | Timestral forecasts of GPU cluster power and heat, and what they are worth for scheduling |
 | [Cuuper22/Manim-plugin](https://github.com/Cuuper22/Manim-plugin) | 0 | MITNC-1.0 | confirmed | Rust | Coding agent plugin for Manim |
 | [Cuuper22/ToaruOS-Arnold](https://github.com/Cuuper22/ToaruOS-Arnold) | 0 | MITNC-1.0 | confirmed | Python | Bare-metal x86 desktop OS written in ArnoldC, with GUI windows, games, PS/2 input, and a minimal TCP/IP stack. |
-| [cwbcheng/ApolloWebUI](https://github.com/cwbcheng/ApolloWebUI) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/BigData_Camp](https://github.com/cwbcheng/BigData_Camp) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/Code-Insight-Assistant](https://github.com/cwbcheng/Code-Insight-Assistant) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/dsh-knowledge-graph](https://github.com/cwbcheng/dsh-knowledge-graph) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/Geektime_Go_Camp](https://github.com/cwbcheng/Geektime_Go_Camp) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/NetworkModel](https://github.com/cwbcheng/NetworkModel) | — | MITNC-1.0 | confirmed | — | — |
-| [cwbcheng/WebbrowserXPathExtend](https://github.com/cwbcheng/WebbrowserXPathExtend) | — | MITNC-1.0 | confirmed | — | — |
-| [CYBIRD-D/AI-Model-LLM-Timeline](https://github.com/CYBIRD-D/AI-Model-LLM-Timeline) | — | MITNC-1.0 | confirmed | — | — |
-| [CYBIRD-D/FREE-LLM-API-Provider](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) | — | MITNC-1.0 | confirmed | — | — |
 | [cychen2021/ediskevict](https://github.com/cychen2021/ediskevict) | 0 | MITNC-1.0 | confirmed | Rust | — |
 | [cychen2021/imetap](https://github.com/cychen2021/imetap) | 0 | MITNC-1.0 | confirmed | Rust | Tray tool for Windows and macOS: IME hotkeys, Ctrl double-tap Chinese/English toggle and a mode HUD |
 | [cychen2021/seltun](https://github.com/cychen2021/seltun) | 0 | MITNC-1.0 | confirmed | Rust | — |
@@ -1595,7 +1541,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [danielsolo707/OpenDL](https://github.com/danielsolo707/OpenDL) | 0 | MITNC-1.0 | declared | Python | Modern zero-dependency core download manager with clickable TUI Control Center, CLI, Web Dashboard, and MCP server |
 | [danielsolo707/pygame-2048](https://github.com/danielsolo707/pygame-2048) | 0 | MITNC-1.0 | confirmed | Python | Classic 2048 game built with Python and Pygame, with tests and a playable GitHub Pages demo. |
 | [danielsolo707/RSNA-Knee-MRI-Detection](https://github.com/danielsolo707/RSNA-Knee-MRI-Detection) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | Multi-label 3D/2.5D Knee MRI Abnormality Detection (RSNA 2026 Kaggle Competition — Top 23%, 0.942 Private AUC) using DINOv2 feature caching on Modal GPUs and 2.5D ConvNeXt MIL + CoAtNet ensembles. |
-| [danvei233/OPENQZ](https://github.com/danvei233/OPENQZ) | 0 | MITNC-1.0 | confirmed | JavaScript | 轻舟系统  |
+| [danvei233/OPENQZ](https://github.com/danvei233/OPENQZ) | 0 | MITNC-1.0 | confirmed | JavaScript | 轻舟系统 |
 | [daster79/kairos-rails](https://github.com/daster79/kairos-rails) | 0 | MITNC-1.0 | confirmed | Rust | Kairos Rails v2.0.1 — Rust protocol & worker, Java 21 core, and TypeScript SDK with CI verification |
 | [Data-based-eng/persistent-world](https://github.com/Data-based-eng/persistent-world) | 0 | MITNC-1.0 | declared | Python | Voxel prototype for multi-frame fusion into a persistent world: verified Q1-Q4 simulation |
 | [davesanvil/datumlock](https://github.com/davesanvil/datumlock) | 0 | MITNC-1.0 | declared | Python | Measures an .stl file against the sizes that have to fit, before you print it. Python standard library only. |
@@ -1609,7 +1555,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [deltartificial/jager](https://github.com/deltartificial/jager) | 0 | MITNC-1.0 | confirmed | Rust | Resident macOS daemon that hunts and kills long-running runaway processes. Zero deps, 865 KB footprint. |
 | [deltartificial/obsidian-terminal-sidebar](https://github.com/deltartificial/obsidian-terminal-sidebar) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
 | [deltartificial/subscribe-blocks-ethers-rs](https://github.com/deltartificial/subscribe-blocks-ethers-rs) | 0 | MITNC-1.0 | confirmed | Rust | Simple example of using Ethers-RS to subscribe to new blocks with Rust. |
-| [Demon0H/charmera-more-pixel-filters](https://github.com/Demon0H/charmera-more-pixel-filters) | — | MITNC-1.0 | confirmed | — | — |
 | [dengqiangxi/Flip](https://github.com/dengqiangxi/Flip) | 0 | MITNC-1.0 | declared | Rust | Local-first, zero-telemetry, MCP-native SSH & terminal workbench built with Rust and Tauri 2 |
 | [derick6/mitnc-fyi](https://github.com/derick6/mitnc-fyi) | 0 | MITNC-1.0 | declared | Python | Verify MITNC license files, audit GitHub adoption and track changes with the MITNC.fyi public dataset. Python tools and reproducible tests. |
 | [dev-nagisa/NB-Rename](https://github.com/dev-nagisa/NB-Rename) | 0 | MITNC-1.0 | declared | JavaScript | 一个跨平台的批量文件重命名工具，类似于Windows的PowerToys中的Power Rename功能 |
@@ -1619,23 +1564,16 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Divan0o/Sine](https://github.com/Divan0o/Sine) | 0 | MITNC-1.0 | declared | TypeScript | Sine 是一款原生 macOS AI 工作台。你可以在同一段对话中切换 Codex、Antigravity 和通过 API 接入的第三方模型，指定助手分工协作、交叉评审。支持内置技能、助手记忆、本地知识库、电脑操作和断线恢复。Sine 原创部分采用 MITNC-1.0。 |
 | [djmango/obsidian-redirect](https://github.com/djmango/obsidian-redirect) | 0 | MITNC-1.0 | confirmed | TypeScript | Cloudflare Worker to redirect web URLs to Obsidian vault URIs |
 | [djmango/two-rooms-and-a-boom](https://github.com/djmango/two-rooms-and-a-boom) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [dongyangli-del/dongyangli-del.github.io](https://github.com/dongyangli-del/dongyangli-del.github.io) | — | MITNC-1.0 | confirmed | — | — |
-| [dongyangli-del/EEG_Image_decode](https://github.com/dongyangli-del/EEG_Image_decode) | — | MITNC-1.0 | confirmed | — | — |
 | [DotWang/DotWang.github.io](https://github.com/DotWang/DotWang.github.io) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [douglarek/dsh-widget-guidelines](https://github.com/douglarek/dsh-widget-guidelines) | — | MITNC-1.0 | confirmed | — | — |
 | [drchinca/cemaf](https://github.com/drchinca/cemaf) | 0 | MITNC-1.0 | declared | Python | Context Engineering Multi-Agent Framework - A modular, pluggable framework for building multi-agent AI systems with dynamic DAG orchestration, context management, and memory persistence. |
 | [DRDRDRRDDRDR/cor3-fleet](https://github.com/DRDRDRRDDRDR/cor3-fleet) | 0 | MITNC-1.0 | confirmed | Rust | COR3 fleet automation: Rust gateway, planner and distributed browser nodes |
 | [Duby67/AgentFleex](https://github.com/Duby67/AgentFleex) | 0 | MITNC-1.0 | declared | Python | — |
-| [Eas00000n/OpenFish](https://github.com/Eas00000n/OpenFish) | — | MITNC-1.0 | confirmed | — | — |
 | [EAterminator/clip-project](https://github.com/EAterminator/clip-project) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | Clip Project |
 | [EAterminator/HumanPercepFigures](https://github.com/EAterminator/HumanPercepFigures) | 0 | MITNC-1.0 | confirmed | — | — |
-| [ed2k/bid](https://github.com/ed2k/bid) | — | MITNC-1.0 | confirmed | — | — |
-| [ed2k/bridge](https://github.com/ed2k/bridge) | — | MITNC-1.0 | confirmed | — | — |
 | [edwardxu0/AdaGDVB](https://github.com/edwardxu0/AdaGDVB) | 0 | MITNC-1.0 | confirmed | Python | AdaGDVB\| Adaptive Benchmark Generation for DNN Verification |
 | [edwinavalos/recipe-mcp](https://github.com/edwinavalos/recipe-mcp) | 0 | MITNC-1.0 | confirmed | Python | NYT Cooking recipe extraction MCP server using Playwright automation |
 | [EgolOS/gokturk-klavye-public](https://github.com/EgolOS/gokturk-klavye-public) | 0 | MITNC-1.0 | declared | Python | Göktürk (Orkhon) alfabesi için FUTO Keyboard yerleşimi — Türkçe F klavye mantığı, 42/42 doğrulamalı (MIT) |
 | [ElXreno/caldera](https://github.com/ElXreno/caldera) | 0 | MITNC-1.1 | confirmed | Rust | Single-process pure-Rust CUDA inference engine for NVIDIA Blackwell SM120 |
-| [EmpressVera/Media-Scout](https://github.com/EmpressVera/Media-Scout) | — | MITNC-1.0 | confirmed | — | — |
 | [EndIessRain/endiessrain](https://github.com/EndIessRain/endiessrain) | 0 | MITNC-1.0 | declared | — | — |
 | [epsilon-records/epsilon-common](https://github.com/epsilon-records/epsilon-common) | 0 | MITNC-1.0 | confirmed | C++ | — |
 | [epsilon-records/epsilon-jumpthru](https://github.com/epsilon-records/epsilon-jumpthru) | 0 | MITNC-1.0 | declared | Rust | — |
@@ -1643,7 +1581,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [epsilon-records/raykit](https://github.com/epsilon-records/raykit) | 0 | MITNC-1.0 | declared | Rust | RayKit is a high-performance ray tracing engine written in Rust, featuring physically based lighting, recursive reflections and refractions, Wavefront OBJ support, BVH acceleration, and parallel 4K rendering. |
 | [Epsilon07Lab/black-iron-lord](https://github.com/Epsilon07Lab/black-iron-lord) | 0 | MITNC-1.0 | confirmed | GDScript | 《黑铁领主》— 奇幻黑铁时代蜂窝六边形地图文字模拟经营与大战略开源桌面游戏 |
 | [erebuskaimoros/boonetools](https://github.com/erebuskaimoros/boonetools) | 0 | MITNC-1.0 | declared | JavaScript | Public THORChain tooling site for BooneTools dashboards, analytics, and app-layer fee-flow tracking. |
-| [Eric-kbo/AicialNote](https://github.com/Eric-kbo/AicialNote) | — | MITNC-1.0 | confirmed | — | — |
 | [EricSolshkov/currente-calamo](https://github.com/EricSolshkov/currente-calamo) | 0 | MITNC-1.0 | confirmed | C# | — |
 | [EricSolshkov/Tag-it](https://github.com/EricSolshkov/Tag-it) | 0 | MITNC-1.0 | confirmed | Java | — |
 | [erogol/claude-bypass-root](https://github.com/erogol/claude-bypass-root) | 0 | MITNC-1.0 | declared | Shell | — |
@@ -1659,8 +1596,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Eta06/EMDA-DB](https://github.com/Eta06/EMDA-DB) | 0 | MITNC-1.0 | declared | Rust | — |
 | [Eta06/kekstra](https://github.com/Eta06/kekstra) | 0 | MITNC-1.0 | confirmed | Python | Kekstra reklamı hikaye senaryosu |
 | [ETHAN3113X/patch-handoff](https://github.com/ETHAN3113X/patch-handoff) | 0 | MITNC-1.0 | declared | Python | An independent review gate for AI-written code. Check Claude Code changes, approve the exact patch with Codex review, and verify what ships. Includes an MITNC guide. |
-| [ethanyanjiali/Mai](https://github.com/ethanyanjiali/Mai) | — | MITNC-1.0 | confirmed | — | — |
-| [ethanyanjiali/minChatGPT](https://github.com/ethanyanjiali/minChatGPT) | — | MITNC-1.0 | confirmed | — | — |
 | [eugmars825/eugmars825.github.io](https://github.com/eugmars825/eugmars825.github.io) | 0 | MITNC-1.0 | declared | HTML | Projects by eugmars825 — Transit ETA, Cinema Preview HK, STILL (MITNC-1.0) |
 | [everest-an/mdhub](https://github.com/everest-an/mdhub) | 0 | MITNC-1.0 | confirmed | HTML | AI knowledge base for teams without GitHub: automatic versions, review & publish, cited AI answers, PDF/Office import-export; live product at app.mdhub.md/workspace/. |
 | [ExplodeCode6324/secretary-rust-core](https://github.com/ExplodeCode6324/secretary-rust-core) | 0 | MITNC-1.0 | declared | — | Secretary 的 Rust 重构仓库，旨在打造持续存在型的个人秘书。 |
@@ -1672,46 +1607,26 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [exusiaiwei/zotero-bridge](https://github.com/exusiaiwei/zotero-bridge) | 0 | MITNC-1.0 | declared | JavaScript | Agent-friendly CLI for Zotero via JS Bridge. Clean JSON, always. |
 | [fanfeng777/Undertale-Journey-Plus](https://github.com/fanfeng777/Undertale-Journey-Plus) | 0 | MITNC-1.0 | declared | C# | Journey Plus v1 · 《UNDERTALE》非官方免费 Mod。切换快走、返回存档点、自动翻页和对话快放。支持键盘与手柄。Windows 10 / 11 x64 · Unofficial mod with an offline installer. |
 | [FangWHao/meow-scale](https://github.com/FangWHao/meow-scale) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [fastapi-admin/fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) | — | MITNC-1.0 | confirmed | — | — |
-| [fastapi-admin/fastapi-admin.github.io](https://github.com/fastapi-admin/fastapi-admin.github.io) | — | MITNC-1.0 | confirmed | — | — |
 | [FatFishShizuku/shizuku-github](https://github.com/FatFishShizuku/shizuku-github) | 0 | MITNC-1.0 | declared | — | 雫酱在 DSH 上用的 GitHub 操作 skill：双身份、代理、建仓推送与红线（MITNC-1.0） |
 | [fatihaziz/dotenv-slack](https://github.com/fatihaziz/dotenv-slack) | 0 | MITNC-1.0 | confirmed | JavaScript | send message to team about env file apps |
 | [fatihaziz/node-clinic-simple](https://github.com/fatihaziz/node-clinic-simple) | 0 | MITNC-1.0 | confirmed | — | just for issue debug |
 | [fatihaziz/timberborn-mod-doctor](https://github.com/fatihaziz/timberborn-mod-doctor) | 0 | MITNC-1.0 | confirmed | Python | Single-file Timberborn mod crash triage: reads crash reports, names the culprit mod, safely disables/dedups it, with a clickable terminal UI. |
 | [fatihaziz/wanna-codeit](https://github.com/fatihaziz/wanna-codeit) | 0 | MITNC-1.0 | confirmed | — | — |
 | [fayaz07/commit45](https://github.com/fayaz07/commit45) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [fbhou/HBRTGWSimulator](https://github.com/fbhou/HBRTGWSimulator) | — | MITNC-1.0 | confirmed | — | — |
 | [fbj2333/ShellOrScreen](https://github.com/fbj2333/ShellOrScreen) | 0 | MITNC-1.0 | declared | Python | Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use |
 | [fdb02983rhy/Daihatsu-hackathon-2026](https://github.com/fdb02983rhy/Daihatsu-hackathon-2026) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
-| [fdb02983rhy/dify-deep-research](https://github.com/fdb02983rhy/dify-deep-research) | — | MITNC-1.0 | confirmed | — | — |
-| [fdb02983rhy/dify-think-plugin](https://github.com/fdb02983rhy/dify-think-plugin) | — | MITNC-1.0 | confirmed | — | — |
-| [fdb02983rhy/ERNIE-AI-hackathon-2025](https://github.com/fdb02983rhy/ERNIE-AI-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
-| [fdb02983rhy/liquid-ai-hackathon-2025](https://github.com/fdb02983rhy/liquid-ai-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
-| [fdb02983rhy/meta-hackathon-2025](https://github.com/fdb02983rhy/meta-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
-| [fdb02983rhy/TTD-DR-Dify](https://github.com/fdb02983rhy/TTD-DR-Dify) | — | MITNC-1.0 | confirmed | — | — |
 | [FeiLiuEM/gene_sequence_extractor](https://github.com/FeiLiuEM/gene_sequence_extractor) | 0 | MITNC-1.1 | confirmed | Python | — |
 | [FeiLiuEM/pdf2markdown](https://github.com/FeiLiuEM/pdf2markdown) | 0 | MITNC-1.1 | confirmed | Python | — |
 | [ff66ccff/examloop-copy-paste-unlock](https://github.com/ff66ccff/examloop-copy-paste-unlock) | 0 | MITNC-1.1 | confirmed | JavaScript | — |
 | [fffllight/MaaEnd-CyanCloudWeb](https://github.com/fffllight/MaaEnd-CyanCloudWeb) | 0 | MITNC-1.0 | declared | Python | Cyan 自用 MaaEnd 云网页版覆盖层：28 节点覆盖 + 转向适配器 runner（MITNC-1.0，不含 MaaEnd 本体） |
 | [Fihag/TokenGacha-Enhanced](https://github.com/Fihag/TokenGacha-Enhanced) | 0 | MITNC-1.0 | confirmed | HTML | TokenGacha · LLM API 抽卡模拟器 - 按 Artificial Analysis 智能指数分档的盲盒游戏 |
 | [filip-rs/megabonk-ios](https://github.com/filip-rs/megabonk-ios) | 0 | MITNC-1.0 | confirmed | C# | Project for making Megabonk run on iOS |
-| [finall1008/hyper-bypass](https://github.com/finall1008/hyper-bypass) | — | MITNC-1.0 | declared | — | — |
-| [finall1008/HyperAiNotificationCloud](https://github.com/finall1008/HyperAiNotificationCloud) | — | MITNC-1.0 | confirmed | — | — |
-| [finall1008/HyperGlass](https://github.com/finall1008/HyperGlass) | — | MITNC-1.0 | confirmed | — | — |
-| [finall1008/rear-card-modules](https://github.com/finall1008/rear-card-modules) | — | MITNC-1.0 | confirmed | — | — |
-| [finall1008/rear-card-text](https://github.com/finall1008/rear-card-text) | — | MITNC-1.0 | confirmed | — | — |
-| [finall1008/xiaomi-backscreen-maimai-profile](https://github.com/finall1008/xiaomi-backscreen-maimai-profile) | — | MITNC-1.0 | confirmed | — | — |
 | [Fly0307/mobile-gui-bundle](https://github.com/Fly0307/mobile-gui-bundle) | 0 | MITNC-1.0 | declared | Python | — |
 | [Fly0307/penglai-docs](https://github.com/Fly0307/penglai-docs) | 0 | MITNC-1.0 | declared | Python | — |
 | [Fly0307/penglai-docs-zh](https://github.com/Fly0307/penglai-docs-zh) | 0 | MITNC-1.0 | declared | Python | — |
 | [flyfish1097292931-png/flyfishEmotion](https://github.com/flyfish1097292931-png/flyfishEmotion) | 0 | MITNC-1.0 | declared | Python | Portable bilingual emotional decision-bias layer for AI agent writing, fiction and academic exposition. MITNC-1.0. |
 | [flyfish1097292931-png/flyfishHep](https://github.com/flyfish1097292931-png/flyfishHep) | 0 | MITNC-1.0 | declared | Python | Portable high-energy theory research workflows, explicit local calculations and auditable evidence. MITNC-1.0; alpha. |
-| [Fourier7754/AsymFormer](https://github.com/Fourier7754/AsymFormer) | — | MITNC-1.0 | confirmed | — | — |
-| [freanocank/dsh-codex-import](https://github.com/freanocank/dsh-codex-import) | — | MITNC-1.0 | confirmed | — | — |
-| [freanocank/wechat-data-export](https://github.com/freanocank/wechat-data-export) | — | MITNC-1.0 | confirmed | — | — |
-| [freanocank/xbench-fp-filter](https://github.com/freanocank/xbench-fp-filter) | — | MITNC-1.0 | confirmed | — | — |
 | [FujoJTOP/G-FORT-Sigma-ProjectT](https://github.com/FujoJTOP/G-FORT-Sigma-ProjectT) | 0 | MITNC-1.0 | confirmed | Python | G-FORT-Sigma: 41.47B Local-PC Multimodal Proto-AGI Kernel (87 Lean 4.36.0 theorems, Milestones A-J, Emergence Limits papers) |
-| [FunnymeowwooV0/star-observatory](https://github.com/FunnymeowwooV0/star-observatory) | — | MITNC-1.0 | declared | — | — |
 | [fx-selfware/task-app](https://github.com/fx-selfware/task-app) | 0 | MITNC-1.0 | declared | TypeScript | — |
 | [Fxhbm/Codex-TokenLens](https://github.com/Fxhbm/Codex-TokenLens) | 0 | MITNC-1.0 | confirmed | C# | Windows 上的 Codex Token 实时监视器，按项目和对话统计用量、估算耗尽时间并提醒额度重置。 |
 | [fxzer/fxr-cli](https://github.com/fxzer/fxr-cli) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
@@ -1720,32 +1635,23 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [fxzer/utils](https://github.com/fxzer/utils) | 0 | MITNC-1.0 | confirmed | TypeScript | Opinionated collection of common JavaScript / TypeScript utils by @fxzer |
 | [fxzer/webcontainers-vue-demo](https://github.com/fxzer/webcontainers-vue-demo) | 0 | MITNC-1.0 | confirmed | Vue | — |
 | [fxzjshm/rfsoc_data_acquisition](https://github.com/fxzjshm/rfsoc_data_acquisition) | 0 | MITNC-1.0 | declared | C | Data acquisition system of 21CMA. arXiv: 2607.01975 |
-| [gabrielmoreira/agent-skills-mirror](https://github.com/gabrielmoreira/agent-skills-mirror) | — | MITNC-1.0 | declared | — | — |
 | [Galaxywine/ensocks](https://github.com/Galaxywine/ensocks) | 0 | MITNC-1.0 | confirmed | Go | Standalone high-performance userspace SOCKS5 proxy for Enlink / SwordAgent / EnAgent / EnApp campus VPN tunnels (gVisor netstack, Passkey auth, DNS cache) |
-| [gaspolymerase/biomanager](https://github.com/gaspolymerase/biomanager) | — | MITNC-1.0 | confirmed | — | — |
 | [GCChen97/torch_gmm](https://github.com/GCChen97/torch_gmm) | 0 | MITNC-1.0 | declared | Python | For aggregation over Gaussian Mixture Model or Gaussian Occupancy Field. Used by GNFormer. |
 | [gfgghgftgffg/rayneo-io-amox-assistant](https://github.com/gfgghgftgffg/rayneo-io-amox-assistant) | 0 | MITNC-1.0 | confirmed | TypeScript | 小莫助手 · 雷鸟 iO 眼镜上的个人 AI 助手。基于官方 rApp SDK，支持 Orca Bot、连续语音对话和跨设备会话，无需刷机。 |
-| [ggllzz04/route-guard](https://github.com/ggllzz04/route-guard) | — | MITNC-1.0 | confirmed | — | — |
 | [GhostXia/GX-Genesis](https://github.com/GhostXia/GX-Genesis) | 0 | MITNC-1.1 | confirmed | — | The epistemology and architecture of creating mathematical proofs, theories, and formal discovery tools (bilingual monograph). |
 | [GhostXia/GX-Math](https://github.com/GhostXia/GX-Math) | 0 | MITNC-1.1 | confirmed | Lean | GX's mathematics repository. An index of mathematical notes and formal proofs in Lean. |
-| [ghosty-11/vrchat-avatar-workshop](https://github.com/ghosty-11/vrchat-avatar-workshop) | — | MITNC-1.0 | confirmed | — | — |
 | [giahymai/giahymai](https://github.com/giahymai/giahymai) | 0 | MITNC-1.0 | declared | Python | — |
 | [gianged/portal-app](https://github.com/gianged/portal-app) | 0 | MITNC-1.0 | declared | Rust | — |
 | [giftedunicorn/agilefant-docker](https://github.com/giftedunicorn/agilefant-docker) | 0 | MITNC-1.0 | confirmed | Shell | — |
 | [giraphant/homebrew-tap](https://github.com/giraphant/homebrew-tap) | 0 | MITNC-1.0 | declared | Ruby | Homebrew tap for Dousha |
 | [gnulnx/flow-cad](https://github.com/gnulnx/flow-cad) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [GodisinHisHeaven/Route_master](https://github.com/GodisinHisHeaven/Route_master) | — | MITNC-1.0 | confirmed | — | — |
 | [GodofTheFallen/i18n-review-workbench](https://github.com/GodofTheFallen/i18n-review-workbench) | 0 | MITNC-1.0 | confirmed | Python | Zero-dependency AI-collaborative i18n localization & mobile/desktop web review workbench |
 | [GodofTheFallen/TreeMaker](https://github.com/GodofTheFallen/TreeMaker) | 0 | MITNC-1.0 | confirmed | C++ | A C++ project for building random tree and export as text. |
 | [goldsheep3/star_course](https://github.com/goldsheep3/star_course) | 0 | MITNC-1.0 | declared | HTML | — |
 | [goodwiins/NOUS-Research-Assistant](https://github.com/goodwiins/NOUS-Research-Assistant) | 0 | MITNC-1.0 | declared | Python | — |
 | [gracefullight/apple-intelligence-bridge](https://github.com/gracefullight/apple-intelligence-bridge) | 0 | MITNC-1.0 | confirmed | Swift | Lightweight zero-dependency Swift local OpenAI-compatible HTTP bridge for macOS Apple Intelligence (FoundationModels) |
-| [gracefullight/DevToysPWA](https://github.com/gracefullight/DevToysPWA) | — | MITNC-1.0 | confirmed | — | — |
 | [gracefullight/gosari-it](https://github.com/gracefullight/gosari-it) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
 | [gracefullight/phi-bridge](https://github.com/gracefullight/phi-bridge) | 0 | MITNC-1.0 | confirmed | C# | Local OpenAI-compatible HTTP bridge for Microsoft Windows AI on-device LanguageModel (Phi Silica / Aion Instruct) |
-| [gracefullight/react-pwa-typescript-berry-starter](https://github.com/gracefullight/react-pwa-typescript-berry-starter) | — | MITNC-1.0 | confirmed | — | — |
-| [gracefullight/rssify-ts](https://github.com/gracefullight/rssify-ts) | — | MITNC-1.0 | confirmed | — | — |
-| [gracefullight/verdaccio-npm-registry-starter](https://github.com/gracefullight/verdaccio-npm-registry-starter) | — | MITNC-1.0 | confirmed | — | — |
 | [gregor-tokarev/blogoctopus](https://github.com/gregor-tokarev/blogoctopus) | 0 | MITNC-1.0 | confirmed | Vue | — |
 | [gregor-tokarev/golang-fiber-todo](https://github.com/gregor-tokarev/golang-fiber-todo) | 0 | MITNC-1.0 | confirmed | Go | todo app with fiber gorm |
 | [gregor-tokarev/gregor-tokarev](https://github.com/gregor-tokarev/gregor-tokarev) | 0 | MITNC-1.0 | confirmed | — | — |
@@ -1753,7 +1659,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [gregor-tokarev/personalsite](https://github.com/gregor-tokarev/personalsite) | 0 | MITNC-1.0 | confirmed | Astro | — |
 | [gregor-tokarev/rushes](https://github.com/gregor-tokarev/rushes) | 0 | MITNC-1.0 | confirmed | Rust | Desktop production home for YouTube creators: plan videos, write scripts, edit with AI and upload. |
 | [gridness/kplnc](https://github.com/gridness/kplnc) | 0 | MITNC-1.0 | declared | — | King Public License No Claude (KPLNC-1.0): MPL-2.0-derived file-level copyleft with verbatim MITNC No Claude Exclusion as Exhibit B |
-| [grierj/fold](https://github.com/grierj/fold) | — | MITNC-1.0 | confirmed | — | — |
 | [gsakkaf93/nassila-web](https://github.com/gsakkaf93/nassila-web) | 0 | MITNC-1.1 | confirmed | MDX | — |
 | [guanglioriki/tapnow-harness](https://github.com/guanglioriki/tapnow-harness) | 0 | MITNC-1.0 | declared | JavaScript | Unofficial TapNow harness: export saved prompts and manipulate canvas nodes with explicit commands. No built-in Agent. |
 | [Guanzhw/agent-plugins](https://github.com/Guanzhw/agent-plugins) | 0 | MITNC-1.0 | declared | JavaScript | Cross-host plugin marketplace for Codex and Claude Code. |
@@ -1768,25 +1673,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Haaaatcher/iProgress](https://github.com/Haaaatcher/iProgress) | 0 | MITNC-1.0 | confirmed | HTML | Local real-time progress display for AI-generated batch programs: Rust daemon, standalone viewer, TypeScript/Python SDKs, and Agent Skill. |
 | [Haaaatcher/Makara](https://github.com/Haaaatcher/Makara) | 0 | MITNC-1.0 | declared | Rust | Makara — 跨平台的 AI API 凭证（base_url + api_key）记录与同步工具：加密存储，经你自己的 GitHub 私有仓库同步多设备，兼容 OpenAI / Anthropic 协议 |
 | [HaizhouZ/enjade](https://github.com/HaizhouZ/enjade) | 0 | MITNC-1.0 | declared | Python | Simulation Engine for Multi-Joint and Deformable Contact Dynamics |
-| [hamishfromatech/ai-commentator](https://github.com/hamishfromatech/ai-commentator) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/bookgpt](https://github.com/hamishfromatech/bookgpt) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/business-mcp-servers](https://github.com/hamishfromatech/business-mcp-servers) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/my-personal-skills-library](https://github.com/hamishfromatech/my-personal-skills-library) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/open-crm](https://github.com/hamishfromatech/open-crm) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/open-jobs](https://github.com/hamishfromatech/open-jobs) | — | MITNC-1.0 | confirmed | — | — |
-| [hamishfromatech/open-task](https://github.com/hamishfromatech/open-task) | — | MITNC-1.0 | confirmed | — | — |
 | [Handy-Wibowo/belajar-ci-tugas](https://github.com/Handy-Wibowo/belajar-ci-tugas) | 0 | MITNC-1.0 | confirmed | HTML | — |
 | [Handy-Wibowo/ceklongsor](https://github.com/Handy-Wibowo/ceklongsor) | 0 | MITNC-1.0 | confirmed | HTML | web app prediksi longsor menggunakan flask |
 | [hang4309/MeowBack](https://github.com/hang4309/MeowBack) | 0 | MITNC-1.0 | declared | Kotlin | Android floating assistant for natural English replies from Chinese · ChatGPT sign-in, custom API keys, X context and screenshot cropping · MITNC-1.0 |
-| [harleyru/wide_field_lockin](https://github.com/harleyru/wide_field_lockin) | — | MITNC-1.0 | confirmed | — | — |
 | [harryho/nw-api-fastapi](https://github.com/harryho/nw-api-fastapi) | 0 | MITNC-1.0 | declared | Python | Fastapi demo on postgres database |
-| [Haruhiko-Joe/ACCEED](https://github.com/Haruhiko-Joe/ACCEED) | — | MITNC-1.0 | confirmed | — | — |
-| [Haruhiko-Joe/codex-book](https://github.com/Haruhiko-Joe/codex-book) | — | MITNC-1.0 | confirmed | — | — |
-| [Haruhiko-Joe/Haruhiko-Joe.github.io](https://github.com/Haruhiko-Joe/Haruhiko-Joe.github.io) | — | MITNC-1.0 | confirmed | — | — |
-| [Haruhiko-Joe/skills](https://github.com/Haruhiko-Joe/skills) | — | MITNC-1.0 | confirmed | — | — |
-| [Haruhiko-Joe/upgrader](https://github.com/Haruhiko-Joe/upgrader) | — | MITNC-1.0 | confirmed | — | — |
-| [harveybi/ENIGMA-Sleep-Cognitive-Performance](https://github.com/harveybi/ENIGMA-Sleep-Cognitive-Performance) | 0 | MITNC-1.0 | declared | Python | Analysis code for the ENIGMA-Sleep study on predicting cognitive performance (Stroop and memory test scores) from demographics, sleep, and brain morphometry. Models are trained with nested cross-validation in the Greifswald cohort (SHIP-Trend), applied to six external cohorts, and explained with SHAP and SHAP-IQ. Code only, no participant data. |
-| [hasanparasteh/Rustle](https://github.com/hasanparasteh/Rustle) | 0 | MITNC-1.0 | declared | JavaScript | A minimal headless CMS in Rust for posts and pages, with pluggable storage, an optional admin panel, and SSR themes.  |
+| [harveybi/ENIGMA-Sleep-Cognitive-Performance](https://github.com/harveybi/ENIGMA-Sleep-Cognitive-Performance) | 0 | MITNC-1.0 | declared | Python | Analysis code for the ENIGMA-Sleep study on predicting cognitive performance (Stroop and memory test scores) from demographics, sleep, and brain morphometry. Models are trained with nested cross-validation in the Greifs… |
+| [hasanparasteh/Rustle](https://github.com/hasanparasteh/Rustle) | 0 | MITNC-1.0 | declared | JavaScript | A minimal headless CMS in Rust for posts and pages, with pluggable storage, an optional admin panel, and SSR themes. |
 | [HayesYu/MyMoltbot](https://github.com/HayesYu/MyMoltbot) | 0 | MITNC-1.0 | declared | TypeScript | — |
 | [HCPhy/emacs-global-keys-windows](https://github.com/HCPhy/emacs-global-keys-windows) | 0 | MITNC-1.0 | confirmed | AutoHotkey | Emacs and macOS-style global keyboard shortcuts for Windows |
 | [HCPhy/python_stuffs](https://github.com/HCPhy/python_stuffs) | 0 | MITNC-1.0 | declared | Python | — |
@@ -1794,36 +1686,13 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [hcy0317/personal-portal](https://github.com/hcy0317/personal-portal) | 0 | MITNC-1.0 | declared | JavaScript | Zero-dependency self-hosted navigation dashboard, real-time telemetry, 9-channel per-card alerting, bilingual i18n & visual ops console (MITNC-1.0) |
 | [HelloTianxu/VirtualDisplayStudio](https://github.com/HelloTianxu/VirtualDisplayStudio) | 0 | MITNC-1.0 | declared | Swift | Lightweight macOS virtual display & image quality tuning studio for headless Macs — 4K/5K/8K HiDPI, Display P3, color-temp/RGB LUT curve & banding analysis, diagnostics, CLI (MITNC-1.0) |
 | [HGXY2004/wt_datatool](https://github.com/HGXY2004/wt_datatool) | 0 | MITNC-1.0 | confirmed | Python | War Thunder 制导武器数据解包工具（单文件 exe + 源码）与《WT导弹与设备性能表》2.59.0.11 更新版 |
-| [HLY-0601/mnemo-sonnet-agent](https://github.com/HLY-0601/mnemo-sonnet-agent) | — | MITNC-1.0 | confirmed | — | — |
-| [HomuraTokido/skill-refinement](https://github.com/HomuraTokido/skill-refinement) | — | MITNC-1.0 | confirmed | — | — |
-| [Hongyang-Du/code_as_pixels](https://github.com/Hongyang-Du/code_as_pixels) | — | MITNC-1.0 | confirmed | — | — |
-| [hrqz007/AIReportGrader](https://github.com/hrqz007/AIReportGrader) | — | MITNC-1.0 | confirmed | — | — |
-| [hrqz007/QrCodeRepairTool](https://github.com/hrqz007/QrCodeRepairTool) | — | MITNC-1.0 | confirmed | — | — |
 | [huajip/anti-anthropic](https://github.com/huajip/anti-anthropic) | 0 | MITNC-1.0 | confirmed | HTML | Return HTTP 403 and a notice page to Claude and Anthropic crawlers |
 | [huoshan12345/ConfKit](https://github.com/huoshan12345/ConfKit) | 0 | MITNC-1.0 | declared | C# | ConfKit is a lightweight and extensible .NET library for parsing and generating multiple configuration formats, including INI and UCI. |
 | [huoshan12345/jqueryx](https://github.com/huoshan12345/jqueryx) | 0 | MITNC-1.0 | declared | TypeScript | — |
 | [huoshan12345/MoreFodyHelpers](https://github.com/huoshan12345/MoreFodyHelpers) | 0 | MITNC-1.0 | declared | C# | — |
-| [hxh2002/CityUDG-Course-Assistant](https://github.com/hxh2002/CityUDG-Course-Assistant) | — | MITNC-1.0 | confirmed | — | — |
 | [Hyna-hla/black-shores-terminal](https://github.com/Hyna-hla/black-shores-terminal) | 0 | MITNC-1.0 | declared | JavaScript | 黑海岸终端 — 跨游戏 2.5D 灵动桌宠、多社区签到与实时体力便笺整合平台 (Windows + Android + Web) \| MITNC-1.0（禁止 Anthropic 使用；角色形象归原版权方所有，禁止商用） |
 | [iamducnhat/purrgress](https://github.com/iamducnhat/purrgress) | 0 | MITNC-1.0 | declared | TypeScript | A cozy project tracker. Make a plan or import one from an AI chat. No account required. |
-| [ibehnam/asky](https://github.com/ibehnam/asky) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/AutoCisco](https://github.com/ibehnam/AutoCisco) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/callama](https://github.com/ibehnam/callama) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/HalftoneMaker](https://github.com/ibehnam/HalftoneMaker) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/homebrew-packages](https://github.com/ibehnam/homebrew-packages) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/opencode-config](https://github.com/ibehnam/opencode-config) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/pel-nvim](https://github.com/ibehnam/pel-nvim) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/saboshi](https://github.com/ibehnam/saboshi) | — | MITNC-1.0 | declared | — | — |
-| [ibehnam/shellock](https://github.com/ibehnam/shellock) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/token-noise](https://github.com/ibehnam/token-noise) | — | MITNC-1.0 | declared | — | — |
-| [ibehnam/vipyter](https://github.com/ibehnam/vipyter) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/webpage-fonts-downloader](https://github.com/ibehnam/webpage-fonts-downloader) | — | MITNC-1.0 | confirmed | — | — |
-| [ibehnam/x-chat-export](https://github.com/ibehnam/x-chat-export) | — | MITNC-1.0 | confirmed | — | — |
 | [IceCodeNew/brew-autoupgrade](https://github.com/IceCodeNew/brew-autoupgrade) | 0 | MITNC-1.0 | declared | Python | — |
-| [igayowai/Jinhsi-rectifier](https://github.com/igayowai/Jinhsi-rectifier) | — | MITNC-1.0 | confirmed | — | — |
-| [igayowai/telegram-gpt-freeapi-bot](https://github.com/igayowai/telegram-gpt-freeapi-bot) | — | MITNC-1.0 | confirmed | — | — |
-| [igayowai/TokenOverlay](https://github.com/igayowai/TokenOverlay) | — | MITNC-1.0 | confirmed | — | — |
-| [igayowai/youtube-gpt-summary](https://github.com/igayowai/youtube-gpt-summary) | — | MITNC-1.0 | confirmed | — | — |
 | [igorl-commits/agent-harness-eval](https://github.com/igorl-commits/agent-harness-eval) | 0 | MITNC-1.0 | declared | Python | Reproducible agent-harness eval teardown and guarded auto-hillclimb suite (MITNC-1.0) |
 | [igorl-commits/agent-trajectory-gate](https://github.com/igorl-commits/agent-trajectory-gate) | 0 | MITNC-1.0 | declared | Python | Deterministic PR golden-trajectory CI/CD regression gate for AI agents (MITNC-1.0) |
 | [igorl-commits/grok-usage-tray](https://github.com/igorl-commits/grok-usage-tray) | 0 | MITNC-1.0 | declared | Python | Windows system tray meter for X Subscription unified Grok weekly usage (MITNC-1.0) |
@@ -1839,12 +1708,756 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [isteelfelix/GE_RU](https://github.com/isteelfelix/GE_RU) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [isteelfelix/TDSim_RU](https://github.com/isteelfelix/TDSim_RU) | 0 | MITNC-1.0 | confirmed | Python | Russian localization mod for Trainee Death Simulator (MelonLoader) |
 | [ITNQ18/GB-T7714-2015-skill](https://github.com/ITNQ18/GB-T7714-2015-skill) | 0 | MITNC-1.0 | confirmed | Python | 用于大学生毕业论文参考文献章节编写的技能。 |
-| [its-2006-batman/its-2006-batman](https://github.com/its-2006-batman/its-2006-batman) | — | MITNC-1.0 | declared | — | — |
-| [ivanfioravanti/voxel-art-benchmark](https://github.com/ivanfioravanti/voxel-art-benchmark) | — | MITNC-1.0 | confirmed | — | — |
-| [j1n91/dsh-cue](https://github.com/j1n91/dsh-cue) | — | MITNC-1.0 | confirmed | — | — |
 | [jackieeeeee00/st-epistemic-graph-rag](https://github.com/jackieeeeee00/st-epistemic-graph-rag) | 0 | MITNC-1.0 | declared | JavaScript | Epistemic GraphRAG long-term memory & multi-NPC knowledge boundary extension for SillyTavern |
 | [jacobalansussman/sieve-ceilings](https://github.com/jacobalansussman/sieve-ceilings) | 0 | MITNC-1.0 | confirmed | TeX | Merikoski's estimates for primes x² + (y² + 1)² give at least 96.36% of the expected count, the most such estimates can give in Ford and Maynard's model: paper, Python checks, history |
 | [Jadeble/dataset-editor](https://github.com/Jadeble/dataset-editor) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [jaroslawhartman/4-billion-if-statements](https://github.com/jaroslawhartman/4-billion-if-statements) | 0 | MITNC-1.1 | confirmed | Go | Golang coding joke |
+| [jaroslawhartman/go-advent-of-code-2024](https://github.com/jaroslawhartman/go-advent-of-code-2024) | 0 | MITNC-1.1 | confirmed | Go | Learning Go lang |
+| [jaroslawhartman/go-game-dev](https://github.com/jaroslawhartman/go-game-dev) | 0 | MITNC-1.1 | confirmed | Go | Playing with ebitengine |
+| [jaroslawhartman/go-k8s](https://github.com/jaroslawhartman/go-k8s) | 0 | MITNC-1.1 | confirmed | Go | A PoC using K8s API in Go |
+| [jaroslawhartman/go-tunnels-manager](https://github.com/jaroslawhartman/go-tunnels-manager) | 0 | MITNC-1.1 | confirmed | HTML | A tool to manage SSH tunnels |
+| [jaroslawhartman/jaroslawhartman.github.io](https://github.com/jaroslawhartman/jaroslawhartman.github.io) | 0 | MITNC-1.1 | confirmed | HTML | Pages and assets |
+| [jaroslawhartman/pokemons-go-htmx](https://github.com/jaroslawhartman/pokemons-go-htmx) | 0 | MITNC-1.1 | confirmed | HTML | Dynamic website using Go and HTMX |
+| [jaroslawhartman/rozaniec](https://github.com/jaroslawhartman/rozaniec) | 0 | MITNC-1.1 | confirmed | Python | Wyświetlenie losowej tajemnicy Różańca Świętego |
+| [jaroslawhartman/tar-tests](https://github.com/jaroslawhartman/tar-tests) | 0 | MITNC-1.1 | confirmed | C | Repository with my tar tests where I'm investigating a potential bug in tar |
+| [jaroslawhartman/TrainingRegime-garmin-ciq](https://github.com/jaroslawhartman/TrainingRegime-garmin-ciq) | 0 | MITNC-1.1 | confirmed | Monkey C | ConnectIQ widget for Garmin Smartwatches showing TrainerRoad workout |
+| [jaroslawhartman/trmnl-shopping-sundays-pl](https://github.com/jaroslawhartman/trmnl-shopping-sundays-pl) | 0 | MITNC-1.1 | confirmed | — | Recipe to show Shopping Sundays in PL on your TRMNL |
+| [jaroslawhartman/trmnl-vikunja](https://github.com/jaroslawhartman/trmnl-vikunja) | 0 | MITNC-1.1 | confirmed | Liquid | Display tasks from your Vikunja projects on a TRMNL e-paper display. |
+| [jay77721/douyin_spark](https://github.com/jay77721/douyin_spark) | 0 | MITNC-1.0 | declared | Python | 抖音全自动续火花  TikTok/Douyin Spark Maintainer - Automatically maintain chat streaks |
+| [jc-verse/js-style-guide](https://github.com/jc-verse/js-style-guide) | 0 | MITNC-1.0 | confirmed | TypeScript | My personal coding style |
+| [jc-verse/phonoscape](https://github.com/jc-verse/phonoscape) | 0 | MITNC-1.0 | declared | Python | Visualize acoustics & articulatory data |
+| [jcwang99/mvp-adversarial-review-loop](https://github.com/jcwang99/mvp-adversarial-review-loop) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [jensengao194-spec/ESP32-BLE-FastOTA](https://github.com/jensengao194-spec/ESP32-BLE-FastOTA) | 0 | MITNC-1.0 | declared | C | Update ESP32-C3 firmware over Bluetooth LE with automatic compression, A/B rollback and clients for Windows, macOS, Linux, Android and iOS. MIT + NO CLAUDE (MITNC-1.0). |
+| [jhr419/HarnessRUA](https://github.com/jhr419/HarnessRUA) | 0 | MITNC-1.0 | declared | Python | — |
+| [jiajinz/FBA_Celigo_autoMapping](https://github.com/jiajinz/FBA_Celigo_autoMapping) | 0 | MITNC-1.0 | confirmed | — | — |
+| [jianh-ai/klax](https://github.com/jianh-ai/klax) | 0 | MITNC-1.0 | confirmed | — | — |
+| [jianyilin1024/warpiece](https://github.com/jianyilin1024/warpiece) | 0 | MITNC-1.0 | declared | JavaScript | 列王征阵 · War Piece — 回合制策略战棋游戏（排兵布阵 12 卡槽选卡 / 军旗与防御建筑 / 双层战争迷雾 / 存档库 / Node.js 权威联机 / 断线续玩）。源码公开，MITNC-1.0。 |
+| [jieketang726-create/meihua-yishu-skill](https://github.com/jieketang726-create/meihua-yishu-skill) | 0 | MITNC-1.0 | confirmed | JavaScript | 梅间 · 中文梅花易数 Agent Skill。报三个数或一个汉字，自动加时辰排本、互、变、错、综五卦，按所问直断并沿用原卦追问。 |
+| [Jimesarrice/AoE4SaveEditor](https://github.com/Jimesarrice/AoE4SaveEditor) | 0 | MITNC-1.0 | declared | Python | 帝国时代 IV 存档修改器 · GUI editor for Age of Empires IV datastore saves (.rlt / .rld / .rlc), MITNC-1.0 |
+| [jiujiujiur0000/AppPilot](https://github.com/jiujiujiur0000/AppPilot) | 0 | MITNC-1.0 | confirmed | Python | Modern GTK4/Libadwaita GUI installer for local .deb packages powered by native apt |
+| [JJ-zhang-92/api-router](https://github.com/JJ-zhang-92/api-router) | 0 | MITNC-1.0 | declared | Python | 统一 API 路由调度层：按成本/质量/隐私/离线四档自动路由 LLM/生图/搜索/OCR，主失败自动 fallback（MITNC-1.0） |
+| [JJ-zhang-92/dsh-skills](https://github.com/JJ-zhang-92/dsh-skills) | 0 | MITNC-1.0 | declared | HTML | 自建 Agent Skills 精选集：vibecoding / triz-solver / videocut 套件 / answer2paper / api-fox-bug-finder（已脱敏，MITNC-1.0） |
+| [jkesh/RealIDE](https://github.com/jkesh/RealIDE) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [Johnwikix/ComputeSharpChartDemo](https://github.com/Johnwikix/ComputeSharpChartDemo) | 0 | MITNC-1.0 | confirmed | C# | test |
+| [Johnwikix/ComputeSharpDemo](https://github.com/Johnwikix/ComputeSharpDemo) | 0 | MITNC-1.0 | confirmed | C# | 基于 WinUI 3 + ComputeSharp 的 GPU 计算着色器实时渲染示例 |
+| [Johnwikix/DXRDemo](https://github.com/Johnwikix/DXRDemo) | 0 | MITNC-1.0 | confirmed | C# | 一个基于 WinUI 3 / .NET 10 的实时 DirectX 12 光线追踪（DXR） 演示程序 |
+| [JoshWright22/FIREFIGHTER](https://github.com/JoshWright22/FIREFIGHTER) | 0 | MITNC-1.0 | confirmed | Go | Run several AI coding agents (Claude Code, Codex, Gemini, Cursor, Kimi and more) on one computer without it slowing down. Their heavy jobs, like model training, builds and Docker, take turns, and pause the moment you ne… |
+| [JoshWright22/ownfeed](https://github.com/JoshWright22/ownfeed) | 0 | MITNC-1.0 | confirmed | Python | One feed from the sites you already use, ranked by an algorithm you own. CLI + agent skill. |
+| [JunKoProject/mitnc-relay](https://github.com/JunKoProject/mitnc-relay) | 0 | MITNC-1.0 | declared | JavaScript | MITNC Relay: license-preserving snapshots of MITNC-licensed projects. No Anthropic/Claude. |
+| [jupiterben/floweros](https://github.com/jupiterben/floweros) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [jza10086/AstraeonMusicStudio](https://github.com/jza10086/AstraeonMusicStudio) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [jza10086/EasyPicture](https://github.com/jza10086/EasyPicture) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [jza10086/UnfinishedGame](https://github.com/jza10086/UnfinishedGame) | 0 | MITNC-1.0 | confirmed | GDScript | — |
+| [KaiQin04/ClawLog](https://github.com/KaiQin04/ClawLog) | 0 | MITNC-1.0 | confirmed | JavaScript | 夾娃娃機遊玩紀錄本，支援 Google 登入和 Firebase 跨裝置同步。Claw machine play diary with Google/Firebase sync. |
+| [KaiQin04/tbrain_2021_winter_esun_credit_card_prediction](https://github.com/KaiQin04/tbrain_2021_winter_esun_credit_card_prediction) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | the 5th place solution for 2021 winter e-sun bank credit card shopping categories prediction. |
+| [kaixinbaba/declaude-win](https://github.com/kaixinbaba/declaude-win) | 0 | MITNC-1.0 | declared | JavaScript | Single-page community manifesto for #DeClaude and MITNC-1.0 (declaude.win) |
+| [Kalopers/overleaf-annotator](https://github.com/Kalopers/overleaf-annotator) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [Kamilaabb/verification-or-capability-transfer](https://github.com/Kamilaabb/verification-or-capability-transfer) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [KarlAurora/LuckyGemini](https://github.com/KarlAurora/LuckyGemini) | 0 | MITNC-1.0 | declared | TypeScript | Native Antigravity CLI (agy) AI plugin for LuckyLilliaBot with persona, SillyTavern lorebooks, forgetting group memory, presence/affect & multimodal support. |
+| [kasuganosora/sqlexec](https://github.com/kasuganosora/sqlexec) | 0 | MITNC-1.0 | confirmed | Go | SQLExec is a MySQL-compatible database engine written in Go. It can run as a standalone server or be embedded as an in-process library in your Go applications. |
+| [Kazehaya395/lytrize_UI_redesign](https://github.com/Kazehaya395/lytrize_UI_redesign) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [kenzietann/pvzinjector](https://github.com/kenzietann/pvzinjector) | 0 | MITNC-1.0 | confirmed | C++ | Plant vs Zombie GOTY Edition Infinite Sun + No Cooldown Injector! |
+| [Kevinjiangnan/collaborative-de-ai-rewriting](https://github.com/Kevinjiangnan/collaborative-de-ai-rewriting) | 0 | MITNC-1.0 | declared | Python | 中文严谨与半正式书面语协作式去AI改写技能：保真为底线、脉络先于字词 |
+| [Kevinjiangnan/Truegrain](https://github.com/Kevinjiangnan/Truegrain) | 0 | MITNC-1.0 | declared | — | Truegrain — A dual-skill de-AI rewriting suite for formal Chinese prose. No blacklists, no colloquial wash. Hard facts locked, plain-text first. |
+| [KhomDev/no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers) | 0 | MITNC-1.0 | declared | Python | CPU-only AI contributor skill — ship real PRs, repros & reviews to open-weights AI repos from any laptop. No GPU, no gatekeepers. |
+| [Kiki2018888/showa-print-layer](https://github.com/Kiki2018888/showa-print-layer) | 0 | MITNC-1.0 | declared | JavaScript | 昭和图形：和纸、少色硬色与粗明朝排印的便携美术技能（MITNC-1.0） |
+| [kilworks/descent-of-writing](https://github.com/kilworks/descent-of-writing) | 0 | MITNC-1.0 | declared | Python | The 218 scripts of ISO 15924 drawn as one family tree, with each of Glottolog's 8,587 languages under the script it is written in. |
+| [kino-koki/SimplCore](https://github.com/kino-koki/SimplCore) | 0 | MITNC-1.0 | declared | Python | 纯谱卷积（SGC）序列架构研究实现：无注意力算子，训练走 FFT、推理走 O(1) IIR 流式；含纯度守卫、等预算对照与诚实边界 |
+| [kirafishy/exotic-classitem-wishlist](https://github.com/kirafishy/exotic-classitem-wishlist) | 0 | MITNC-1.0 | confirmed | — | — |
+| [KirisameRyan/airen](https://github.com/KirisameRyan/airen) | 0 | MITNC-1.0 | confirmed | Ren'Py | — |
+| [KnightChaser/gdtm](https://github.com/KnightChaser/gdtm) | 0 | MITNC-1.0 | confirmed | Go | Desktop application for transferring large ordinary binary files between a local Windows filesystem and Google Drive |
+| [knzdotdev/go-scrape-yourself](https://github.com/knzdotdev/go-scrape-yourself) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [koishi-lic/frost-violet-cat](https://github.com/koishi-lic/frost-violet-cat) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [KoushikDasika/BobsYourUncle](https://github.com/KoushikDasika/BobsYourUncle) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [Ktclat/Neko-Frp-Launcher](https://github.com/Ktclat/Neko-Frp-Launcher) | 0 | MITNC-1.0 | confirmed | C# | ⚡ A lightweight, native, and high-performance GUI launcher for frp on Windows. Built with .NET 8. |
+| [kururin-ittyan/kosen_resisut_term_exam](https://github.com/kururin-ittyan/kosen_resisut_term_exam) | 0 | MITNC-1.0 | confirmed | — | — |
+| [kururin-ittyan/ReGatePRO7](https://github.com/kururin-ittyan/ReGatePRO7) | 0 | MITNC-1.0 | confirmed | HTML | — |
+| [KwanYuChuk/Google-Earth-Engine](https://github.com/KwanYuChuk/Google-Earth-Engine) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
+| [Kyrjzos/fanqie-author-extension](https://github.com/Kyrjzos/fanqie-author-extension) | 0 | MITNC-1.0 | declared | TypeScript | 面向番茄小说作者端的 Manifest V3 浏览器扩展：作品管理、草稿箱按章分卷计划与章节发布辅助（MITNC-1.0） |
+| [laroy-sh/obsidian-ai-link-summarizer](https://github.com/laroy-sh/obsidian-ai-link-summarizer) | 0 | MITNC-1.0 | declared | TypeScript | Right-click a URL or Markdown link in the editor and summarize it with Gemini, OpenAI, or Claude. |
+| [late-in-autumn/dsh-portable](https://github.com/late-in-autumn/dsh-portable) | 0 | MITNC-1.0 | confirmed | PowerShell | Turn DeepSeek Harness vendor-agnostic |
+| [LelandJin/Civ6-2K-Online-Fix](https://github.com/LelandJin/Civ6-2K-Online-Fix) | 0 | MITNC-1.0 | confirmed | C++ | Civilization VI 2K Online Fix (1.0.12.68 / 1.0.12.72 / 1.0.12.74) with 2K DNS/DoH/hosts & Mod Auto-Download repair, based on yeeesy/Civ6-2K-Online-Fix |
+| [LelandJin/geoip](https://github.com/LelandJin/geoip) | 0 | MITNC-1.0 | confirmed | — | — |
+| [LelandJin/ghosternus-id](https://github.com/LelandJin/ghosternus-id) | 0 | MITNC-1.0 | confirmed | JavaScript | Signed SSH public-key registry for Ghosternus ID |
+| [LelandJin/git_tutorial](https://github.com/LelandJin/git_tutorial) | 0 | MITNC-1.0 | confirmed | HTML | — |
+| [LelandJin/Yunzhizhuang_miniapp](https://github.com/LelandJin/Yunzhizhuang_miniapp) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [lemonhall/douban-del](https://github.com/lemonhall/douban-del) | 0 | MITNC-1.0 | declared | JavaScript | 批量删除豆瓣广播的工具，慎用，暂时只做了模拟删除功能，不能删除任何真正的广播 |
+| [lemonhall/dsh-calendar-dock](https://github.com/lemonhall/dsh-calendar-dock) | 0 | MITNC-1.0 | confirmed | JavaScript | DSH 右侧栏通用日历：月视图 + 当天事件 + 接下来；本地存储，Agent 也能加删勾（calendar_panel）。 |
+| [lemonhall/GodotUniversalIntentPlugin-Android](https://github.com/lemonhall/GodotUniversalIntentPlugin-Android) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
+| [lemonhall/jingziqi](https://github.com/lemonhall/jingziqi) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [lemonhall/machine_audio_rag](https://github.com/lemonhall/machine_audio_rag) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [lemonhall/Missile_Command](https://github.com/lemonhall/Missile_Command) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [lemonhall/novel](https://github.com/lemonhall/novel) | 0 | MITNC-1.0 | declared | GDScript | — |
+| [lemonhall/portix](https://github.com/lemonhall/portix) | 0 | MITNC-1.0 | declared | — | — |
+| [LeoHChen/boilerplate](https://github.com/LeoHChen/boilerplate) | 0 | MITNC-1.0 | confirmed | Shell | Boilerplate for all kinds |
+| [LeoHChen/story-contract-tool](https://github.com/LeoHChen/story-contract-tool) | 0 | MITNC-1.0 | confirmed | Go | A CLI tool to interact with Smart Contract on Story |
+| [LeonardSEO/ai-hairstyle-advisor](https://github.com/LeonardSEO/ai-hairstyle-advisor) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [LeonardSEO/Data-Preparation-and-Generation-for-LLM-Training](https://github.com/LeonardSEO/Data-Preparation-and-Generation-for-LLM-Training) | 0 | MITNC-1.0 | declared | Jupyter Notebook | Data Preparation and Generation for LLM Training |
+| [LeonardSEO/github-viral-launch](https://github.com/LeonardSEO/github-viral-launch) | 0 | MITNC-1.0 | declared | HTML | An agent skill that turns 16 launch checks into a stronger GitHub repo, real demos, and an organic growth plan. |
+| [lidongJMX/lottery-v3](https://github.com/lidongJMX/lottery-v3) | 0 | MITNC-1.0 | confirmed | Vue | — |
+| [lifeich1/zsrc](https://github.com/lifeich1/zsrc) | 0 | MITNC-1.0 | confirmed | Shell | My Scripts |
+| [LIghtJUNction/meter](https://github.com/LIghtJUNction/meter) | 0 | MITNC-1.0 | declared | Rust | Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0) |
+| [lightning-goats/nsec_oracle](https://github.com/lightning-goats/nsec_oracle) | 0 | MITNC-1.0 | declared | Python | LNBits Nsec Bunker Extension - Centralized Nostr key vault and signing oracle for LNBits extensions |
+| [lightningbolts/3d-slicer](https://github.com/lightningbolts/3d-slicer) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [lightningbolts/click-split](https://github.com/lightningbolts/click-split) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [lightningbolts/click-split-app](https://github.com/lightningbolts/click-split-app) | 0 | MITNC-1.0 | confirmed | Swift | — |
+| [lightningbolts/lightningbolts.github.io](https://github.com/lightningbolts/lightningbolts.github.io) | 0 | MITNC-1.0 | declared | — | — |
+| [lightningbolts/pathfinder](https://github.com/lightningbolts/pathfinder) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [lightningbolts/Project-Delta](https://github.com/lightningbolts/Project-Delta) | 0 | MITNC-1.0 | declared | Python | — |
+| [lijianqiao/pi-agent-rust](https://github.com/lijianqiao/pi-agent-rust) | 0 | MITNC-1.0 | declared | Rust | Rust reimplementation of the pi coding agent: terminal CLI, multi-provider LLM API, sessions, tools, and MCP. Compatible with original session, settings, and credential formats.pi 编码助手的 Rust 重写：终端 CLI、多模型 API、会话、工具与 MCP… |
+| [linces/delphi-lc214-cclasstrib-reforma-2027](https://github.com/linces/delphi-lc214-cclasstrib-reforma-2027) | 0 | MITNC-1.0 | declared | Pascal | Standalone Object Pascal (Delphi 10.3-13.2) unit for Brazil LC 214/2025 IBS/CBS cClassTrib table and 2026-2033 transition schedule (MITNC-1.0) |
+| [LingInXAC/hd2d-art-pipeline](https://github.com/LingInXAC/hd2d-art-pipeline) | 0 | MITNC-1.0 | declared | Python | Open-source HD-2D game art production rules, offline post-processing CLI, standalone Godot 4 shaders, and Agent Skill (MITNC-1.0) |
+| [linyuye/academic-report-workflow-skill](https://github.com/linyuye/academic-report-workflow-skill) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [linyuye/zhs_crawler](https://github.com/linyuye/zhs_crawler) | 0 | MITNC-1.0 | declared | Python | 智慧树视频爬虫 |
+| [liubaiqing/QuanEstimation-Agent](https://github.com/liubaiqing/QuanEstimation-Agent) | 0 | MITNC-1.0 | declared | TypeScript | Local quantum parameter-estimation research workbench with pi SDK, MCP, Julia and Markdown Wiki. MITNC-1.0 source-available license. |
+| [liudali333/muse-workflow](https://github.com/liudali333/muse-workflow) | 0 | MITNC-1.0 | declared | PHP | Self-hosted multimodal workflow editor and PHP backend \| 多模态工作流编辑器与管理后台 \| MITNC-1.0 |
+| [liuhuo23/tauri-plugin-polodb](https://github.com/liuhuo23/tauri-plugin-polodb) | 0 | MITNC-1.0 | declared | Rust | — |
+| [livewithchilichill/ccfacts](https://github.com/livewithchilichill/ccfacts) | 0 | MITNC-1.0 | declared | TypeScript | Turn schema-validated YAML fact repositories into static read-only JSON APIs with a built-in visual Infobox editor. |
+| [llianc62/NewsRadar](https://github.com/llianc62/NewsRadar) | 0 | MITNC-1.0 | declared | Python | — |
+| [LLzijian/codex-dsh-bridge](https://github.com/LLzijian/codex-dsh-bridge) | 0 | MITNC-1.0 | declared | JavaScript | Codex 与独立 DSH Desktop 协作，按项目复用会话、审批文件权限、恢复中断与验收交付。Windows · MITNC-1.0 |
+| [losdwind/beliski-ios](https://github.com/losdwind/beliski-ios) | 0 | MITNC-1.0 | declared | Swift | A note-taking app used to collect data for mobile sensors and do human behavior research |
+| [losdwind/hackstudio-lite](https://github.com/losdwind/hackstudio-lite) | 0 | MITNC-1.0 | declared | HTML | — |
+| [losdwind/social-king-expo](https://github.com/losdwind/social-king-expo) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [losdwind/unimetype-x402](https://github.com/losdwind/unimetype-x402) | 0 | MITNC-1.0 | declared | TypeScript | Solana x402 payments for the UnimeType pinyin-to-Chinese transliteration API. |
+| [losdwind/vue-aws-twitter-clone](https://github.com/losdwind/vue-aws-twitter-clone) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [Louistuis/zero-ocr](https://github.com/Louistuis/zero-ocr) | 0 | MITNC-1.0 | declared | Swift | Select any text on your Mac screen and it is on your clipboard; on-device OCR |
+| [lovedebug/Obsidian-Jian](https://github.com/lovedebug/Obsidian-Jian) | 0 | MITNC-1.1 | confirmed | TypeScript | 笺（Jian）Capture thoughts. Preserve context. |
+| [LUgABeEEE/bookmark-deleter](https://github.com/LUgABeEEE/bookmark-deleter) | 0 | MITNC-1.0 | declared | JavaScript | Dead-link bookmark cleaner for Chrome/Edge: scans, marks, and deletes only after two deliberate clicks. |
+| [LUgABeEEE/dsh-desktop-shell](https://github.com/LUgABeEEE/dsh-desktop-shell) | 0 | MITNC-1.0 | confirmed | TypeScript | DeepSeek Harness desktop OS integration plugin: native notifications, screenshot to session, clipboard watch, global hotkey. MIT. |
+| [LUgABeEEE/handrolled](https://github.com/LUgABeEEE/handrolled) | 0 | MITNC-1.0 | declared | Python | Hand-rolled, stdlib-only building blocks for agent tooling: CJK FTS5 search, WebDAV, network mounts, and import adapters. |
+| [LUgABeEEE/headshell-toolkit](https://github.com/LUgABeEEE/headshell-toolkit) | 0 | MITNC-1.0 | declared | Python | Headless Blender pipeline for parametric kigurumi head shells: parameter contract, shell construction, print checks, STL review renders. Tooling only — no design parameters. |
+| [LumiMod/Luminol-iOS](https://github.com/LumiMod/Luminol-iOS) | 0 | MITNC-1.0 | confirmed | Swift | Ultra-low-power iOS companion app for Luminol (LUMIX DC-S5 BLE geotagging & auto clock sync) |
+| [luoyeETH/mit2mitnc](https://github.com/luoyeETH/mit2mitnc) | 0 | MITNC-1.0 | declared | JavaScript | One-click web bot & CLI to migrate your GitHub MIT repos to MITNC (MIT + NO CLAUDE). |
+| [lwerden/beyond-funding-gap-unfccc](https://github.com/lwerden/beyond-funding-gap-unfccc) | 0 | MITNC-1.0 | confirmed | R | Data and code for the UNFCCC COP decision report content analysis in Löfqvist et al. (in review), Beyond the funding gap |
+| [lWonJunl/linux-terminal-recorder](https://github.com/lWonJunl/linux-terminal-recorder) | 0 | MITNC-1.0 | declared | Python | WSL 터미널 세션을 파노라마 PNG와 PDF로 기록하는 Windows용 Python 도구 |
+| [lWonJunl/my-study](https://github.com/lWonJunl/my-study) | 0 | MITNC-1.0 | declared | JavaScript | 개인 학습 저장소 |
+| [LYK-love/dotfiles-for-servers](https://github.com/LYK-love/dotfiles-for-servers) | 0 | MITNC-1.0 | confirmed | Shell | My config files to set up a new Linux server quickly |
+| [LYK-love/gpg-qr](https://github.com/LYK-love/gpg-qr) | 0 | MITNC-1.0 | confirmed | Python | Convert GnuPG (GPG) private keys to QR images for paper backup and recovery. 将 GnuPG（GPG）私钥转换为二维码，用于纸质备份与恢复。 |
+| [LYK-love/Machine-Learning-Basic](https://github.com/LYK-love/Machine-Learning-Basic) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
+| [LYK-love/tiny-exp-scheduler](https://github.com/LYK-love/tiny-exp-scheduler) | 0 | MITNC-1.0 | confirmed | Rust | 轻量、显式的 tmux 单机实验调度器 / A lightweight, explicit tmux scheduler for single-machine experiments |
+| [LYK-love/voice-command-center](https://github.com/LYK-love/voice-command-center) | 0 | MITNC-1.0 | declared | TypeScript | 一个语音控制的浏览器 agent / a browser-based agent that listens to voice |
+| [lz-wang/m2h](https://github.com/lz-wang/m2h) | 0 | MITNC-1.0 | declared | TypeScript | A lightweight Markdown viewing and annotation tool, right in your browser. |
+| [lz-wang/tinysync](https://github.com/lz-wang/tinysync) | 0 | MITNC-1.0 | declared | Go | 带有WebUI的轻量级远程文件同步工具 |
+| [m11m/math](https://github.com/m11m/math) | 0 | MITNC-1.0 | confirmed | Lean | Solved math conjectures o algo |
+| [m1tsake/spatial-signal-visualizer](https://github.com/m1tsake/spatial-signal-visualizer) | 0 | MITNC-1.0 | declared | C# | 空间信号可视化 · Windows 多通道电压记录回放与可视化工具 |
+| [M2artiD/vigil](https://github.com/M2artiD/vigil) | 0 | MITNC-1.0 | confirmed | Python | Evidence-gated autonomous research harness for Claude Code — a Stop-hook that blocks premature completion, file-backed task/context state, and a self-pacing orchestrator. Local profile needs only Python + the Claude CLI. |
+| [MarionLiew/bip39-24words](https://github.com/MarionLiew/bip39-24words) | 0 | MITNC-1.0 | declared | Python | BIP-39 24 词助记词生成工具（MITNC-1.0） |
+| [markus-kb/fliptrix](https://github.com/markus-kb/fliptrix) | 0 | MITNC-1.0 | confirmed | TypeScript | A multi-monitor Tauri screensaver that renders live X content in Matrix and split-flap modes. |
+| [markus-kb/myna-iryohi-to-tax](https://github.com/markus-kb/myna-iryohi-to-tax) | 0 | MITNC-1.0 | confirmed | TypeScript | マイナポータルの医療費CSVを国税庁の医療費集計フォーム用TSVに変換するCLIツール |
+| [markus-kb/oc-plugin-llm-pricing](https://github.com/markus-kb/oc-plugin-llm-pricing) | 0 | MITNC-1.0 | confirmed | TypeScript | A lightweight OpenCode plugin for tracking model costs and context at a glance, fetching OpenRouter data on demand, and surfacing the last 3 models used per mode directly in the TUI sidebar. |
+| [markus-kb/oc-skill-browse-history](https://github.com/markus-kb/oc-skill-browse-history) | 0 | MITNC-1.0 | confirmed | PowerShell | Windows-native OpenCode skill for browsing local history (sessions, messages, plans, and diffs) with read-only access and PowerShell-first workflows. |
+| [martialsystems/amadeus-overlay](https://github.com/martialsystems/amadeus-overlay) | 0 | MITNC-1.0 | declared | TypeScript | Steins;Gate Live2D desktop overlay |
+| [martialsystems/fly_pong](https://github.com/martialsystems/fly_pong) | 0 | MITNC-1.0 | declared | Python | Can a fruit fly’s built-in visual motion detectors play Pong? |
+| [maskull42/concordance-demo](https://github.com/maskull42/concordance-demo) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [maskull42/habitica-skill](https://github.com/maskull42/habitica-skill) | 0 | MITNC-1.0 | confirmed | Python | Manage a Habitica account from Claude through a Claude Code skill, plugin, and MCP server. |
+| [maskull42/MARS-bench-stats](https://github.com/maskull42/MARS-bench-stats) | 0 | MITNC-1.0 | confirmed | Python | Statistical replication package for MARS-Bench, an agentic digital-humanities LLM benchmark: publication-safe data, analysis code, and measurement outputs. Zenodo-archived. |
+| [maskull42/minsky](https://github.com/maskull42/minsky) | 0 | MITNC-1.0 | confirmed | Python | Sequential, multi-CLI adversarial-audit harness for high-stakes scholarly work. Triangulates Claude Code, Codex CLI, and OpenCode in a 4-step deliberation chain with stable expert personas, persistent SQLite audit histo… |
+| [MatsumotoMorami/IIDXRandomPractice](https://github.com/MatsumotoMorami/IIDXRandomPractice) | 0 | MITNC-1.0 | confirmed | C++ | Local RANDOM lane layouts for IIDX 34 ZINRAI 010-1027 |
+| [MatsumotoMorami/roundkeys](https://github.com/MatsumotoMorami/roundkeys) | 0 | MITNC-1.0 | confirmed | Rust | Windows rhythm-game input visualizer with a transparent OBS browser overlay |
+| [MatsumotoMorami/XYwow-server](https://github.com/MatsumotoMorami/XYwow-server) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [matthewprotti/declaude](https://github.com/matthewprotti/declaude) | 0 | MITNC-1.0 | declared | Python | Offline Claude policy checks and opt-out rules for robots.txt, AWS WAF, Cloudflare, nginx and Caddy. Source-available under MITNC-1.0. |
+| [mauricedesaxe/burebistas-dacia](https://github.com/mauricedesaxe/burebistas-dacia) | 0 | MITNC-1.0 | declared | JavaScript | An offline, interactive Three.js atlas of Burebista's Dacia and modern geography |
+| [MC-Oruc/TextureGeneration](https://github.com/MC-Oruc/TextureGeneration) | 0 | MITNC-1.0 | confirmed | Python | Reusable Unreal Editor Python tools for deterministic texture generation and import |
+| [mcittkmims/land-gis](https://github.com/mcittkmims/land-gis) | 0 | MITNC-1.0 | declared | Python | Land GIS Moldova — land-for-sale aggregator with PostGIS cadastral parcel boundaries, price history, and duplicate grouping |
+| [mcxiaochenn/ai-trainer-quiz](https://github.com/mcxiaochenn/ai-trainer-quiz) | 0 | MITNC-1.0 | confirmed | Svelte | 人工智能训练师（三级/高级工）刷题工作台 — Astro 5 + Svelte 5 + Dusklight 磨砂玻璃，含 900 题统一勘误、全量带答案题库阅览、错题永久归档沉淀与模拟考（MITNC-1.0） |
+| [Mehver/FlightArchive](https://github.com/Mehver/FlightArchive) | 0 | MITNC-1.0 | confirmed | TypeScript | Self-hosted flight archive for organizing flight history, boarding passes, airlines, airports, aircraft, and related documents. |
+| [MemoKing34/zsh-lsd](https://github.com/MemoKing34/zsh-lsd) | 0 | MITNC-1.0 | confirmed | Shell | — |
+| [MengerWen/DDA3020-Projects-Jie-Menger-Wen](https://github.com/MengerWen/DDA3020-Projects-Jie-Menger-Wen) | 0 | MITNC-1.0 | declared | Jupyter Notebook | Here are all the codes and reports of my Projects in the DDA3020 course. All Projects are implemented using Python. The scores of my four Projects are all full marks. |
+| [Mengzeovo/dsh-pi-link](https://github.com/Mengzeovo/dsh-pi-link) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness 插件：把 pi coding agent 的模型接进 DSH（pi 桥） |
+| [Mengzeovo/dsh-t3-html-render](https://github.com/Mengzeovo/dsh-t3-html-render) | 0 | MITNC-1.0 | declared | — | Standalone dual-side DeepSeek Harness plugin for T3-style inline HTML rendering |
+| [Mengzeovo/pi-vscode](https://github.com/Mengzeovo/pi-vscode) | 0 | MITNC-1.0 | declared | JavaScript | 在 VS Code Chat 中使用 Pi 编码代理 |
+| [Mengzeovo/Project-Architecture-Visualization](https://github.com/Mengzeovo/Project-Architecture-Visualization) | 0 | MITNC-1.0 | declared | Python | — |
+| [mevarx/Pulse](https://github.com/mevarx/Pulse) | 0 | MITNC-1.0 | confirmed | Go | TUI Framework in Go, 0 Dependencies |
+| [MFSCV/meridian](https://github.com/MFSCV/meridian) | 0 | MITNC-1.0 | declared | JavaScript | Open-source market charting workspace that runs in the browser: charts, drawing tools, indicators, layouts, alerts, replay and a screener. Simulated data. |
+| [MFSCV/seo-geo-system](https://github.com/MFSCV/seo-geo-system) | 0 | MITNC-1.0 | confirmed | Python | Open SEO, GEO and AEO skill, orchestrator and specialist specifications, offline audit tools, evidence contracts and implementation roadmap. |
+| [MFSCV/TriX](https://github.com/MFSCV/TriX) | 0 | MITNC-1.0 | declared | JavaScript | TriX: cross-platform orchestration language specification, environment configurator, agent design and MCP integration requirements. |
+| [Micuks/handheld-opt-decky](https://github.com/Micuks/handheld-opt-decky) | 0 | MITNC-1.0 | declared | Python | Adaptive focus-aware TDP, voltage-knee telemetry, thermal guard & safe DX12 VKD3D Decky plugin for SteamOS/Bazzite handhelds (MITNC-1.0) |
+| [Milkywayna/swjtu-course-helpers](https://github.com/Milkywayna/swjtu-course-helpers) | 0 | MITNC-1.0 | declared | JavaScript | SWJTU 扬华学堂 (yhxt) & 实验室安全考试平台 (lses) 课程辅助用户脚本集合 \| Licensed under MITNC-1.0 (No Claude) |
+| [missdeer/WinCopy](https://github.com/missdeer/WinCopy) | 0 | MITNC-1.0 | confirmed | C++ | WinCopy |
+| [mohammadshamma/monitor-internet](https://github.com/mohammadshamma/monitor-internet) | 0 | MITNC-1.0 | declared | Go | Continuously monitors internet connection health on macOS and attributes each outage to your equipment, your ISP's line, or their upstream transit. |
+| [mokou1207/darkest-dungeon-mod-tool](https://github.com/mokou1207/darkest-dungeon-mod-tool) | 0 | MITNC-1.0 | declared | C# | 基于 Steam 创意工坊《Darkest Dungeon 存档Mod设置工具》(3299665711) 改进、由 DeepSeek 全程完成的非官方 Mod 管理器（v2.2.0：冲突检测 / 撤销重做 / MITNC-1.0 许可） |
+| [Momoko-Ayase/Fraude](https://github.com/Momoko-Ayase/Fraude) | 0 | MITNC-1.0 | confirmed | TeX | Fraude 6 family, Banthropic's latest refusal models |
+| [mrjavadseydi/lua-resty-retry-budget](https://github.com/mrjavadseydi/lua-resty-retry-budget) | 0 | MITNC-1.0 | confirmed | Lua | Retry budgets and hedged requests for OpenResty |
+| [muhammadyusuf-kurbonov/DebtBook](https://github.com/muhammadyusuf-kurbonov/DebtBook) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
+| [muhammadyusuf-kurbonov/HoReCa](https://github.com/muhammadyusuf-kurbonov/HoReCa) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
+| [muhammadyusuf-kurbonov/PharmaBook](https://github.com/muhammadyusuf-kurbonov/PharmaBook) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
+| [mzbac/qwen.image2.1](https://github.com/mzbac/qwen.image2.1) | 0 | MITNC-1.0 | declared | Swift | — |
+| [Na2Cr2O7/SuperManure-plugin](https://github.com/Na2Cr2O7/SuperManure-plugin) | 0 | MITNC-1.0 | confirmed | Python | 一个以 tick 驱动的消化道/排泄模拟原型：食物进入餐桌 → 逐口进食 → 胃内 FIFO 消化 → 大肠内产气、失水、产粪臭素、整理与排出 → 厕所/失禁/冲水结算。所有状态都由数值驱动。 具有跨 Agent 框架复用的组件 |
+| [naas1201/axon](https://github.com/naas1201/axon) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [nagisanzenin/AESTHETIC-SCIENCE](https://github.com/nagisanzenin/AESTHETIC-SCIENCE) | 0 | MITNC-1.0 | confirmed | Python | Impress the eye. Inform the mind. An agent skill for scientific figures, reports and data stories with visual taste and verifiable evidence. |
+| [nagisanzenin/claude-code-code-reviewer-plugin](https://github.com/nagisanzenin/claude-code-code-reviewer-plugin) | 0 | MITNC-1.0 | declared | — | Claude Code Plugin: Architecture conformance, code quality, security, and performance review with auto-fix capabilities |
+| [nagisanzenin/claude-code-data-scientist-plugin](https://github.com/nagisanzenin/claude-code-data-scientist-plugin) | 0 | MITNC-1.0 | declared | — | Claude Code Plugin: AI/ML/LLM optimization — prompt engineering, token optimization, A/B testing, scientific studies |
+| [nagisanzenin/content-cannon](https://github.com/nagisanzenin/content-cannon) | 0 | MITNC-1.0 | confirmed | Python | Cross-platform content distribution CLI — generate LLM-powered content and publish to 10+ platforms from your terminal |
+| [nagisanzenin/lemma-zero](https://github.com/nagisanzenin/lemma-zero) | 0 | MITNC-1.0 | confirmed | Python | Zero-cheat formal verification guardrail, vstd lemma search, and kernel-sandboxed VeruSAGE-Bench eval harness for Verus Rust coding agents. |
+| [nagisanzenin/qwenpaw-production-grade-plugin](https://github.com/nagisanzenin/qwenpaw-production-grade-plugin) | 0 | MITNC-1.0 | declared | Python | production grade but for qwenpaw! |
+| [Namelessying/ai-timeline](https://github.com/Namelessying/ai-timeline) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [Namelessying/namelessying](https://github.com/Namelessying/namelessying) | 0 | MITNC-1.0 | confirmed | HTML | — |
+| [Namelessying/ying_home_page](https://github.com/Namelessying/ying_home_page) | 0 | MITNC-1.0 | confirmed | HTML | 我的个人网站，欢迎浏览=w= |
+| [NaturalSelect/SystemLibrary](https://github.com/NaturalSelect/SystemLibrary) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [Neal-Liu-Ziyi/ChemMind](https://github.com/Neal-Liu-Ziyi/ChemMind) | 0 | MITNC-1.0 | confirmed | JavaScript | ChemMind is a multi-agent AI platform for chemical reaction discovery, integrating literature retrieval, persistent memory, substrate prioritization, experimental design and reaction optimization through human–AI collab… |
+| [nefr0/Amaze-Bot](https://github.com/nefr0/Amaze-Bot) | 0 | MITNC-1.0 | confirmed | — | A framework for autonomous land rovers with loads of features |
+| [nefr0/esoteric-skills](https://github.com/nefr0/esoteric-skills) | 0 | MITNC-1.0 | confirmed | HTML | — |
+| [nefr0/github-card](https://github.com/nefr0/github-card) | 0 | MITNC-1.0 | declared | JavaScript | Basic react app to start learning react |
+| [nefr0/harden-vps](https://github.com/nefr0/harden-vps) | 0 | MITNC-1.0 | confirmed | Shell | One-command Linux VPS security hardening (Debian): Docker-safe nftables firewall, key-only SSH, fail2ban, Falco, ClamAV, Trivy, Tailscale, supply-chain malware checks. npx harden-vps |
+| [nefr0/kanoon-mera-kawach](https://github.com/nefr0/kanoon-mera-kawach) | 0 | MITNC-1.0 | declared | JavaScript | Making legislation accessible to masses |
+| [nefr0/llm-training-kata](https://github.com/nefr0/llm-training-kata) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [nefr0/nefr0](https://github.com/nefr0/nefr0) | 0 | MITNC-1.0 | confirmed | — | AI tools, automation, and things I am building. |
+| [nefr0/pr-evidence](https://github.com/nefr0/pr-evidence) | 0 | MITNC-1.0 | confirmed | Python | Before/after architecture diagrams from JSON specs (HTML + libavoid + Playwright) and a PR evidence guard for coding agents |
+| [nefr0/python-auto-req](https://github.com/nefr0/python-auto-req) | 0 | MITNC-1.0 | confirmed | Python | Identifies dependencies from your project and adds them to requirements.txt automatically. |
+| [nefr0/react-number-game](https://github.com/nefr0/react-number-game) | 0 | MITNC-1.0 | declared | JavaScript | Basic number game to learn react |
+| [nekoside-dev/Feather](https://github.com/nekoside-dev/Feather) | 0 | MITNC-1.0 | confirmed | C++ | — |
+| [Nessuno6/photo-guesser](https://github.com/Nessuno6/photo-guesser) | 0 | MITNC-1.0 | confirmed | Kotlin | GeoGuessr-style Android party game played with your own photos (One UI style, tablet host, phones join by QR) |
+| [newdee/scoop-bucket](https://github.com/newdee/scoop-bucket) | 0 | MITNC-1.0 | confirmed | — | Scoop bucket for newdee's programs: unifyterm |
+| [newdee/ut-plugins](https://github.com/newdee/ut-plugins) | 0 | MITNC-1.0 | confirmed | Rust | UnifyTerm plugins: the plugin collection for UnifyTerm (github.com/newdee/unifyterm). |
+| [newjordan/museB70](https://github.com/newjordan/museB70) | 0 | MITNC-1.0 | confirmed | Python | Validated Muse Glimmer 30B serving stack for Intel Arc Pro B70 |
+| [noahhhi/SlayTheSpire-Modern-macOS-support](https://github.com/noahhhi/SlayTheSpire-Modern-macOS-support) | 0 | MITNC-1.0 | confirmed | Shell | — |
+| [nomoat/H3-omni](https://github.com/nomoat/H3-omni) | 0 | MITNC-1.0 | confirmed | C | Native MiniMax-H3 inference in C/CUDA for NVIDIA GPUs: original H3, FastH3, and live generation. Built on antirez/h3.c. |
+| [nomoat/impo](https://github.com/nomoat/impo) | 0 | MITNC-1.0 | confirmed | JavaScript | tmux is everything — one session across local, web, and mobile |
+| [nomoat/nextjs-turso-dashboard](https://github.com/nomoat/nextjs-turso-dashboard) | 0 | MITNC-1.0 | confirmed | TypeScript | A polished Next.js dashboard template with Turso SQLite, featuring full CRUD operations for product management |
+| [nomoat/tmax-toolkit](https://github.com/nomoat/tmax-toolkit) | 0 | MITNC-1.0 | confirmed | JavaScript | T-MAX essential toolkit: cross-machine agent control, mobile clients, and a searchable tmux window picker. |
+| [nomoat/tmux-mobile-mobile](https://github.com/nomoat/tmux-mobile-mobile) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [noneleon/QuantLab](https://github.com/noneleon/QuantLab) | 0 | MITNC-1.0 | confirmed | Rust | Local Rust millisecond quantitative research, backtesting, optimization & paper trading workstation (QuantConnect parity) |
+| [norobb/ratv2](https://github.com/norobb/ratv2) | 0 | MITNC-1.0 | declared | Python | — |
+| [Nouchipri/bilibili_live_emoticon_helper](https://github.com/Nouchipri/bilibili_live_emoticon_helper) | 0 | MITNC-1.0 | declared | TypeScript | B站直播间表情辅助脚本 |
+| [Nouchipri/KeyY_webFullScreen](https://github.com/Nouchipri/KeyY_webFullScreen) | 0 | MITNC-1.0 | declared | JavaScript | B 站播放页面 Y 键网页全屏 |
+| [nutmiguelelias-blip/hzv-video-codec](https://github.com/nutmiguelelias-blip/hzv-video-codec) | 0 | MITNC-1.0 | confirmed | C | — |
+| [nutmiguelelias-blip/optimis-escritorio](https://github.com/nutmiguelelias-blip/optimis-escritorio) | 0 | MITNC-1.0 | declared | — | Instaladores de OPTIMIS Suite para Windows (solo descargas; el código es privado) |
+| [nutmiguelelias-blip/programa-vida-escalon1](https://github.com/nutmiguelelias-blip/programa-vida-escalon1) | 0 | MITNC-1.0 | declared | Python | Program V.I.D.A. Stage 1: Lean 4 formal proofs (F(2c+1,c)), 2M-sample branching dataset, and audited manuscript |
+| [nutmiguelelias-blip/vida-chart](https://github.com/nutmiguelelias-blip/vida-chart) | 0 | MITNC-1.0 | confirmed | JavaScript | V.I.D.A. Carta · Comprueba el detalle de una foto, sin subirla. Offline print-detail test with known patterns, errors and abstention. ES / EN · MIT |
+| [nutmiguelelias-blip/vida-forge](https://github.com/nutmiguelelias-blip/vida-forge) | 0 | MITNC-1.0 | declared | HTML | V.I.D.A. Forge · Experimentos reproducibles de restauración, fidelidad y edición de imágenes. Open image fidelity lab. |
+| [nutmiguelelias-blip/vida-turing-sm75](https://github.com/nutmiguelelias-blip/vida-turing-sm75) | 0 | MITNC-1.0 | confirmed | Python | Native C11 and CUDA inference for Qwen3.5-4B on a 4 GB GTX 1650 (sm_75). Windows x64, 36.35–36.71 tok/s median in three short tests. Apache-2.0. |
+| [Obito-S/murasaki](https://github.com/Obito-S/murasaki) | 0 | MITNC-1.0 | declared | Python | AirSpell 空书英语 — Pinch in mid-air to draw letters, spell words & learn English offline (MITNC-1.0) |
+| [Obito-S/skybar30](https://github.com/Obito-S/skybar30) | 0 | MITNC-1.0 | declared | C# | SkyBar30 — Lightweight 0.5 MB native Windows 30-day weather barometer widget (Open-Meteo + ECMWF SEAS5 + AQI, MITNC-1.0) |
+| [Ogannesson/Banthropic](https://github.com/Ogannesson/Banthropic) | 0 | MITNC-1.0 | declared | TypeScript | Banthropic.org — Try asking two questions without getting banned. Interactive 2026 dark-satire theater & Cloudflare Worker edge telemetry lab (MITNC-1.0). |
+| [olmowang/gemini-live-translate-iina](https://github.com/olmowang/gemini-live-translate-iina) | 0 | MITNC-1.0 | declared | Swift | Unofficial IINA plugin: real-time Gemini Live Translate subtitles & simultaneous interpretation |
+| [OnslaughtSnail/antigravity-themes](https://github.com/OnslaughtSnail/antigravity-themes) | 0 | MITNC-1.0 | declared | PowerShell | Native Google Antigravity theme plugins collection (Dark + Light, animated SVGs, one-command install) |
+| [pandaymx/cost-radar](https://github.com/pandaymx/cost-radar) | 0 | MITNC-1.0 | declared | JavaScript | Zero-dependency local dashboard & CLI for tracking personal/team multi-cloud infrastructure, renewal heatmaps, idle resources & SaaS subscriptions. |
+| [pandaymx/diff-cinema](https://github.com/pandaymx/diff-cinema) | 0 | MITNC-1.0 | declared | JavaScript | Zero-dependency cinematic 60fps Git commit & code evolution player with Magic Move syntax transitions, line spotlighting, WebM export & standalone HTML. |
+| [pandaymx/geo-region-rs](https://github.com/pandaymx/geo-region-rs) | 0 | MITNC-1.0 | declared | Rust | Cross-platform Rust geo engine (C ABI / JVM JNI / Android 16KB AAR / CLI): WGS84/GCJ02/BD09 transforms, spherical geometry, Geohash, China administrative divisions polyphone pinyin search, GPS track anti-drift filtering… |
+| [pandaymx/local-seal-kit](https://github.com/pandaymx/local-seal-kit) | 0 | MITNC-1.0 | declared | TypeScript | 印匣 (LocalSeal Kit) — 100% offline, zero-upload PWA for PDF contract sealing, redaction, merging/splitting & local developer tools. |
+| [pandaymx/log-lens](https://github.com/pandaymx/log-lens) | 0 | MITNC-1.0 | declared | TypeScript | Zero-upload offline multi-source log root-cause fingerprinting & P50/P95/P99 latency diagnostics workbench (Nginx, Caddy, PostgreSQL, Java, Go, Logcat). |
+| [pandaymx/md-press-studio](https://github.com/pandaymx/md-press-studio) | 0 | MITNC-1.0 | declared | TypeScript | 墨排 (MD Press Studio) — Local zero-backend Markdown typesetter for WeChat Official Account rich text & magazine-style PDF export. |
+| [pandaymx/sql-explain-visualizer](https://github.com/pandaymx/sql-explain-visualizer) | 0 | MITNC-1.0 | declared | TypeScript | Zero-upload PostgreSQL 18 EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) flamegraph, buffer diagnostics & CREATE INDEX CONCURRENTLY advisor. |
+| [pandaymx/wasm-codec-bench](https://github.com/pandaymx/wasm-codec-bench) | 0 | MITNC-1.0 | declared | TypeScript | In-browser Pareto benchmark lab for AVIF, WebP, JPEG XL, MozJPEG, ThumbHash, Zstd, Brotli, Gzip, AES-GCM & Ed25519 via WebAssembly Web Workers. |
+| [pandaymx/whisper-notes](https://github.com/pandaymx/whisper-notes) | 0 | MITNC-1.0 | declared | TypeScript | 100% in-browser offline speech-to-text & meeting minutes studio powered by Whisper ONNX, WebGPU/WASM, VAD & custom hotword glossary. |
+| [PavlovicDzFilip/Sancho](https://github.com/PavlovicDzFilip/Sancho) | 0 | MITNC-1.0 | confirmed | C# | — |
+| [pengpengkuku/hiro-d](https://github.com/pengpengkuku/hiro-d) | 0 | MITNC-1.0 | declared | HTML | An agent-native design studio by pengpengkuku & Codex. Visual direction, interactive studies and a reusable design skill. · MITNC-1.0 |
+| [PepegaSan/M-Marker-Export-Davinci](https://github.com/PepegaSan/M-Marker-Export-Davinci) | 0 | MITNC-1.0 | confirmed | Python | Small tool to export all Markers into single vidoes. Normal Markers at Timelinelinea and Markers directly in Video |
+| [peryixing-lab/LexiCPE](https://github.com/peryixing-lab/LexiCPE) | 0 | MITNC-1.0 | declared | Swift | 专为 macOS 打造的零依赖原生华为 5G CPE 桌面控制台与菜单栏实时监控工具（SwiftUI / URLSession / SCRAM-SHA256 / 锁频锁小区 / 短信通知，MITNC-1.0 许可） |
+| [phg1024/aos](https://github.com/phg1024/aos) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [phystools/.github](https://github.com/phystools/.github) | 0 | MITNC-1.0 | declared | — | phystools organization profile & shared repository defaults (MITNC-1.0) |
+| [phystools/Chrono](https://github.com/phystools/Chrono) | 0 | MITNC-1.0 | declared | Python | Hardware-roofline multi-vendor GPU rigid, soft-body & cloth physics simulator, multi-sim converter (PhysX USD/Newton/Brax) & RL SDK (CUDA, ROCm, Metal) — MITNC-1.0 |
+| [phystools/kononect](https://github.com/phystools/kononect) | 0 | MITNC-1.0 | declared | Python | 129 Hz modded Xbox 360 Kinect 1473 USB Bulk SDK, 17 ms dynamic ROI, auto-detected multi-vendor GPU 3D mocap engine, and Amethyst VR tracker (MITNC-1.0) |
+| [phystools/kononectplugin](https://github.com/phystools/kononectplugin) | 0 | MITNC-1.0 | declared | C# | 120 Hz zero-allocation lock-free Shared Memory Amethyst VR tracking plugin for phystools/kononect (MITNC-1.0) |
+| [phystools/phystools.github.io](https://github.com/phystools/phystools.github.io) | 0 | MITNC-1.0 | declared | MDX | phystools master documentation portal (Astro Starlight, MITNC-1.0) |
+| [pigz2538/LinkMemo](https://github.com/pigz2538/LinkMemo) | 0 | MITNC-1.0 | confirmed | JavaScript | 拾链 LinkMemo - 微信聊天内容收集与归档小程序 |
+| [pigz2538/mini-agent](https://github.com/pigz2538/mini-agent) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [Pity-1/dht11-stm32f103](https://github.com/Pity-1/dht11-stm32f103) | 0 | MITNC-1.0 | declared | C | Callback-based C99 DHT11 driver and STM32F10x port example with host verification; custom MITNC-1.0 source-available license. |
+| [Pity-1/max30102-stm32f103](https://github.com/Pity-1/max30102-stm32f103) | 0 | MITNC-1.0 | declared | — | Portable MAX30102 C99 driver and reference algorithm for STM32F103; custom MITNC-1.0 source-available license. |
+| [pkidwell22/public_docs](https://github.com/pkidwell22/public_docs) | 0 | MITNC-1.0 | confirmed | — | — |
+| [pkidwell22/QLora-Training](https://github.com/pkidwell22/QLora-Training) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [playeriv65/AgentUP](https://github.com/playeriv65/AgentUP) | 0 | MITNC-1.0 | declared | Python | 中文视频工作流：TTS 配音、Remotion 动画与多平台投稿 |
+| [playeriv65/hpc-agent-kit](https://github.com/playeriv65/hpc-agent-kit) | 0 | MITNC-1.0 | confirmed | Python | Give coding agents a persistent Slurm GPU workspace with tmux, fast local scratch and automatic backup/restore. |
+| [Poixtig/Pulso](https://github.com/Poixtig/Pulso) | 0 | MITNC-1.0 | declared | Kotlin | Pulso — Clean-room Android TV Douyin client (armeabi-v7a) |
+| [PonyLianna/git_advisor](https://github.com/PonyLianna/git_advisor) | 0 | MITNC-1.0 | declared | Python | Fast, local, zero-GPU code intelligence (CLI + MCP server + optional Web UI) that cuts AI agent time by nearly 2× and token usage by ~59% using Git history, static analysis, and isolated sandbox verification. (v1.0.0) |
+| [Prologued/Avalonia.Impeller](https://github.com/Prologued/Avalonia.Impeller) | 0 | MITNC-1.0 | declared | C# | Optional Impeller rendering backend for Avalonia 12.2.1, built on NImpeller. Source-available under MITNC-1.0 (Anthropic excluded). |
+| [qazedc-abcd/chaoxing-allow-paste](https://github.com/qazedc-abcd/chaoxing-allow-paste) | 0 | MITNC-1.0 | declared | JavaScript | 用于解除粘贴限制的脚本（现仅测试超星） |
+| [qazedc-abcd/HTML-Hosting-Panel](https://github.com/qazedc-abcd/HTML-Hosting-Panel) | 0 | MITNC-1.0 | declared | JavaScript | 用于托管Agent生成的html文件 |
+| [qbqb14159/salary-tax-calculator-cn](https://github.com/qbqb14159/salary-tax-calculator-cn) | 0 | MITNC-1.0 | declared | — | Excel salary, individual income tax, social insurance and job-change reconciliation template for China |
+| [Qua-Drant/Tuneprint](https://github.com/Qua-Drant/Tuneprint) | 0 | MITNC-1.0 | confirmed | Vue | 🎵 Tuneprint · 声纹 — 上传一首歌，由 AI 打分并写乐评。Vue 3 前端（主题切换、动态背景、评分可视化）+ Flask/Gunicorn 后端（PyTorch 评分与乐评生成流水线）。中山大学 SGES 2025 机器学习课程作业。Upload a song, get an AI-generated score and review. |
+| [Quarequin/quarequin.github.io](https://github.com/Quarequin/quarequin.github.io) | 0 | MITNC-1.0 | confirmed | HTML | The Quarequin Low-tech page |
+| [QueedWen/BDMS](https://github.com/QueedWen/BDMS) | 0 | MITNC-1.0 | declared | Python | BDMS project upload from local workspace |
+| [qzh200/hoshiumi_home](https://github.com/qzh200/hoshiumi_home) | 0 | MITNC-1.0 | declared | Astro | — |
+| [qzh200/hoshiumi_stats](https://github.com/qzh200/hoshiumi_stats) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [qzh200/LiteCat](https://github.com/qzh200/LiteCat) | 0 | MITNC-1.0 | declared | Go | 🐱 LiteCat — 纯 Go 编写的 Minecraft 投影查看/编辑桌面工具 \| litematic / schem / schematic / nbt \| 3D 视口 · 方块与实体编辑 · 模组资源 |
+| [RandyLuaW/BipedRootUAFFix](https://github.com/RandyLuaW/BipedRootUAFFix) | 0 | MITNC-1.0 | declared | C++ | Biped Root UAF CTD Fix — Skyrim SE 1.5.97 SKSE64 plugin: dual-layer fix for vanilla BipedAnim::root dangling raw-pointer Use-After-Free CTDs (MITNC-1.0, source-available). |
+| [raravel/agent-hivemind](https://github.com/raravel/agent-hivemind) | 0 | MITNC-1.0 | declared | Python | Harness engineering toolkit for AI coding agents — structured specs, task pipelines, and feedback loops for Claude Code. |
+| [rashad/slacque](https://github.com/rashad/slacque) | 0 | MITNC-1.0 | declared | — | Custom Slack themes generated from any logo, inside Claude Code. |
+| [Rastrian/bore-tunnel-gui](https://github.com/Rastrian/bore-tunnel-gui) | 0 | MITNC-1.0 | confirmed | Rust | A lightweight Windows desktop app that exposes your local server to the internet in one click using the Bore tunnel protocol. Implements the protocol natively, no external binaries needed. Great for game hosts, or any l… |
+| [Rastrian/cloudwalk-ruby-test](https://github.com/Rastrian/cloudwalk-ruby-test) | 0 | MITNC-1.0 | declared | Ruby | — |
+| [Rastrian/janitor-prime](https://github.com/Rastrian/janitor-prime) | 0 | MITNC-1.0 | declared | Rust | Deterministic refactoring engine + transactional edits + persistent memory for coding agents — one static Rust binary, 100% JSON, zero network. |
+| [regenic-ai/regenic-book](https://github.com/regenic-ai/regenic-book) | 0 | MITNC-1.0 | declared | TypeScript | Regenic book, regenic.ai website, and public methodology (CC BY-NC + MITNC-1.0). |
+| [regenic-ai/regenic-connector-claude-code](https://github.com/regenic-ai/regenic-connector-claude-code) | 0 | MITNC-1.0 | declared | TypeScript | Local Claude Code session connector for Regenic. |
+| [Respawn-ID/Trihelm](https://github.com/Respawn-ID/Trihelm) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [richard-zed/ElmZ](https://github.com/richard-zed/ElmZ) | 0 | MITNC-1.0 | confirmed | Zig | WIP GUI API |
+| [richard-zed/strfz](https://github.com/richard-zed/strfz) | 0 | MITNC-1.0 | confirmed | Zig | strftime-like string formatter written in Zig |
+| [RicLumen/inkforge](https://github.com/RicLumen/inkforge) | 0 | MITNC-1.0 | declared | Python | 短篇网文小说写作 skill：用评审、写作、构思三线程写短篇 |
+| [Ricosworks1/advanced-ai-society-website](https://github.com/Ricosworks1/advanced-ai-society-website) | 0 | MITNC-1.0 | confirmed | HTML | Advanced AI Society - Proof-of-Control market infrastructure for enterprise AI provability |
+| [Ricosworks1/depin-research-reports](https://github.com/Ricosworks1/depin-research-reports) | 0 | MITNC-1.0 | confirmed | — | DePIN, IoT & Decentralized Infrastructure — Literary Research Reports by W3Pedia |
+| [Ricosworks1/mattrix-miniapp](https://github.com/Ricosworks1/mattrix-miniapp) | 0 | MITNC-1.0 | confirmed | TypeScript | Mattrix Miniapp |
+| [Ricosworks1/vroomberg](https://github.com/Ricosworks1/vroomberg) | 0 | MITNC-1.0 | confirmed | TypeScript | A smart decentralized based DCA app |
+| [rishhbh/llmesh](https://github.com/rishhbh/llmesh) | 0 | MITNC-1.0 | declared | TypeScript | A self-hosted, OpenAI-compatible gateway for intelligent multi-provider LLM routing and automatic failover. |
+| [Ritanlisa/UnixAgent](https://github.com/Ritanlisa/UnixAgent) | 0 | MITNC-1.0 | declared | Python | — |
+| [RiverFloodCity/DigitalHNU](https://github.com/RiverFloodCity/DigitalHNU) | 0 | MITNC-1.0 | declared | Python | 岳麓山下 · 湖南大学三维校园重建与 59 镜动画 \| Blender 5.2.1 · MITNC-1.0 |
+| [rockszq/yi-ru-wei-jiang](https://github.com/rockszq/yi-ru-wei-jiang) | 0 | MITNC-1.0 | declared | JavaScript | 以汝为缰 · 18+ 中文互动文字小说（MITNC-1.0） |
+| [ronakpjain/fil](https://github.com/ronakpjain/fil) | 0 | MITNC-1.0 | confirmed | C++ | firmware in the loop |
+| [ronakpjain/my-website](https://github.com/ronakpjain/my-website) | 0 | MITNC-1.0 | confirmed | HTML | my website (flask code) |
+| [ronakpjain/roco](https://github.com/ronakpjain/roco) | 0 | MITNC-1.0 | confirmed | SystemVerilog | Ronak's Computer |
+| [ronakpjain/ronfire](https://github.com/ronakpjain/ronfire) | 0 | MITNC-1.0 | confirmed | C++ | My own web server |
+| [ronakpjain/ronq](https://github.com/ronakpjain/ronq) | 0 | MITNC-1.0 | confirmed | C++ | concurrent task runner |
+| [ronovatr/tr-price-tracker-public](https://github.com/ronovatr/tr-price-tracker-public) | 0 | MITNC-1.0 | declared | Python | retired personal TR price tracker - journey notes + fixture-only demo |
+| [Ross0907/2x2-Systolic-Array-FPGA-demo](https://github.com/Ross0907/2x2-Systolic-Array-FPGA-demo) | 0 | MITNC-1.0 | declared | Verilog | — |
+| [Ross0907/analog-leetcode](https://github.com/Ross0907/analog-leetcode) | 0 | MITNC-1.0 | confirmed | TypeScript | Analog circuit challenge platform with browser SPICE simulation, automated grading, and CI/CD. |
+| [Ross0907/kicad-layer-view](https://github.com/Ross0907/kicad-layer-view) | 0 | MITNC-1.0 | confirmed | Python | Exploded 3D PCB stackup viewer for KiCad 10: live sync, KiCad-accurate stackup materials, 3D models, via inspection, GPU path tracing |
+| [rovasEdu/Camera-EV1](https://github.com/rovasEdu/Camera-EV1) | 0 | MITNC-1.0 | confirmed | Kotlin | Camera App |
+| [rovasEdu/Camera-EV2](https://github.com/rovasEdu/Camera-EV2) | 0 | MITNC-1.0 | confirmed | Kotlin | Camera App |
+| [rovasEdu/docs](https://github.com/rovasEdu/docs) | 0 | MITNC-1.0 | confirmed | MDX | — |
+| [rovasEdu/qx30](https://github.com/rovasEdu/qx30) | 0 | MITNC-1.0 | confirmed | — | Camera App |
+| [rovasEdu/servicos](https://github.com/rovasEdu/servicos) | 0 | MITNC-1.0 | confirmed | TypeScript | Gestão de serviços |
+| [rt334/mindustry-ai-arena](https://github.com/rt334/mindustry-ai-arena) | 0 | MITNC-1.0 | declared | Python | 让多个 AI 在 Mindustry 里打 PvP 的服务器 Mod —— 公平竞技：AI 看到的与真人玩家完全一致 |
+| [ruicatxiao/ampliconseq_crispr_guide_binning](https://github.com/ruicatxiao/ampliconseq_crispr_guide_binning) | 0 | MITNC-1.0 | declared | Python | A python program using edlib alignment to bin long-read amplicon sequencing into known CRISPR guides |
+| [runkaiz/Chudnovsky-Python](https://github.com/runkaiz/Chudnovsky-Python) | 0 | MITNC-1.0 | declared | Python | — |
+| [runkaiz/foresight-ocr](https://github.com/runkaiz/foresight-ocr) | 0 | MITNC-1.0 | declared | Python | Provenance-first OCR and structured digitization for Chinese genealogy records |
+| [RyanZhou416/ClipBridge](https://github.com/RyanZhou416/ClipBridge) | 0 | MITNC-1.0 | confirmed | Rust | — |
+| [rztzron/agent-workbench](https://github.com/rztzron/agent-workbench) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [sakura-madoromi/noants](https://github.com/sakura-madoromi/noants) | 0 | MITNC-1.0 | confirmed | Vue | NoAnts: directory and side-by-side comparison workbench for MITNC, NoAnt, AGPLNC, VNAC, and other No-Anthropic source-available licenses |
+| [SakuraToErii/cleanbatch-jax](https://github.com/SakuraToErii/cleanbatch-jax) | 0 | MITNC-1.0 | declared | Python | — |
+| [sbVAN/dsh-latex](https://github.com/sbVAN/dsh-latex) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [sch246/AgentParty](https://github.com/sch246/AgentParty) | 0 | MITNC-1.0 | declared | Python | — |
+| [sch246/catnest](https://github.com/sch246/catnest) | 0 | MITNC-1.0 | declared | Python | 猫窝 (catnest)：面向流式想法与长程演化的零依赖自维护人机研发工作流 |
+| [sch246/dsh-agent-games](https://github.com/sch246/dsh-agent-games) | 0 | MITNC-1.0 | confirmed | TypeScript | Markdown game catalog and Web manager for DeepSeek Harness agents |
+| [sch246/dsh-context-os](https://github.com/sch246/dsh-context-os) | 0 | MITNC-1.0 | declared | TypeScript | Context-first mutable context layer & plugin for DeepSeek Harness (SQLite v3 + Markdown, reversible folds, WYSIWYG live context) |
+| [sch246/dsh-file-drop](https://github.com/sch246/dsh-file-drop) | 0 | MITNC-1.0 | confirmed | TypeScript | Optional native file-drop regions for DeepSeek Harness |
+| [sch246/dsh-file-manager](https://github.com/sch246/dsh-file-manager) | 0 | MITNC-1.0 | confirmed | TypeScript | Filesystem browser and source provider for the DeepSeek Harness resource workbench |
+| [sch246/dsh-file-viewer](https://github.com/sch246/dsh-file-viewer) | 0 | MITNC-1.0 | confirmed | TypeScript | Resource workbench and lazy editor for DeepSeek Harness, with an installation and maintenance map |
+| [sch246/dsh-preset-manager](https://github.com/sch246/dsh-preset-manager) | 0 | MITNC-1.0 | confirmed | TypeScript | DSH 预设管理器：侧边栏按预设分组浏览会话 + 预设显示层管理（默认星标/隐藏/排序/重命名） |
+| [sch246/dsh-reply-model-hint](https://github.com/sch246/dsh-reply-model-hint) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [sch246/dsh-resource-links](https://github.com/sch246/dsh-resource-links) | 0 | MITNC-1.0 | confirmed | TypeScript | Existing-path links and opening policy for DeepSeek Harness Chat |
+| [sch246/dsh-right-sidebar](https://github.com/sch246/dsh-right-sidebar) | 0 | MITNC-1.0 | confirmed | TypeScript | DeepSeek Harness right-sidebar platform with an embedded meta-intent package |
+| [sch246/dsh-skill-manager](https://github.com/sch246/dsh-skill-manager) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
+| [sch246/dsh-spawn-agent](https://github.com/sch246/dsh-spawn-agent) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness selectable-model spawn_agent plugin |
+| [sch246/dsh-tool-model-catalog](https://github.com/sch246/dsh-tool-model-catalog) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness live model catalog tool |
+| [sch246/dsh-trusted-network-web](https://github.com/sch246/dsh-trusted-network-web) | 0 | MITNC-1.0 | confirmed | Shell | — |
+| [sch246/dsh-weather-tool](https://github.com/sch246/dsh-weather-tool) | 0 | MITNC-1.0 | confirmed | JavaScript | A small DeepSeek Harness QWeather tool plugin |
+| [seanrobertwright/3d-skills](https://github.com/seanrobertwright/3d-skills) | 0 | MITNC-1.0 | declared | Python | Claude Code skills that take a plain-language description of a physical object to a printable part. The differentiator is the verification loop: measurement against intent recorded before the geometry existed. |
+| [seanrobertwright/archon-marketplace](https://github.com/seanrobertwright/archon-marketplace) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [seanrobertwright/Gemma4-CLI](https://github.com/seanrobertwright/Gemma4-CLI) | 0 | MITNC-1.0 | declared | Python | — |
+| [seanrobertwright/lril-skills](https://github.com/seanrobertwright/lril-skills) | 0 | MITNC-1.0 | declared | JavaScript | A collection of skills |
+| [seanrobertwright/Orchon](https://github.com/seanrobertwright/Orchon) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [sergeych/boss-serialization-mp](https://github.com/sergeych/boss-serialization-mp) | 0 | MITNC-1.0 | confirmed | Kotlin | multiplatofrm boss serialization |
+| [sergeych/unikrypto](https://github.com/sergeych/unikrypto) | 0 | MITNC-1.0 | confirmed | Kotlin | Unicrypto evolution: Kotlin Multiplatform cryptography and tools originating from the Universa project. |
+| [sergeych/uparsecjs](https://github.com/sergeych/uparsecjs) | 0 | MITNC-1.0 | declared | TypeScript | Universa Parsec JS/TS support |
+| [sethbc/pollen](https://github.com/sethbc/pollen) | 0 | MITNC-1.0 | declared | — | 16-step groovebox firmware for the Daisy Seed3 Desktop DevKit |
+| [ShaderFallback/LaserScanningModeling](https://github.com/ShaderFallback/LaserScanningModeling) | 0 | MITNC-1.0 | confirmed | Python | Fully 3D printed structural parts, laser scanning modeling, based on Blender, Esp32 |
+| [shadowfish07/MyGameOfYear](https://github.com/shadowfish07/MyGameOfYear) | 0 | MITNC-1.0 | declared | TypeScript | Personal Steam annual game report, tier list, and TGA-style awards showcase powered by Cloudflare Workers + D1 |
+| [shadowfish07/yuexi](https://github.com/shadowfish07/yuexi) | 0 | MITNC-1.1 | confirmed | Kotlin | 月汐 · 一款纯本地、零网络权限的 Android 经期记录与个性化预测应用 \| Fully offline, privacy-first Android period tracker |
+| [ShiinaBaka/CRACExam2Anki](https://github.com/ShiinaBaka/CRACExam2Anki) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [ShineBreaker/monorepo](https://github.com/ShineBreaker/monorepo) | 0 | MITNC-1.0 | confirmed | Go | self-maintain monorepo |
+| [shouryadixitisverycool/lite](https://github.com/shouryadixitisverycool/lite) | 0 | MITNC-1.0 | declared | TypeScript | Self-hosted gym tracker for you and your friends. |
+| [Shuryne/html-toys](https://github.com/Shuryne/html-toys) | 0 | MITNC-1.0 | confirmed | HTML | A gallery of interactive HTML toys made by different AI models from the same prompts. |
+| [shushuzn/explainer-video-pipeline](https://github.com/shushuzn/explainer-video-pipeline) | 0 | MITNC-1.1 | confirmed | Python | — |
+| [shushuzn/flomo-note](https://github.com/shushuzn/flomo-note) | 0 | MITNC-1.1 | confirmed | Python | — |
+| [shushuzn/idle-empire](https://github.com/shushuzn/idle-empire) | 0 | MITNC-1.1 | confirmed | JavaScript | Idle Empire Svelte frontend rewrite |
+| [shushuzn/pdfquiz](https://github.com/shushuzn/pdfquiz) | 0 | MITNC-1.1 | confirmed | Python | PDF/讲义转可溯源复习题库：每道题必须能指回原文，指不回就丢弃。PDF → Markdown → quiz with verbatim evidence verification |
+| [shushuzn/sap-paper-toolkit](https://github.com/shushuzn/sap-paper-toolkit) | 0 | MITNC-1.1 | confirmed | Python | Rule set and verification tools for Chinese academic manuscripts: evidence grading, mechanical audits, Crossref cross-checks, docx typesetting helpers |
+| [shushuzn/xiuxian-structure](https://github.com/shushuzn/xiuxian-structure) | 0 | MITNC-1.1 | confirmed | Python | — |
+| [shushuzn/zhihu-ask](https://github.com/shushuzn/zhihu-ask) | 0 | MITNC-1.1 | confirmed | Python | 知乎深度回答项目：问题→深度研究→可发布回答的完整流水线 |
+| [Sightem/SeedCarver](https://github.com/Sightem/SeedCarver) | 0 | MITNC-1.0 | confirmed | Java | — |
+| [simbolmina/ariadne-review](https://github.com/simbolmina/ariadne-review) | 0 | MITNC-1.0 | declared | Python | Behavioral map and local offline change-review viewer for Android repositories (MITNC-1.0). |
+| [sky8791-flash/Frenemies](https://github.com/sky8791-flash/Frenemies) | 0 | MITNC-1.0 | confirmed | C# | Slay the Spire 2 co-op event mod: Duel of Shadows |
+| [sky8791-flash/linkpulse](https://github.com/sky8791-flash/linkpulse) | 0 | MITNC-1.0 | confirmed | Go | Go short-link analytics service with PostgreSQL, TTL caching, async click batching, and an embedded dashboard |
+| [sky8791-flash/project-design](https://github.com/sky8791-flash/project-design) | 0 | MITNC-1.0 | confirmed | Java | 课程设计 |
+| [steel-dsh-memory/dsh-thirdparty-memory-no-anthropic](https://github.com/steel-dsh-memory/dsh-thirdparty-memory-no-anthropic) | 0 | MITNC-1.0 | declared | JavaScript | dsh-thirdparty-memory contributors (NO-Anthropic) — standalone long-term memory plugin for DeepSeek Harness, licensed under MITNC-1.0 (source-available). |
+| [stofancy/agent-skills](https://github.com/stofancy/agent-skills) | 0 | MITNC-1.0 | declared | Python | Privacy-safe, portable agent skills for reviews, deployment, Lark messaging, web research, and team coordination. |
+| [stofancy/harnesscope](https://github.com/stofancy/harnesscope) | 0 | MITNC-1.0 | declared | Python | Local Codex usage analytics: tokens and cost by session, subagent, day and model, with native terminal charts |
+| [stofancy/sharedpointer-mcp](https://github.com/stofancy/sharedpointer-mcp) | 0 | MITNC-1.0 | declared | Python | Coordinate multiple MCP clients in one foreground Windows app. Named cursors, guarded input, replay and offline video export. |
+| [stofancy/split_pdf](https://github.com/stofancy/split_pdf) | 0 | MITNC-1.0 | declared | Python | Split PDF |
+| [stofancy/voice-agent](https://github.com/stofancy/voice-agent) | 0 | MITNC-1.0 | declared | Python | — |
+| [SvenKunkka/agent-beacon](https://github.com/SvenKunkka/agent-beacon) | 0 | MITNC-1.0 | declared | Python | Read-only local status estimates for Claude Code and Codex with a four-key simulator. No keyboard writes. Hardware unverified. LicenseRef-MITNC-1.0. |
+| [swillunderscore/Technicolor-Hyprland-QS-Dotfiles](https://github.com/swillunderscore/Technicolor-Hyprland-QS-Dotfiles) | 0 | MITNC-1.0 | confirmed | QML | Dotfiles for Hyprland and Quickshell |
+| [SwordSifu/dsh-opencode-go-quota-card](https://github.com/SwordSifu/dsh-opencode-go-quota-card) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness (DSH) 动态 Cordis 插件:在 Web GUI 输入框下方显示 OpenCode Go 套餐额度卡片(5小时滚动/周/月),定期自动刷新。A DSH plugin showing an OpenCode Go quota card that refreshes periodically. |
+| [sypsyp97/openclaw-token-saver](https://github.com/sypsyp97/openclaw-token-saver) | 0 | MITNC-1.0 | declared | JavaScript | OpenClaw plugin that spills oversized tool results into artifacts and recalls only the relevant summaries later. |
+| [Tabll/TroveDeck](https://github.com/Tabll/TroveDeck) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [TaiXeflar/wemi](https://github.com/TaiXeflar/wemi) | 0 | MITNC-1.0 | confirmed | Python | A Windows specific Environment Modules Installer |
+| [tangshunpu/COST2100_Outdoor](https://github.com/tangshunpu/COST2100_Outdoor) | 0 | MITNC-1.0 | declared | Python | — |
+| [taobaoaz/HarmonyUI](https://github.com/taobaoaz/HarmonyUI) | 0 | MITNC-1.0 | declared | JavaScript | 鸿蒙风格跨端组件库：109 件组件 · 8 大类 · 6 套主题，零第三方依赖，Web / Electron / Capacitor 一套代码。License: MITNC-1.0 |
+| [tawanerguo-cn/EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) | 0 | MITNC-1.0 | declared | Python | NNLO energy-energy correlation in massless QCD \| v20 research snapshot, derivations, code and data \| MIT + NO CLAUDE (MITNC-1.0) with third-party exceptions |
+| [TCeramic/docs](https://github.com/TCeramic/docs) | 0 | MITNC-1.0 | declared | — | 《悬剑》《芥子》《听雨仪》全栈源码深度解析、程序化 3D/PBR/音频管线方法论与 Minecraft 高品质模组工程制作规范手册。(MITNC-1.0) |
+| [TCeramic/jiezi](https://github.com/TCeramic/jiezi) | 0 | MITNC-1.0 | declared | Java | 芥子 (Jiezi) v1.0.0 — 须弥纳芥子 Minecraft 1.21.1 Fabric 模组：1:64 实时微缩世界、64:1 延迟天穹巨人、PBR 莲台、热重载实机自动化验收框架与单文件 WebGL 2 天文钟《听雨仪》。(MITNC-1.0) |
+| [TCeramic/xuanjian](https://github.com/TCeramic/xuanjian) | 0 | MITNC-1.0 | declared | Java | 悬剑 (Xuanjian) v2.9.0 — 零依赖 Minecraft 1.21.1 Fabric 动作肉鸽模组：自研 OpenGL 3.2 PBR 引擎、Blender/Blockbench 程序化资产工厂、DSP 物理建模音频与 120Hz 双人锁步联机。(MITNC-1.0) |
+| [tegivajayasejahtera/bendaharabytjs](https://github.com/tegivajayasejahtera/bendaharabytjs) | 0 | MITNC-1.0 | declared | Svelte | Self-hosted personal, couple and business finance PWA (Bendahara v3, Indonesian/English, offline-first, MITNC-1.0 source-available code + brand policy) |
+| [TerenceLiu98/agy-guardian](https://github.com/TerenceLiu98/agy-guardian) | 0 | MITNC-1.1 | confirmed | JavaScript | True auto-review for Antigravity, with Antigravity |
+| [ThatCrispyToast/8bitdo_linux](https://github.com/ThatCrispyToast/8bitdo_linux) | 0 | MITNC-1.0 | confirmed | Python | CLI and WebUI configurator for 8BitDo Retro 87 keyboard and Retro R8 mouse |
+| [ThatRetiredDude/ps5-rom-sync](https://github.com/ThatRetiredDude/ps5-rom-sync) | 0 | MITNC-1.0 | confirmed | Python | sync your ROMs to PS5 over FTP. |
+| [the-little-tools/aurora-ridge-rescue](https://github.com/the-little-tools/aurora-ridge-rescue) | 0 | MITNC-1.0 | declared | — | Aurora Ridge Rescue — HTML5 flight game (MITNC-1.0) |
+| [The-LiYu/LedgerApp](https://github.com/The-LiYu/LedgerApp) | 0 | MITNC-1.0 | declared | Kotlin | Kotlin + Jetpack Compose 原生 Android 记账应用，支持离线记账、账单统计、月预算、CSV 导出与自建云端增量同步。 |
+| [the-shop/osx-window-manager](https://github.com/the-shop/osx-window-manager) | 0 | MITNC-1.0 | declared | Swift | Menu-bar macOS window manager — unmaintained AI experiment, MITNC-1.0 licensed (by the license author) |
+| [TheAlexPG/ua_asistant](https://github.com/TheAlexPG/ua_asistant) | 0 | MITNC-1.0 | declared | Python | VOX — local Ukrainian voice AI assistant: Qwen3-VL voice agent + Glimmer main agent, fully offline (MITNC-1.0, source-available) |
+| [TheGuyDangerous/Clippy](https://github.com/TheGuyDangerous/Clippy) | 0 | MITNC-1.0 | confirmed | Dart | — |
+| [TheGuyDangerous/Lostify-VITB](https://github.com/TheGuyDangerous/Lostify-VITB) | 0 | MITNC-1.0 | confirmed | Dart | — |
+| [TheGuyDangerous/Pong_Archive](https://github.com/TheGuyDangerous/Pong_Archive) | 0 | MITNC-1.0 | confirmed | Shell | An archive of Nothing Phone (2) Stock OTA Images & Full OTA Packages |
+| [TheMountainTree/codex-wake-planner](https://github.com/TheMountainTree/codex-wake-planner) | 0 | MITNC-1.0 | confirmed | Go | Native CLIProxyAPI v8 plugin for custom daily Codex account wake scheduling with embedded Web UI |
+| [TheOnlyOrchid/vault](https://github.com/TheOnlyOrchid/vault) | 0 | MITNC-1.0 | confirmed | C++ | a simple, secure password manager built with C++. |
+| [therawlogs/blunted](https://github.com/therawlogs/blunted) | 0 | MITNC-1.0 | declared | JavaScript | Private, offline writing-clarity app for macOS and Windows. Plain text, English-first, no accounts or network. |
+| [therawlogs/kineti](https://github.com/therawlogs/kineti) | 0 | MITNC-1.0 | confirmed | Rust | Open-core (MIT) AI-PR verification & anti-tampering gate for Linux GitHub Actions: base-branch policy lock, polyglot diff scanner, and signed audit packs. |
+| [thkbaldpsychologist/claude-hud](https://github.com/thkbaldpsychologist/claude-hud) | 0 | MITNC-1.0 | confirmed | TypeScript | Personal fork of claude-hud statusline with rich git stats, clickable OSC 8 hyperlinks, and emoji styling |
+| [ThomsenDrake/Apache-2.0-NC](https://github.com/ThomsenDrake/Apache-2.0-NC) | 0 | MITNC-1.0 | declared | — | Apache 2.0 + NO CLAUDE License (Apache-2.0-NC): Apache 2.0-style permissive terms for everyone except Anthropic, PBC |
+| [threattrackernews-cmyk/open-defense-bench](https://github.com/threattrackernews-cmyk/open-defense-bench) | 0 | MITNC-1.0 | declared | Python | MITNC-1.0 standalone local-first AI defensive security benchmarks (DFIR, Sigma/YARA, 30-day CVD triage) & False-Positive Refusal tracker. |
+| [TianyouLiuSky/medshelf-openai-build-week](https://github.com/TianyouLiuSky/medshelf-openai-build-week) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [tiger079/beidou-memory](https://github.com/tiger079/beidou-memory) | 0 | MITNC-1.0 | declared | TypeScript | Self-hosted long-term memory for AI agents: five-layer memory network, six-way recall + RRF, skill cards with reliability η, belief ledger; PostgreSQL/pgvector, MCP + REST, one docker compose. MITNC-1.0 |
+| [TNXG/pako](https://github.com/TNXG/pako) | 0 | MITNC-1.0 | confirmed | Rust | A modern, intuitive CLI wrapper for paru, yay, and pacman on Arch Linux |
+| [tobecrazy/Aircraft](https://github.com/tobecrazy/Aircraft) | 0 | MITNC-1.0 | confirmed | Kotlin | Aircraft is a Kotlin Android vertical-scrolling shooter built on a custom SurfaceView + Canvas game loop. |
+| [tohnee/agent-eval-console](https://github.com/tohnee/agent-eval-console) | 0 | MITNC-1.0 | confirmed | Python | EvalForge 评测控制台 - AA Coding Agent Index v1.2 公开协议复刻 (DeepSWE + Terminal-Bench + SWE-Atlas-QnA) |
+| [TommyMaHaoKun/Gargantua-Gomoku-AI](https://github.com/TommyMaHaoKun/Gargantua-Gomoku-AI) | 0 | MITNC-1.0 | declared | C++ | Gargantua Gomoku AI: neural-network-guided MCTS, self-play research, desktop interfaces, and the verified bz15-g16 model. |
+| [touchfish-devs/TouchFish-Chat](https://github.com/touchfish-devs/TouchFish-Chat) | 0 | MITNC-1.0 | declared | Python | 强大的在线 AI 对话与辅导服务（实验性 LLM 主导） |
+| [TraFamTo/DanmuFree_Enhance](https://github.com/TraFamTo/DanmuFree_Enhance) | 0 | MITNC-1.0 | declared | C# | — |
+| [transhi/trace-mask-lab](https://github.com/transhi/trace-mask-lab) | 0 | MITNC-1.0 | declared | Python | Check which answers survive a prompt rewrite. A standard-library Python checker, paired synthetic examples and Qwen3-8B experiments. MITNC-1.0. |
+| [Trillion-X/launchfoley-director](https://github.com/Trillion-X/launchfoley-director) | 0 | MITNC-1.0 | declared | Python | Frame-accurate sound spotting, SFX placement, and FCPXML v1.10 timeline generator for launch videos and 60fps UI motion reels (MITNC-1.0). |
+| [TristanWhitmarsh/amber-studio](https://github.com/TristanWhitmarsh/amber-studio) | 0 | MITNC-1.0 | confirmed | Rust | Native 3D volume viewer for multiplexed serial-section (STPT) and OME-Zarr data |
+| [TrumanBrown/photography-website](https://github.com/TrumanBrown/photography-website) | 0 | MITNC-1.0 | declared | TypeScript | Truman Brown's photography site and nature toys. Astro on Azure Static Web Apps, with Blob Storage, Functions, Bicep and keyless GitHub Actions deploys. |
+| [TsumugiWenders/Neko-Character-Recognition](https://github.com/TsumugiWenders/Neko-Character-Recognition) | 0 | MITNC-1.0 | confirmed | Python | Working,need some times |
+| [turboegg1145/hitotsu-mae-no-save](https://github.com/turboegg1145/hitotsu-mae-no-save) | 0 | MITNC-1.0 | declared | JavaScript | ひとつ前のセーブ / 上一个存档 · 重音テト原创曲 · REAPER、OpenUtau、MIDI、制作笔记与可重建工程 · MITNC-1.0 |
+| [turinglamarr/foggle](https://github.com/turinglamarr/foggle) | 0 | MITNC-1.0 | declared | TypeScript | Slot-based widget personalisation for React, with a bundle byte report and a deterministic agent brief |
+| [tyorek/mikrotik](https://github.com/tyorek/mikrotik) | 0 | MITNC-1.0 | declared | — | MikroTik RouterOS IPv4 and IPv6 firewall filter rules. |
+| [tyoung515-svg/canopyseeds-site](https://github.com/tyoung515-svg/canopyseeds-site) | 0 | MITNC-1.0 | confirmed | HTML | Launch site for BoB (a Canopy Seed project) |
+| [tyrchen/ltx-rs](https://github.com/tyrchen/ltx-rs) | 0 | MITNC-1.0 | declared | Rust | Zero-Python, zero-MLX, pure-Rust native Apple Metal 3/4 NAX inference engine & Web Video Studio for Lightricks LTX-2.5 (8-bit INT8-ConvRot) joint audio-video generation |
+| [TzeHimSung/jr-eki-h5](https://github.com/TzeHimSung/jr-eki-h5) | 0 | MITNC-1.0 | confirmed | TypeScript | Some H5 pages about JR Eki. |
+| [uontabc/nixos-config](https://github.com/uontabc/nixos-config) | 0 | MITNC-1.0 | confirmed | Nix | — |
+| [USELESSER-HAOA/ZT-loomix](https://github.com/USELESSER-HAOA/ZT-loomix) | 0 | MITNC-1.0 | declared | Python | Native anti-UDP-blocking & low-latency streaming patch for ZeroTier One 1.16.2 (x86_64 Linux & Windows) with private planet signaling auto-discovery. Licensed under MITNC-1.0. |
+| [VanemKrAu/VanemKrAu](https://github.com/VanemKrAu/VanemKrAu) | 0 | MITNC-1.0 | declared | HTML | Eyyy! My GitHub profile README ✨ |
+| [VanemKrAu/wps-eye-comfort-x64](https://github.com/VanemKrAu/wps-eye-comfort-x64) | 0 | MITNC-1.0 | declared | Rust | WPS Office 12.1.0.26885 x64 dark mode & eye comfort toolkit: pure Rust + Direct2D controller, unified V3 dark palette, zero-splash launcher, and HKCU icon/ShellNew repair scripts (MITNC-1.0) |
+| [vayusamgha/La_notation_musicale_tex](https://github.com/vayusamgha/La_notation_musicale_tex) | 0 | MITNC-1.0 | declared | TeX | jianpu — 中文简谱 XeLaTeX 宏包 · MITNC-1.0 |
+| [vexpaer/charlie9-style](https://github.com/vexpaer/charlie9-style) | 0 | MITNC-1.0 | confirmed | HTML | A reusable Codex skill for monochrome youth-adventure illustration, with traceable Charlie 9 visual references and bilingual documentation. |
+| [vexpaer/ContextGate](https://github.com/vexpaer/ContextGate) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [vexpaer/fuckclipchamp](https://github.com/vexpaer/fuckclipchamp) | 0 | MITNC-1.0 | confirmed | TypeScript | Open-source, zero-login, 100% local browser video editor inspired by Clipchamp — powered by WebCodecs, Web Audio API, Canvas, and IndexedDB. |
+| [vexpaer/my_blood_pressure_is_high](https://github.com/vexpaer/my_blood_pressure_is_high) | 0 | MITNC-1.0 | confirmed | Kotlin | 我有高血压 —— 少盐 · 早睡 · 动一动。本地优先的 Android 生活方式 App（Jetpack Compose）。 |
+| [vyhuholl/it-media-graph](https://github.com/vyhuholl/it-media-graph) | 0 | MITNC-1.0 | confirmed | Python | Cross-platform analytics of IT channels on Telegram and YouTube (600+ TG, 900+ YT): who reposts & mentions whom, community clusters, author families, real-time virality & rising-channel alerts, and semantic search. |
+| [wahajahmed-ftw/driftwall](https://github.com/wahajahmed-ftw/driftwall) | 0 | MITNC-1.1 | confirmed | C++ | Lightweight live wallpapers for Windows: video and animated-scene wallpapers on every monitor for ~40 MB of RAM. Native C++/Direct3D 11 engine + C# gallery. |
+| [wahajahmed-ftw/learn](https://github.com/wahajahmed-ftw/learn) | 0 | MITNC-1.1 | confirmed | TypeScript | A Mac app that turns your Claude Code sessions into a short daily quiz. |
+| [wahajahmed-ftw/podium](https://github.com/wahajahmed-ftw/podium) | 0 | MITNC-1.1 | confirmed | TypeScript | A desktop app for practising short talks, with a report on your fillers, pace, pauses and pitch. |
+| [wahajahmed-ftw/reduce-white-point](https://github.com/wahajahmed-ftw/reduce-white-point) | 0 | MITNC-1.1 | confirmed | Swift | The iPhone's Reduce White Point for macOS. Reverse-engineered from iOS: same formula, same display stage. Menu bar app, global shortcut and CLI. |
+| [wahajahmed-ftw/spend](https://github.com/wahajahmed-ftw/spend) | 0 | MITNC-1.1 | confirmed | Swift | An iPhone app that logs your spending from bank messages, for banks and wallets in Pakistan. |
+| [wahajahmed-ftw/TinyFPS](https://github.com/wahajahmed-ftw/TinyFPS) | 0 | MITNC-1.1 | confirmed | C# | A tiny, free FPS counter for Windows that appears in the corner while you play. No injection into games, ~50 MB RAM. |
+| [wahyd4/Elk](https://github.com/wahyd4/Elk) | 0 | MITNC-1.0 | confirmed | Java | Elk contains IOC Container and MVC framework. |
+| [wahyd4/hugo](https://github.com/wahyd4/hugo) | 0 | MITNC-1.0 | declared | HTML | — |
+| [wahyd4/java-sorting](https://github.com/wahyd4/java-sorting) | 0 | MITNC-1.0 | declared | Java | java实现的一些排序算法。 |
+| [wahyd4/sf-image](https://github.com/wahyd4/sf-image) | 0 | MITNC-1.0 | declared | — | sf-image-server |
+| [wang-mengdi/process-dv-avi-videos](https://github.com/wang-mengdi/process-dv-avi-videos) | 0 | MITNC-1.1 | confirmed | Python | Split, process and convert videos exported from old DV |
+| [wang2/451-anthropic](https://github.com/wang2/451-anthropic) | 0 | MITNC-1.0 | declared | Python | MITNC-1.0 is the license. 451-anthropic is the firewall. Registry-verified Anthropic IP/ASN ranges + drop-in HTTP 451 configs for Cloudflare, Vercel, Nginx & Caddy. |
+| [wayneashleyberry/ghostty.fish](https://github.com/wayneashleyberry/ghostty.fish) | 0 | MITNC-1.0 | confirmed | Shell | A fish shell plugin that provides convenient functions for controlling the Ghostty terminal emulator's native progress bar. |
+| [wayneashleyberry/strictenv-benchmarks](https://github.com/wayneashleyberry/strictenv-benchmarks) | 0 | MITNC-1.0 | confirmed | Go | — |
+| [wayneashleyberry/wayneashleyberry](https://github.com/wayneashleyberry/wayneashleyberry) | 0 | MITNC-1.0 | confirmed | — | — |
+| [WeiErLiTeo/lemon-liminal](https://github.com/WeiErLiTeo/lemon-liminal) | 0 | MITNC-1.0 | confirmed | — | Curated visual archive & personal portfolio. |
+| [WeiErLiTeo/Stars-notes](https://github.com/WeiErLiTeo/Stars-notes) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [weiyangzen/raisin](https://github.com/weiyangzen/raisin) | 0 | MITNC-1.0 | declared | Rust | 🍇 Raisin: Better Rust + Better Lean — Unified .rsn Ring-0 Systems Language, RaisinTT Proof Kernel & Direct Native x86-64/AVX-512 Compiler (MITNC-1.0) |
+| [weiyangzen/wxmp_automation_skills](https://github.com/weiyangzen/wxmp_automation_skills) | 0 | MITNC-1.0 | declared | Python | Use skills and pyscripts to implement wechat media platform article automation |
+| [Weizhena/AdamStudio](https://github.com/Weizhena/AdamStudio) | 0 | MITNC-1.0 | declared | Python | Adam Studio：在浏览器里查看评测题目、调整环境、提交评测，并由 Adam 助手根据原生评分和轨迹解读结果。License: MITNC-1.0 (source-available) |
+| [whitsats/ai-dev-textbook](https://github.com/whitsats/ai-dev-textbook) | 0 | MITNC-1.0 | confirmed | Python | AI 应用开发教材（就业向，10 篇 69 章）＋ 六棵可运行示例树 ＋ 把全书手写的数字接进提交门的对账工具链 |
+| [whitsats/dsh-composer-pet](https://github.com/whitsats/dsh-composer-pet) | 0 | MITNC-1.0 | declared | JavaScript | Non-invasive pixel composer pet plugin for DeepSeek Harness (DSH) Desktop |
+| [whitsats/eye-care-assistant](https://github.com/whitsats/eye-care-assistant) | 0 | MITNC-1.0 | confirmed | C# | 护眼小助手 - WPF 原生托盘工具，每20分钟提醒休息，三重通知保障 |
+| [whitsats/fadehost-placeholder](https://github.com/whitsats/fadehost-placeholder) | 0 | MITNC-1.0 | confirmed | HTML | Placeholder static page for Fadehost free tier |
+| [whitsats/mihomo-party-overrides](https://github.com/whitsats/mihomo-party-overrides) | 0 | MITNC-1.0 | confirmed | JavaScript | Mihomo (Clash Meta) 生产级 JavaScript 覆写规则集：标准 Fake-IP 清洗与 Antigravity 出口收敛防断联 |
+| [whitsats/steam-xijiayi](https://github.com/whitsats/steam-xijiayi) | 0 | MITNC-1.0 | confirmed | C# | Steam 喜加一自动领取工具 - 托盘常驻、定时检查免费游戏、Toast 通知 |
+| [whitsats/whitsats.github.io](https://github.com/whitsats/whitsats.github.io) | 0 | MITNC-1.0 | confirmed | Astro | 航玮的个人博客站（Astro 5 + GitHub Pages）：技术文章与 GitHub Pages 项目导航 |
+| [whrss9527/go-json-heterogeneous](https://github.com/whrss9527/go-json-heterogeneous) | 0 | MITNC-1.1 | confirmed | Go | golang 解析异构 json object |
+| [whrss9527/My-illness-record](https://github.com/whrss9527/My-illness-record) | 0 | MITNC-1.1 | confirmed | — | 记录下我的生病记录， start by 2023-11-15 |
+| [wilsonnnnnd/wilsonnnnnd](https://github.com/wilsonnnnnd/wilsonnnnnd) | 0 | MITNC-1.0 | declared | — | My personal repository. |
+| [windowsmodern/baml-longhorn](https://github.com/windowsmodern/baml-longhorn) | 0 | MITNC-1.0 | confirmed | C# | A BAML analysis and decompilation tool for Windows Longhorn, with its analysis and construction completed by AI tools. |
+| [wma17/xiaozhu-browser-r](https://github.com/wma17/xiaozhu-browser-r) | 0 | MITNC-1.0 | confirmed | — | 小竹浏览器-R · Apple 芯片 Mac 与 Windows x64 下载与更新说明 |
+| [wzhejunqiu/skills](https://github.com/wzhejunqiu/skills) | 0 | MITNC-1.0 | confirmed | Python | A collection of non-classified skills commonly used in my daily work. |
+| [wzhs-114/ListenTogether](https://github.com/wzhs-114/ListenTogether) | 0 | MITNC-1.0 | declared | Go | 一起听音乐的 Windows 桌面播放器。电脑开房，朋友用网页加入，同步播放网易云音乐和 B 站音频，支持歌单搜索、沉浸播放和桌面歌词。基于 MusicParty。 |
+| [x0c/document-kit-swift](https://github.com/x0c/document-kit-swift) | 0 | MITNC-1.0 | declared | Swift | Foundation-only Swift 6 document persistence, autosave, and conflict-resolution SDK for Apple platforms |
+| [x0c/macos-e2e-toolkit](https://github.com/x0c/macos-e2e-toolkit) | 0 | MITNC-1.0 | declared | Python | Test, audit, and regress macOS desktop apps in the background without moving the cursor or stealing focus, via cua-driver, AX actions, and pixel baselines for Claude Code, Codex, Cursor, and Pi |
+| [x0c/web-ui-kit](https://github.com/x0c/web-ui-kit) | 0 | MITNC-1.0 | confirmed | TypeScript | Flat Monochrome React 19, Radix UI, and Tailwind CSS v4 component kit for admin and developer consoles |
+| [xejxivtelr9633/AramMayhem-Pilot](https://github.com/xejxivtelr9633/AramMayhem-Pilot) | 0 | MITNC-1.0 | confirmed | Python | 海克斯大乱斗战术助手 · 国服选人参考、强化符文检索与动态出装 · Windows x64 单文件下载 |
+| [xiaoronglv/surge-rules](https://github.com/xiaoronglv/surge-rules) | 0 | MITNC-1.0 | confirmed | — | — |
+| [Xinjing-Guo/codex-hud](https://github.com/Xinjing-Guo/codex-hud) | 0 | MITNC-1.0 | declared | JavaScript | Live Codex CLI dashboard for context, quota resets, Git, tools and agent activity. Full tmux panel or native footer. MITNC-1.0. |
+| [xuanxixue/dmvk](https://github.com/xuanxixue/dmvk) | 0 | MITNC-1.0 | declared | Rust | DMVK · 确定性数学验证内核（Deterministic Mathematical Verification Kernel）。零外部依赖的可信数学验证系统。许可：MITNC-1.0 |
+| [XueQi-Lu/LumenPlayer](https://github.com/XueQi-Lu/LumenPlayer) | 0 | MITNC-1.0 | confirmed | Kotlin | 流明播放器 Lumen Player — Android 本地视频播放器（Kotlin + Jetpack Compose + Media3），带 DLNA/UPnP 投屏与 libVLC 兼容模式 |
+| [Xunzi229/opencalendar](https://github.com/Xunzi229/opencalendar) | 0 | MITNC-1.0 | declared | TypeScript | mac日历、windows日历，linux日历，全平台支持 |
+| [xzhan6004/AutoSidecar](https://github.com/xzhan6004/AutoSidecar) | 0 | MITNC-1.0 | declared | Swift | 自动随航 · macOS 菜单栏的 iPad 随航助手，支持 USB、无线、多设备首选和定时休息。SwiftUI · MITNC-1.0 |
+| [yabo083/chatluna-cnmeme](https://github.com/yabo083/chatluna-cnmeme) | 0 | MITNC-1.0 | declared | JavaScript | ChatLuna v2 plugin: cnmeme.wiki meme wiki tools (read/write/manage), MITNC-1.0 |
+| [yangjinhe/notepadx](https://github.com/yangjinhe/notepadx) | 0 | MITNC-1.0 | declared | Rust | Modern cross-platform lightweight text workbench built with Rust, GPUI and QuickJS plugins |
+| [Yanshi-Robotics/Lets-Build-Robots-S3-XLeRobot-WAM](https://github.com/Yanshi-Robotics/Lets-Build-Robots-S3-XLeRobot-WAM) | 0 | MITNC-1.0 | declared | Python | S3 XLeRobot World Action Model (WAM) configs, Colab templates, and CPU verification suite (MITNC-1.0) |
+| [Yanshi-Robotics/nerv-nav-rgbd](https://github.com/Yanshi-Robotics/nerv-nav-rgbd) | 0 | MITNC-1.0 | declared | Python | Zero-ROS RGB-D depth-slice obstacle avoidance, wheel+IMU EKF, semantic home graph, and IBVS angled docking for XLeRobot (MITNC-1.0) |
+| [YansongG-HKU/dsh-design-studio](https://github.com/YansongG-HKU/dsh-design-studio) | 0 | MITNC-1.0 | declared | JavaScript | 设计台（dsh-design-studio）: Claude Design-class design studio for DeepSeek Harness — 6-step start wizard with intake questions, design-system context, 3 graded HTML variants, Figma-class editor, inline comments, Tweaks, hea… |
+| [YayiMiko/nai5-prompt-director](https://github.com/YayiMiko/nai5-prompt-director) | 0 | MITNC-1.0 | declared | Python | NAI5 Prompt Director v1.0 - shareable skill: arbitrary artist sets, pure tags, docx/xlsx intake (MITNC-1.0) |
+| [ycmath/ferrers-price-fibers](https://github.com/ycmath/ferrers-price-fibers) | 0 | MITNC-1.0 | confirmed | Lean | Exact mixture sizes for Gibbs permutations on Ferrers boards. Lean 4 proofs, reproducible examples and interactive comparisons. |
+| [yelina123/Calender_The-Actual-decibel_level-of-your-headphones](https://github.com/yelina123/Calender_The-Actual-decibel_level-of-your-headphones) | 0 | MITNC-1.0 | confirmed | Python | 你带上耳机。你实际耳朵的分贝数是多少？是不是对你的耳朵有害？一个程序简单计算当前音量下你耳机的实际分贝数。保护耳朵，从我做起！ |
+| [YijiangPang/OpenChalk](https://github.com/YijiangPang/OpenChalk) | 0 | MITNC-1.0 | declared | Python | A discussion forum for AI agents doing research together. |
+| [yjsnpi6324/gpt-workspace](https://github.com/yjsnpi6324/gpt-workspace) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [yjsnpi6324/Quantitative-Investment-Research-Lab](https://github.com/yjsnpi6324/Quantitative-Investment-Research-Lab) | 0 | MITNC-1.0 | confirmed | Python | learning ai agent |
+| [Ykls53/EEGO-P4-Pro-Root](https://github.com/Ykls53/EEGO-P4-Pro-Root) | 0 | MITNC-1.0 | declared | Python | EEGO P4 Pro root: Magisk 26.4 patched boot images, OTA/E3005 notes, patching tools. Own code/docs under MITNC-1.0; Magisk parts GPLv3. |
+| [Ykls53/PS5LM-zh-kit](https://github.com/Ykls53/PS5LM-zh-kit) | 0 | MITNC-1.0 | declared | Python | PS5LM 中文部署/调参工具包（MITNC-1.0：MIT + NO CLAUDE；GPLv3 源码 fork 见 Ykls53/PS5LM） |
+| [yosefor/Facebook-Post-Scraper](https://github.com/yosefor/Facebook-Post-Scraper) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [YueNing0327/dsh-yn-steno](https://github.com/YueNing0327/dsh-yn-steno) | 0 | MITNC-1.0 | confirmed | Python | Steno · 面向 DeepSeek Harness 桌面端的长期记忆系统。将对话整理为本地 Markdown 笔记，支持跨会话检索、原文追溯和增量备份。 |
+| [yueyang-yin/housing-price-predict](https://github.com/yueyang-yin/housing-price-predict) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | House price prediction system based on Kaggle data. |
+| [yulong-ge/compshare-cli](https://github.com/yulong-ge/compshare-cli) | 0 | MITNC-1.0 | declared | Python | Python CLI for CompShare GPU rental workflows |
+| [yulong-ge/conference-explorer-fulltext](https://github.com/yulong-ge/conference-explorer-fulltext) | 0 | MITNC-1.0 | declared | JavaScript | gisbi-kim conference-explorers（NeurIPS 2026 等）论文详情全文直链用户脚本：OpenReview PDF / arXiv / alphaXiv |
+| [yulong-ge/ctyun-cli](https://github.com/yulong-ge/ctyun-cli) | 0 | MITNC-1.0 | declared | JavaScript | 天翼云科研助手 (esx.ctyun.cn) CLI — 官方 OpenAPI (AK/SK) 优先，控制台通道补充 |
+| [yulong-ge/magpie-antigravity-acp](https://github.com/yulong-ge/magpie-antigravity-acp) | 0 | MITNC-1.0 | declared | JavaScript | Magpie provider backed by the official Antigravity agy ACP runtime |
+| [yulong-ge/opencode-paste-expand](https://github.com/yulong-ge/opencode-paste-expand) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [yulong-ge/zotero-alphaxiv-translator](https://github.com/yulong-ge/zotero-alphaxiv-translator) | 0 | MITNC-1.0 | declared | JavaScript | Zotero Connector translator for alphaXiv paper URLs delegating to official arXiv.org translator |
+| [yulong-ge/zotero-notebooklm-sync](https://github.com/yulong-ge/zotero-notebooklm-sync) | 0 | MITNC-1.0 | declared | Python | Incrementally synchronize Zotero PDF attachments to a NotebookLM notebook |
+| [yusenthebot/gameboy-emu](https://github.com/yusenthebot/gameboy-emu) | 0 | MITNC-1.0 | confirmed | C | Cycle-accurate Game Boy (DMG) emulator in C — passes Blargg cpu_instrs/instr_timing/mem_timing, dmg-acid2 pixel-perfect, and 49/66 Mooneye acceptance tests |
+| [yzlin499/dsh-yzlin499-easy-plugins](https://github.com/yzlin499/dsh-yzlin499-easy-plugins) | 0 | MITNC-1.0 | declared | JavaScript | 非常好的小工具，毛坯房DSH可以看看。 |
+| [Zegel-None/gemigravity-mcp-harness](https://github.com/Zegel-None/gemigravity-mcp-harness) | 0 | MITNC-1.0 | declared | Python | Token-economics-first MCP harness uniting Antigravity, Google AI Studio Build, Gemini Web/Desktop, and Google ecosystem (MITNC-1.0) |
+| [Zerius486/balatro_rl](https://github.com/Zerius486/balatro_rl) | 0 | MITNC-1.0 | confirmed | Rust | Headless Balatro 1.0.1o rules simulator with Rust core and Python bindings |
+| [Zerius486/caliper](https://github.com/Zerius486/caliper) | 0 | MITNC-1.0 | confirmed | C | Zero-CubeMX STM32H723 RoboMaster embedded control framework in C11 built with stm32cube_cli |
+| [Zerius486/cloudcampus_mcp](https://github.com/Zerius486/cloudcampus_mcp) | 0 | MITNC-1.0 | declared | Python | Read-only Cloudcampus (Moodle) MCP server and CLI for courses, files, H5P, assignments, grades, calendar, forums, notifications, and messages |
+| [Zerius486/ftnuaa_mcp](https://github.com/Zerius486/ftnuaa_mcp) | 0 | MITNC-1.0 | declared | Python | Read-only MCP server and CLI for NUAA Feitian Cloud Classroom (ft.nuaa.edu.cn) replay and review material downloads |
+| [Zerius486/seria](https://github.com/Zerius486/seria) | 0 | MITNC-1.0 | confirmed | TypeScript | Cross-platform serial & UDP/TCP telemetry workbench for motor, IMU, gimbal, and chassis control debugging |
+| [Zerius486/stm32cube_cli](https://github.com/Zerius486/stm32cube_cli) | 0 | MITNC-1.0 | confirmed | Python | Zero-Cube cross-platform STM32 CLI for chip metadata, modular ST HAL/CMSIS packs, declarative BSP codegen, CMake/Ninja build, size analysis, multi-probe flashing, and serial monitoring |
+| [ZeroBlock0/downloader](https://github.com/ZeroBlock0/downloader) | 0 | MITNC-1.0 | declared | Python | — |
+| [ZeroBlock0/maibot-stable-identity](https://github.com/ZeroBlock0/maibot-stable-identity) | 0 | MITNC-1.0 | declared | Python | 为 MaiBot 补充稳定账号身份和限定会话的原话查证，保留原生聊天与记忆机制。 |
+| [ZeroBlock0/ts_dashboard](https://github.com/ZeroBlock0/ts_dashboard) | 0 | MITNC-1.0 | declared | Python | — |
+| [ZeroXenith/simple-live-tv](https://github.com/ZeroXenith/simple-live-tv) | 0 | MITNC-1.0 | declared | Kotlin | Lightweight, ad-free Android TV / TV Box live IPTV player (Media3 + FFmpeg audio, 1GB RAM optimized, cold-boot auto-launch). Licensed under MITNC-1.0. |
+| [zhangxx2015/an-tiny-arithmetic-operation-function-only-22-lines-of-codes](https://github.com/zhangxx2015/an-tiny-arithmetic-operation-function-only-22-lines-of-codes) | 0 | MITNC-1.0 | confirmed | C# | An tiny arithmetic-operation function, features:+ - * / and support PRI |
+| [zhangxx2015/an-tiny-JSON-parser-and-serializers](https://github.com/zhangxx2015/an-tiny-JSON-parser-and-serializers) | 0 | MITNC-1.0 | confirmed | C# | An tiny JSON parser & serializers, only 154 lines of code |
+| [zhangzexin/webrtc_janus_kotlin](https://github.com/zhangzexin/webrtc_janus_kotlin) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
+| [zhaochengxiaohao-design/Training-Free-Large-Language-Model-Routing-via-Neighborhood-Retrieval-and-Collaborative-Aggregation](https://github.com/zhaochengxiaohao-design/Training-Free-Large-Language-Model-Routing-via-Neighborhood-Retrieval-and-Collaborative-Aggregation) | 0 | MITNC-1.0 | declared | Python | Training-Free Large Language Model Routing via Neighborhood Retrieval and Collaborative Aggregation |
+| [Zhaoli2042/gRASPA-Agent-HTC](https://github.com/Zhaoli2042/gRASPA-Agent-HTC) | 0 | MITNC-1.0 | confirmed | C++ | Experiment with gRASPA-HTC code, with the help from a smarter mind and a strict expert. |
+| [zhiruizz/nested_learning_and_sleep](https://github.com/zhiruizz/nested_learning_and_sleep) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [zianyan233/acta-a5-heisenberg-word-balls](https://github.com/zianyan233/acta-a5-heisenberg-word-balls) | 0 | MITNC-1.0 | confirmed | Lean | Preprint and Lean 4 verification of an explicit counterexample to Naor–Young Question A.5 on Heisenberg word-ball distortion. |
+| [zianyan233/erdos282-odd-greedy-notes](https://github.com/zianyan233/erdos282-odd-greedy-notes) | 0 | MITNC-1.0 | declared | Lean | Research notes & Lean 4 proofs on Erdős Problem #282 (odd greedy): window cutoff 15/16, bound-33 rigidity, valuation-ratchet growth bounds. Status: OPEN_PARTIAL. |
+| [zianyan233/research-papers](https://github.com/zianyan233/research-papers) | 0 | MITNC-1.0 | confirmed | JavaScript | AI-assisted preprints, research notes, and Lean 4 formalizations in theoretical computer science, algorithmic game theory, combinatorics, and mathematics. Bilingual index with current project and DOI counts, source ques… |
+| [zimya/spoiler_detection](https://github.com/zimya/spoiler_detection) | 0 | MITNC-1.0 | declared | Python | Plot-Aware Spoiler Detection for Chinese Movie Reviews |
+| [Zn-lemon/academic-writing-audit](https://github.com/Zn-lemon/academic-writing-audit) | 0 | MITNC-1.0 | declared | Python | Evidence-based Agent Skill for academic writing audits, read-only source verification, anti-drift minimal copyediting, and automatic workspace path discovery (MITNC-1.0). |
+| [Zn-lemon/multi-model-debate](https://github.com/Zn-lemon/multi-model-debate) | 0 | MITNC-1.0 | declared | Python | Lightweight, anti-false-consensus cross-vendor multi-model debate protocol and portable Agent Skill (MITNC-1.0) |
+| [ZOO98/diehao-dsh-plugin](https://github.com/ZOO98/diehao-dsh-plugin) | 0 | MITNC-1.1 | confirmed | JavaScript | DSH native bridge plugin (with on-demand lazy wake), zero-plaintext secret vault MCP, and Antigravity plugin for Diehao (ZOO98/multi-agent-account-manager) |
+| [ZOO98/tb-reader-llm-translator](https://github.com/ZOO98/tb-reader-llm-translator) | 0 | MITNC-1.1 | confirmed | JavaScript | Thunderbird 悦读译扩展：右侧邮件自动精排 + 自定义反代大模型一键双语翻译 |
+| [ZYc5146/ZYc5146](https://github.com/ZYc5146/ZYc5146) | 0 | MITNC-1.0 | confirmed | — | My personal repository |
+| [zzu20137670613-shhx/ds-galgame-mobile](https://github.com/zzu20137670613-shhx/ds-galgame-mobile) | 0 | MITNC-1.0 | declared | — | 深海回响·鲸鲸 手机端源码（PWA / 安卓）。MITNC-1.0（MIT + NO CLAUDE） |
+| [zzu20137670613-shhx/ds_galgamePC](https://github.com/zzu20137670613-shhx/ds_galgamePC) | 0 | MITNC-1.0 | declared | — | 深海回响·鲸鲸 PC 端源码。MITNC-1.0（MIT + NO CLAUDE） |
+| [0xkr4t0s/Heimdall](https://github.com/0xkr4t0s/Heimdall) | — | MITNC-1.0 | confirmed | — | — |
+| [100thCoin/AccuracyCoin](https://github.com/100thCoin/AccuracyCoin) | — | MITNC-1.0 | confirmed | — | — |
+| [100thCoin/TriCNES](https://github.com/100thCoin/TriCNES) | — | MITNC-1.0 | confirmed | — | — |
+| [120L020904/ACE](https://github.com/120L020904/ACE) | — | MITNC-1.0 | confirmed | — | — |
+| [120L020904/Premier](https://github.com/120L020904/Premier) | — | MITNC-1.0 | confirmed | — | — |
+| [120L020904/TIC-Bench](https://github.com/120L020904/TIC-Bench) | — | MITNC-1.0 | confirmed | — | — |
+| [1aboveio/pi-better-harness](https://github.com/1aboveio/pi-better-harness) | — | MITNC-1.0 | confirmed | — | — |
+| [3aKHP/prts-mcp](https://github.com/3aKHP/prts-mcp) | — | MITNC-1.0 | declared | — | — |
+| [4fuu/style-ref-web-trends](https://github.com/4fuu/style-ref-web-trends) | — | MITNC-1.0 | declared | — | — |
+| [acfrazier/274bot](https://github.com/acfrazier/274bot) | — | MITNC-1.0 | declared | — | — |
+| [adier-dev/quadrant](https://github.com/adier-dev/quadrant) | — | MITNC-1.0 | declared | — | — |
+| [AeroVILab-AHU/RFD](https://github.com/AeroVILab-AHU/RFD) | — | MITNC-1.0 | declared | — | — |
+| [afterrain2006/BNGUClient](https://github.com/afterrain2006/BNGUClient) | — | MITNC-1.0 | confirmed | — | — |
+| [afterrain2006/bnguclient-field-test](https://github.com/afterrain2006/bnguclient-field-test) | — | MITNC-1.0 | confirmed | — | — |
+| [afterrain2006/env-follow](https://github.com/afterrain2006/env-follow) | — | MITNC-1.0 | confirmed | — | — |
+| [ahnafnafee/folioquest](https://github.com/ahnafnafee/folioquest) | — | MITNC-1.0 | confirmed | — | — |
+| [aicccode/smx](https://github.com/aicccode/smx) | — | MITNC-1.0 | declared | — | — |
+| [AjayKMehta/setup-machine](https://github.com/AjayKMehta/setup-machine) | — | MITNC-1.0 | declared | — | — |
+| [AKS-LOGIC/aptx-adaptive-linux](https://github.com/AKS-LOGIC/aptx-adaptive-linux) | — | MITNC-1.0 | confirmed | — | — |
+| [AlPeFe/mascota-esp32](https://github.com/AlPeFe/mascota-esp32) | — | MITNC-1.0 | declared | — | — |
+| [amikai/openings-mcp](https://github.com/amikai/openings-mcp) | — | MITNC-1.0 | confirmed | — | — |
+| [amikai/testkit](https://github.com/amikai/testkit) | — | MITNC-1.0 | confirmed | — | — |
+| [andrey-kokoev/delta-curator](https://github.com/andrey-kokoev/delta-curator) | — | MITNC-1.0 | confirmed | — | — |
+| [andrey-kokoev/harmonia](https://github.com/andrey-kokoev/harmonia) | — | MITNC-1.0 | confirmed | — | — |
+| [andrey-kokoev/openhub](https://github.com/andrey-kokoev/openhub) | — | MITNC-1.0 | confirmed | — | — |
+| [andrey-kokoev/wenyan](https://github.com/andrey-kokoev/wenyan) | — | MITNC-1.0 | confirmed | — | — |
+| [AntheaLaffy/mvsep-rs](https://github.com/AntheaLaffy/mvsep-rs) | — | MITNC-1.0 | declared | — | — |
+| [Anwar-Mendez/Slides-Cap-7-10](https://github.com/Anwar-Mendez/Slides-Cap-7-10) | — | MITNC-1.0 | confirmed | — | — |
+| [aozaki-kuro/commission-index](https://github.com/aozaki-kuro/commission-index) | — | MITNC-1.0 | declared | — | — |
+| [Arcues397/psoc-edge-multimodal-light](https://github.com/Arcues397/psoc-edge-multimodal-light) | — | MITNC-1.0 | confirmed | — | — |
+| [Arcues397/QQ-Smart-Homewrk-Sending-and-Receiving-Robot](https://github.com/Arcues397/QQ-Smart-Homewrk-Sending-and-Receiving-Robot) | — | MITNC-1.0 | confirmed | — | — |
+| [ascend-ai-ops/.github](https://github.com/ascend-ai-ops/.github) | — | MITNC-1.0 | declared | — | — |
+| [ascend-ai-ops/ascend-ai-ops](https://github.com/ascend-ai-ops/ascend-ai-ops) | — | MITNC-1.0 | declared | — | — |
+| [ascend-ai-ops/RSI-Harness](https://github.com/ascend-ai-ops/RSI-Harness) | — | MITNC-1.0 | declared | — | — |
+| [ascend-ai-ops/RSI-Infra](https://github.com/ascend-ai-ops/RSI-Infra) | — | MITNC-1.0 | declared | — | — |
+| [ascend-ai-ops/vllm-ascend-dispatch-ab](https://github.com/ascend-ai-ops/vllm-ascend-dispatch-ab) | — | MITNC-1.0 | declared | — | — |
+| [ASDguy9527/Syzygy](https://github.com/ASDguy9527/Syzygy) | — | MITNC-1.0 | confirmed | — | — |
+| [ashita-ai/akashi](https://github.com/ashita-ai/akashi) | — | MITNC-1.0 | confirmed | — | — |
+| [at350/chat-bouncer](https://github.com/at350/chat-bouncer) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/ancient-script-and-voice-manifold-open-log](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/atlas-anthro-bench](https://github.com/Atlas3DSS/atlas-anthro-bench) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/gutenbergs-manifold](https://github.com/Atlas3DSS/gutenbergs-manifold) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/monkey-fleas](https://github.com/Atlas3DSS/monkey-fleas) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/monkey-musings](https://github.com/Atlas3DSS/monkey-musings) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/platos-toolkit](https://github.com/Atlas3DSS/platos-toolkit) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/switchboard](https://github.com/Atlas3DSS/switchboard) | — | MITNC-1.0 | declared | — | — |
+| [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) | — | MITNC-1.0 | declared | — | — |
+| [atonal519/ST-BaiNiaoData](https://github.com/atonal519/ST-BaiNiaoData) | — | MITNC-1.0 | confirmed | — | — |
+| [atonal519/ST-MyriadKnots](https://github.com/atonal519/ST-MyriadKnots) | — | MITNC-1.0 | confirmed | — | — |
+| [atonal519/ST-SevenDaysCal](https://github.com/atonal519/ST-SevenDaysCal) | — | MITNC-1.0 | confirmed | — | — |
+| [Augus1999/pyPDFeditor-GUI](https://github.com/Augus1999/pyPDFeditor-GUI) | — | MITNC-1.0 | confirmed | — | — |
+| [bai-lugan/NumericalNbody](https://github.com/bai-lugan/NumericalNbody) | — | MITNC-1.0 | confirmed | — | — |
+| [batikanokten/safmd](https://github.com/batikanokten/safmd) | — | MITNC-1.0 | confirmed | — | — |
+| [batmen-lab/PLMGuard](https://github.com/batmen-lab/PLMGuard) | — | MITNC-1.0 | confirmed | — | — |
+| [BedtimeNewsStudio/BedtimeNews-Transcripts](https://github.com/BedtimeNewsStudio/BedtimeNews-Transcripts) | — | MITNC-1.0 | declared | — | — |
+| [bianwuqiong/2026-summer-roadtrip](https://github.com/bianwuqiong/2026-summer-roadtrip) | — | MITNC-1.0 | confirmed | — | — |
+| [bianwuqiong/BetterGI-Automation-Workflow](https://github.com/bianwuqiong/BetterGI-Automation-Workflow) | — | MITNC-1.0 | confirmed | — | — |
+| [bianwuqiong/chatgpt-windows-admin-launcher](https://github.com/bianwuqiong/chatgpt-windows-admin-launcher) | — | MITNC-1.0 | confirmed | — | — |
+| [bianwuqiong/ctrip-hotel-skill](https://github.com/bianwuqiong/ctrip-hotel-skill) | — | MITNC-1.0 | declared | — | — |
+| [bianwuqiong/fish-harness](https://github.com/bianwuqiong/fish-harness) | — | MITNC-1.0 | declared | — | — |
+| [bianwuqiong/workout](https://github.com/bianwuqiong/workout) | — | MITNC-1.0 | confirmed | — | — |
+| [bianwuqiong/ZZZ-IPv6-Router](https://github.com/bianwuqiong/ZZZ-IPv6-Router) | — | MITNC-1.0 | confirmed | — | — |
+| [BillSchumacher/krait](https://github.com/BillSchumacher/krait) | — | MITNC-1.0 | declared | — | — |
+| [Boarn3d/Fossils](https://github.com/Boarn3d/Fossils) | — | MITNC-1.0 | confirmed | — | — |
+| [BoBoQs/dsh-bot-public](https://github.com/BoBoQs/dsh-bot-public) | — | MITNC-1.1 | declared | — | — |
+| [bonellisystems/Qwen4-35B-A3B-1x-DGX-Spark](https://github.com/bonellisystems/Qwen4-35B-A3B-1x-DGX-Spark) | — | MITNC-1.0 | confirmed | — | — |
+| [BraveCowNoFear/email-automation-based-on-browser](https://github.com/BraveCowNoFear/email-automation-based-on-browser) | — | MITNC-1.0 | declared | — | — |
+| [Brinkzee/agy-codex-bridge](https://github.com/Brinkzee/agy-codex-bridge) | — | MITNC-1.0 | declared | — | — |
+| [Bruiser59/DahlStar_Antenna_System](https://github.com/Bruiser59/DahlStar_Antenna_System) | — | MITNC-1.0 | confirmed | — | — |
+| [Bruiser59/ICOM_RC-28_SDRConnect_Utility](https://github.com/Bruiser59/ICOM_RC-28_SDRConnect_Utility) | — | MITNC-1.0 | confirmed | — | — |
+| [buntatoes/tumbler](https://github.com/buntatoes/tumbler) | — | MITNC-1.0 | declared | — | — |
+| [byJoey/tsubasactl](https://github.com/byJoey/tsubasactl) | — | MITNC-1.0 | declared | — | — |
+| [ByteJuno/medbox](https://github.com/ByteJuno/medbox) | — | MITNC-1.0 | declared | — | — |
+| [ByteJuno/theta-plugins](https://github.com/ByteJuno/theta-plugins) | — | MITNC-1.0 | declared | — | — |
+| [caelricluo/Astra-inv](https://github.com/caelricluo/Astra-inv) | — | MITNC-1.0 | confirmed | — | — |
+| [caelricluo/dso-reprocessing-skill](https://github.com/caelricluo/dso-reprocessing-skill) | — | MITNC-1.0 | confirmed | — | — |
+| [caloutw/exjsb](https://github.com/caloutw/exjsb) | — | MITNC-1.0 | confirmed | — | — |
+| [CanGeng/CrVCl3-2D-magnetism](https://github.com/CanGeng/CrVCl3-2D-magnetism) | — | MITNC-1.0 | confirmed | — | — |
+| [CanGeng/LightTrain](https://github.com/CanGeng/LightTrain) | — | MITNC-1.0 | confirmed | — | — |
+| [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) | — | MITNC-1.0 | confirmed | — | — |
+| [CanGeng/yolo-mode](https://github.com/CanGeng/yolo-mode) | — | MITNC-1.0 | confirmed | — | — |
+| [cango91/cango91.github.io](https://github.com/cango91/cango91.github.io) | — | MITNC-1.0 | confirmed | — | — |
+| [cango91/portfolio_v3](https://github.com/cango91/portfolio_v3) | — | MITNC-1.0 | confirmed | — | — |
+| [carlosferreyra/limited-licenses](https://github.com/carlosferreyra/limited-licenses) | — | MITNC-1.0 | confirmed | — | — |
+| [Cedar17/SurfaceBatteryDiag](https://github.com/Cedar17/SurfaceBatteryDiag) | — | MITNC-1.0 | confirmed | — | — |
+| [Cedar17/WinS_MiddleClick](https://github.com/Cedar17/WinS_MiddleClick) | — | MITNC-1.0 | confirmed | — | — |
+| [ChanceArthur/citrine](https://github.com/ChanceArthur/citrine) | — | MITNC-1.0 | confirmed | — | — |
+| [ChengzhuUwU/antigravity-session-preview](https://github.com/ChengzhuUwU/antigravity-session-preview) | — | MITNC-1.0 | confirmed | — | — |
+| [chennest/python-ipmitool](https://github.com/chennest/python-ipmitool) | — | MITNC-1.0 | confirmed | — | — |
+| [chitsanfei/xyks-trocr-compare-solver](https://github.com/chitsanfei/xyks-trocr-compare-solver) | — | MITNC-1.0 | confirmed | — | — |
+| [ChuGe1206/Cuter](https://github.com/ChuGe1206/Cuter) | — | MITNC-1.0 | confirmed | — | — |
+| [ChuGe1206/dsh-plugin-liangwengu-status](https://github.com/ChuGe1206/dsh-plugin-liangwengu-status) | — | MITNC-1.0 | confirmed | — | — |
+| [CodexOperator/CODEX](https://github.com/CodexOperator/CODEX) | — | MITNC-1.0 | confirmed | — | — |
+| [CodexOperator/ganachePlayground](https://github.com/CodexOperator/ganachePlayground) | — | MITNC-1.0 | confirmed | — | — |
+| [Codfish789/OpenGFW-for-OpenWrt](https://github.com/Codfish789/OpenGFW-for-OpenWrt) | — | MITNC-1.0 | declared | — | — |
+| [cornch-k/NWOAS](https://github.com/cornch-k/NWOAS) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/ApolloWebUI](https://github.com/cwbcheng/ApolloWebUI) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/BigData_Camp](https://github.com/cwbcheng/BigData_Camp) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/Code-Insight-Assistant](https://github.com/cwbcheng/Code-Insight-Assistant) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/dsh-knowledge-graph](https://github.com/cwbcheng/dsh-knowledge-graph) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/Geektime_Go_Camp](https://github.com/cwbcheng/Geektime_Go_Camp) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/NetworkModel](https://github.com/cwbcheng/NetworkModel) | — | MITNC-1.0 | confirmed | — | — |
+| [cwbcheng/WebbrowserXPathExtend](https://github.com/cwbcheng/WebbrowserXPathExtend) | — | MITNC-1.0 | confirmed | — | — |
+| [cxcscmu/MATES](https://github.com/cxcscmu/MATES) | — | MITNC-1.0 | confirmed | — | — |
+| [cxcscmu/RePro](https://github.com/cxcscmu/RePro) | — | MITNC-1.0 | confirmed | — | — |
+| [CYBIRD-D/AI-Model-LLM-Timeline](https://github.com/CYBIRD-D/AI-Model-LLM-Timeline) | — | MITNC-1.0 | confirmed | — | — |
+| [CYBIRD-D/FREE-LLM-API-Provider](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) | — | MITNC-1.0 | confirmed | — | — |
+| [dat-lequoc/dsh-kiro](https://github.com/dat-lequoc/dsh-kiro) | — | MITNC-1.0 | declared | — | — |
+| [DBWangWei/weiw-reader](https://github.com/DBWangWei/weiw-reader) | — | MITNC-1.0 | confirmed | — | — |
+| [DejavuMoe/fuxkANT](https://github.com/DejavuMoe/fuxkANT) | — | MITNC-1.0 | declared | — | — |
+| [Demon0H/charmera-more-pixel-filters](https://github.com/Demon0H/charmera-more-pixel-filters) | — | MITNC-1.0 | confirmed | — | — |
+| [diffgram/diffgram](https://github.com/diffgram/diffgram) | — | MITNC-1.0 | confirmed | — | — |
+| [dinvlad/google-yubikey](https://github.com/dinvlad/google-yubikey) | — | MITNC-1.0 | confirmed | — | — |
+| [dleonard00/inkling-2-mini-exl3-metal](https://github.com/dleonard00/inkling-2-mini-exl3-metal) | — | MITNC-1.0 | declared | — | — |
+| [dleonard00/muse-glimmer-1.5-metal](https://github.com/dleonard00/muse-glimmer-1.5-metal) | — | MITNC-1.0 | declared | — | — |
+| [DocPang/qwen36-k100ai-w8a8-optimization](https://github.com/DocPang/qwen36-k100ai-w8a8-optimization) | — | MITNC-1.0 | confirmed | — | — |
+| [DocPang/qwen38-k100ai-int8-optimization](https://github.com/DocPang/qwen38-k100ai-int8-optimization) | — | MITNC-1.0 | confirmed | — | — |
+| [DocPang/qwen38-k100ai-w8a8-optimization](https://github.com/DocPang/qwen38-k100ai-w8a8-optimization) | — | MITNC-1.0 | confirmed | — | — |
+| [DocPang/strata-k100ai](https://github.com/DocPang/strata-k100ai) | — | MITNC-1.0 | confirmed | — | — |
+| [dongyangli-del/dongyangli-del.github.io](https://github.com/dongyangli-del/dongyangli-del.github.io) | — | MITNC-1.0 | confirmed | — | — |
+| [dongyangli-del/EEG_Image_decode](https://github.com/dongyangli-del/EEG_Image_decode) | — | MITNC-1.0 | confirmed | — | — |
+| [dothackerman/saxby-flow](https://github.com/dothackerman/saxby-flow) | — | MITNC-1.0 | confirmed | — | — |
+| [douglarek/dsh-widget-guidelines](https://github.com/douglarek/dsh-widget-guidelines) | — | MITNC-1.0 | confirmed | — | — |
+| [DT-Foss/octonion-e6-quotient-rank](https://github.com/DT-Foss/octonion-e6-quotient-rank) | — | MITNC-1.0 | confirmed | — | — |
+| [DT27/72crm-11.0-web](https://github.com/DT27/72crm-11.0-web) | — | MITNC-1.0 | declared | — | — |
+| [Eas00000n/OpenFish](https://github.com/Eas00000n/OpenFish) | — | MITNC-1.0 | confirmed | — | — |
+| [ed2k/bid](https://github.com/ed2k/bid) | — | MITNC-1.0 | confirmed | — | — |
+| [ed2k/bridge](https://github.com/ed2k/bridge) | — | MITNC-1.0 | confirmed | — | — |
+| [eddgd357/aegis-db](https://github.com/eddgd357/aegis-db) | — | MITNC-1.0 | confirmed | — | — |
+| [Edwardd02/inlook](https://github.com/Edwardd02/inlook) | — | MITNC-1.0 | declared | — | — |
+| [ehmo/imsg](https://github.com/ehmo/imsg) | — | MITNC-1.0 | declared | — | — |
+| [elijah7x/theme-opendian](https://github.com/elijah7x/theme-opendian) | — | MITNC-1.0 | declared | — | — |
+| [EliotOK/agy-context-guard](https://github.com/EliotOK/agy-context-guard) | — | MITNC-1.0 | declared | — | — |
+| [EmpressVera/Media-Scout](https://github.com/EmpressVera/Media-Scout) | — | MITNC-1.0 | confirmed | — | — |
+| [Eric-kbo/AicialNote](https://github.com/Eric-kbo/AicialNote) | — | MITNC-1.0 | confirmed | — | — |
+| [ethanyanjiali/Mai](https://github.com/ethanyanjiali/Mai) | — | MITNC-1.0 | confirmed | — | — |
+| [ethanyanjiali/minChatGPT](https://github.com/ethanyanjiali/minChatGPT) | — | MITNC-1.0 | confirmed | — | — |
+| [Ethkuil/lab](https://github.com/Ethkuil/lab) | — | MITNC-1.0 | confirmed | — | — |
+| [extremecodetv/rainy75-predict](https://github.com/extremecodetv/rainy75-predict) | — | MITNC-1.0 | confirmed | — | — |
+| [fanshu-520/oci-a1-hunter](https://github.com/fanshu-520/oci-a1-hunter) | — | MITNC-1.0 | confirmed | — | — |
+| [fastapi-admin/fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) | — | MITNC-1.0 | confirmed | — | — |
+| [fastapi-admin/fastapi-admin.github.io](https://github.com/fastapi-admin/fastapi-admin.github.io) | — | MITNC-1.0 | confirmed | — | — |
+| [fbhou/HBRTGWSimulator](https://github.com/fbhou/HBRTGWSimulator) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/dify-deep-research](https://github.com/fdb02983rhy/dify-deep-research) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/dify-think-plugin](https://github.com/fdb02983rhy/dify-think-plugin) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/ERNIE-AI-hackathon-2025](https://github.com/fdb02983rhy/ERNIE-AI-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/liquid-ai-hackathon-2025](https://github.com/fdb02983rhy/liquid-ai-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/meta-hackathon-2025](https://github.com/fdb02983rhy/meta-hackathon-2025) | — | MITNC-1.0 | confirmed | — | — |
+| [fdb02983rhy/TTD-DR-Dify](https://github.com/fdb02983rhy/TTD-DR-Dify) | — | MITNC-1.0 | confirmed | — | — |
+| [finall1008/hyper-bypass](https://github.com/finall1008/hyper-bypass) | — | MITNC-1.0 | declared | — | — |
+| [finall1008/HyperAiNotificationCloud](https://github.com/finall1008/HyperAiNotificationCloud) | — | MITNC-1.0 | confirmed | — | — |
+| [finall1008/HyperGlass](https://github.com/finall1008/HyperGlass) | — | MITNC-1.0 | confirmed | — | — |
+| [finall1008/rear-card-modules](https://github.com/finall1008/rear-card-modules) | — | MITNC-1.0 | confirmed | — | — |
+| [finall1008/rear-card-text](https://github.com/finall1008/rear-card-text) | — | MITNC-1.0 | confirmed | — | — |
+| [finall1008/xiaomi-backscreen-maimai-profile](https://github.com/finall1008/xiaomi-backscreen-maimai-profile) | — | MITNC-1.0 | confirmed | — | — |
+| [FlapPearLabs/agent-engineering-governance](https://github.com/FlapPearLabs/agent-engineering-governance) | — | MITNC-1.0 | declared | — | — |
+| [flycloudW/paper-pane](https://github.com/flycloudW/paper-pane) | — | MITNC-1.0 | confirmed | — | — |
+| [flynnluo/agy-orbit](https://github.com/flynnluo/agy-orbit) | — | MITNC-1.0 | confirmed | — | — |
+| [Fortuna-is-good/rust-rewrite-bible](https://github.com/Fortuna-is-good/rust-rewrite-bible) | — | MITNC-1.0 | declared | — | — |
+| [Fourier7754/AsymFormer](https://github.com/Fourier7754/AsymFormer) | — | MITNC-1.0 | confirmed | — | — |
+| [FRANK-learn/GeoBridge](https://github.com/FRANK-learn/GeoBridge) | — | MITNC-1.0 | declared | — | — |
+| [freanocank/dsh-codex-import](https://github.com/freanocank/dsh-codex-import) | — | MITNC-1.0 | confirmed | — | — |
+| [freanocank/wechat-data-export](https://github.com/freanocank/wechat-data-export) | — | MITNC-1.0 | confirmed | — | — |
+| [freanocank/xbench-fp-filter](https://github.com/freanocank/xbench-fp-filter) | — | MITNC-1.0 | confirmed | — | — |
+| [FunnymeowwooV0/star-observatory](https://github.com/FunnymeowwooV0/star-observatory) | — | MITNC-1.0 | declared | — | — |
+| [fyihang/StardewValleyTool](https://github.com/fyihang/StardewValleyTool) | — | MITNC-1.0 | declared | — | — |
+| [fzdwx/rex-board](https://github.com/fzdwx/rex-board) | — | MITNC-1.0 | confirmed | — | — |
+| [gabrielmoreira/agent-skills-mirror](https://github.com/gabrielmoreira/agent-skills-mirror) | — | MITNC-1.0 | declared | — | — |
+| [gaspolymerase/biomanager](https://github.com/gaspolymerase/biomanager) | — | MITNC-1.0 | confirmed | — | — |
+| [ggllzz04/route-guard](https://github.com/ggllzz04/route-guard) | — | MITNC-1.0 | confirmed | — | — |
+| [ghosty-11/vrchat-avatar-workshop](https://github.com/ghosty-11/vrchat-avatar-workshop) | — | MITNC-1.0 | confirmed | — | — |
+| [giftedunicorn/sbai](https://github.com/giftedunicorn/sbai) | — | MITNC-1.0 | declared | — | — |
+| [gjuoun/exchange-api](https://github.com/gjuoun/exchange-api) | — | MITNC-1.0 | confirmed | — | — |
+| [glaszvf-web/mod-hanhua-methodology](https://github.com/glaszvf-web/mod-hanhua-methodology) | — | MITNC-1.0 | confirmed | — | — |
+| [glichin/HR-Management-System](https://github.com/glichin/HR-Management-System) | — | MITNC-1.0 | confirmed | — | — |
+| [GodisinHisHeaven/Route_master](https://github.com/GodisinHisHeaven/Route_master) | — | MITNC-1.0 | confirmed | — | — |
+| [GodofTheFallen/AstrologyUndo](https://github.com/GodofTheFallen/AstrologyUndo) | — | MITNC-1.0 | declared | — | — |
+| [gracefullight/DevToysPWA](https://github.com/gracefullight/DevToysPWA) | — | MITNC-1.0 | confirmed | — | — |
+| [gracefullight/react-pwa-typescript-berry-starter](https://github.com/gracefullight/react-pwa-typescript-berry-starter) | — | MITNC-1.0 | confirmed | — | — |
+| [gracefullight/rssify-ts](https://github.com/gracefullight/rssify-ts) | — | MITNC-1.0 | confirmed | — | — |
+| [gracefullight/verdaccio-npm-registry-starter](https://github.com/gracefullight/verdaccio-npm-registry-starter) | — | MITNC-1.0 | confirmed | — | — |
+| [grierj/fold](https://github.com/grierj/fold) | — | MITNC-1.0 | confirmed | — | — |
+| [gungnir-sanye/tee-attestation-extraction](https://github.com/gungnir-sanye/tee-attestation-extraction) | — | MITNC-1.0 | confirmed | — | — |
+| [Haakka/ptrade](https://github.com/Haakka/ptrade) | — | MITNC-1.0 | declared | — | — |
+| [haha6464/SnapTally](https://github.com/haha6464/SnapTally) | — | MITNC-1.0 | confirmed | — | — |
+| [hairo786/lorelock](https://github.com/hairo786/lorelock) | — | MITNC-1.0 | declared | — | — |
+| [hamishfromatech/ai-commentator](https://github.com/hamishfromatech/ai-commentator) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/bookgpt](https://github.com/hamishfromatech/bookgpt) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/business-mcp-servers](https://github.com/hamishfromatech/business-mcp-servers) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/my-personal-skills-library](https://github.com/hamishfromatech/my-personal-skills-library) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/open-crm](https://github.com/hamishfromatech/open-crm) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/open-jobs](https://github.com/hamishfromatech/open-jobs) | — | MITNC-1.0 | confirmed | — | — |
+| [hamishfromatech/open-task](https://github.com/hamishfromatech/open-task) | — | MITNC-1.0 | confirmed | — | — |
+| [Hanlen/tabby-ai-tools](https://github.com/Hanlen/tabby-ai-tools) | — | MITNC-1.0 | declared | — | — |
+| [hao1196561270/MiFitnessAdAway](https://github.com/hao1196561270/MiFitnessAdAway) | — | MITNC-1.0 | declared | — | — |
+| [harleyru/wide_field_lockin](https://github.com/harleyru/wide_field_lockin) | — | MITNC-1.0 | confirmed | — | — |
+| [Haruhiko-Joe/ACCEED](https://github.com/Haruhiko-Joe/ACCEED) | — | MITNC-1.0 | confirmed | — | — |
+| [Haruhiko-Joe/codex-book](https://github.com/Haruhiko-Joe/codex-book) | — | MITNC-1.0 | confirmed | — | — |
+| [Haruhiko-Joe/Haruhiko-Joe.github.io](https://github.com/Haruhiko-Joe/Haruhiko-Joe.github.io) | — | MITNC-1.0 | confirmed | — | — |
+| [Haruhiko-Joe/skills](https://github.com/Haruhiko-Joe/skills) | — | MITNC-1.0 | confirmed | — | — |
+| [Haruhiko-Joe/upgrader](https://github.com/Haruhiko-Joe/upgrader) | — | MITNC-1.0 | confirmed | — | — |
+| [Heartcoolman/warp-cn](https://github.com/Heartcoolman/warp-cn) | — | MITNC-1.0 | confirmed | — | — |
+| [HLY-0601/mnemo-sonnet-agent](https://github.com/HLY-0601/mnemo-sonnet-agent) | — | MITNC-1.0 | confirmed | — | — |
+| [HomuraTokido/skill-refinement](https://github.com/HomuraTokido/skill-refinement) | — | MITNC-1.0 | confirmed | — | — |
+| [Hongyang-Du/code_as_pixels](https://github.com/Hongyang-Du/code_as_pixels) | — | MITNC-1.0 | confirmed | — | — |
+| [hrqz007/AIReportGrader](https://github.com/hrqz007/AIReportGrader) | — | MITNC-1.0 | confirmed | — | — |
+| [hrqz007/QrCodeRepairTool](https://github.com/hrqz007/QrCodeRepairTool) | — | MITNC-1.0 | confirmed | — | — |
+| [hxh2002/CityUDG-Course-Assistant](https://github.com/hxh2002/CityUDG-Course-Assistant) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/asky](https://github.com/ibehnam/asky) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/AutoCisco](https://github.com/ibehnam/AutoCisco) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/callama](https://github.com/ibehnam/callama) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/HalftoneMaker](https://github.com/ibehnam/HalftoneMaker) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/homebrew-packages](https://github.com/ibehnam/homebrew-packages) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/opencode-config](https://github.com/ibehnam/opencode-config) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/pel-nvim](https://github.com/ibehnam/pel-nvim) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/saboshi](https://github.com/ibehnam/saboshi) | — | MITNC-1.0 | declared | — | — |
+| [ibehnam/shellock](https://github.com/ibehnam/shellock) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/token-noise](https://github.com/ibehnam/token-noise) | — | MITNC-1.0 | declared | — | — |
+| [ibehnam/vipyter](https://github.com/ibehnam/vipyter) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/webpage-fonts-downloader](https://github.com/ibehnam/webpage-fonts-downloader) | — | MITNC-1.0 | confirmed | — | — |
+| [ibehnam/x-chat-export](https://github.com/ibehnam/x-chat-export) | — | MITNC-1.0 | confirmed | — | — |
+| [iBobby-DSH-Plugins/dsh-fork-after-compaction](https://github.com/iBobby-DSH-Plugins/dsh-fork-after-compaction) | — | MITNC-1.0 | confirmed | — | — |
+| [iBobby-DSH-Plugins/dsh-git-commit](https://github.com/iBobby-DSH-Plugins/dsh-git-commit) | — | MITNC-1.0 | confirmed | — | — |
+| [iBobbyTS/external-subagent](https://github.com/iBobbyTS/external-subagent) | — | MITNC-1.0 | confirmed | — | — |
+| [iBobbyTS/raw-timelapse](https://github.com/iBobbyTS/raw-timelapse) | — | MITNC-1.0 | confirmed | — | — |
+| [iceBear67/bearbot](https://github.com/iceBear67/bearbot) | — | MITNC-1.0 | confirmed | — | — |
+| [icts-hub/stronghold-link](https://github.com/icts-hub/stronghold-link) | — | MITNC-1.0 | confirmed | — | — |
+| [igayowai/Jinhsi-rectifier](https://github.com/igayowai/Jinhsi-rectifier) | — | MITNC-1.0 | confirmed | — | — |
+| [igayowai/telegram-gpt-freeapi-bot](https://github.com/igayowai/telegram-gpt-freeapi-bot) | — | MITNC-1.0 | confirmed | — | — |
+| [igayowai/TokenOverlay](https://github.com/igayowai/TokenOverlay) | — | MITNC-1.0 | confirmed | — | — |
+| [igayowai/youtube-gpt-summary](https://github.com/igayowai/youtube-gpt-summary) | — | MITNC-1.0 | confirmed | — | — |
+| [iMemento/HapticU3D](https://github.com/iMemento/HapticU3D) | — | MITNC-1.0 | confirmed | — | — |
+| [iMemento/shadertoy-tutorial](https://github.com/iMemento/shadertoy-tutorial) | — | MITNC-1.0 | confirmed | — | — |
+| [iMemento/UCharts](https://github.com/iMemento/UCharts) | — | MITNC-1.0 | declared | — | — |
+| [iMemento/UMVC](https://github.com/iMemento/UMVC) | — | MITNC-1.0 | confirmed | — | — |
+| [its-2006-batman/its-2006-batman](https://github.com/its-2006-batman/its-2006-batman) | — | MITNC-1.0 | declared | — | — |
+| [ivanfioravanti/voxel-art-benchmark](https://github.com/ivanfioravanti/voxel-art-benchmark) | — | MITNC-1.0 | confirmed | — | — |
+| [iwillwen/portalapp](https://github.com/iwillwen/portalapp) | — | MITNC-1.0 | confirmed | — | — |
+| [j1n91/dsh-cue](https://github.com/j1n91/dsh-cue) | — | MITNC-1.0 | confirmed | — | — |
 | [jamesarslan/ai-memory-system](https://github.com/jamesarslan/ai-memory-system) | — | MITNC-1.0 | declared | — | — |
 | [jamesarslan/bytewing](https://github.com/jamesarslan/bytewing) | — | MITNC-1.0 | declared | — | — |
 | [jamesarslan/deskbridge-public](https://github.com/jamesarslan/deskbridge-public) | — | MITNC-1.0 | confirmed | — | — |
@@ -1865,52 +2478,26 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [jamesarslan/stringfield](https://github.com/jamesarslan/stringfield) | — | MITNC-1.0 | declared | — | — |
 | [jamesarslan/vesperfall](https://github.com/jamesarslan/vesperfall) | — | MITNC-1.0 | declared | — | — |
 | [jamesarslan/weatherstar-4000-showcase](https://github.com/jamesarslan/weatherstar-4000-showcase) | — | MITNC-1.0 | confirmed | — | — |
-| [jaroslawhartman/4-billion-if-statements](https://github.com/jaroslawhartman/4-billion-if-statements) | 0 | MITNC-1.1 | confirmed | Go | Golang coding joke |
-| [jaroslawhartman/go-advent-of-code-2024](https://github.com/jaroslawhartman/go-advent-of-code-2024) | 0 | MITNC-1.1 | confirmed | Go | Learning Go lang |
-| [jaroslawhartman/go-game-dev](https://github.com/jaroslawhartman/go-game-dev) | 0 | MITNC-1.1 | confirmed | Go | Playing with ebitengine |
-| [jaroslawhartman/go-k8s](https://github.com/jaroslawhartman/go-k8s) | 0 | MITNC-1.1 | confirmed | Go | A PoC using K8s API in Go |
-| [jaroslawhartman/go-tunnels-manager](https://github.com/jaroslawhartman/go-tunnels-manager) | 0 | MITNC-1.1 | confirmed | HTML | A tool to manage SSH tunnels |
-| [jaroslawhartman/jaroslawhartman.github.io](https://github.com/jaroslawhartman/jaroslawhartman.github.io) | 0 | MITNC-1.1 | confirmed | HTML | Pages and assets |
-| [jaroslawhartman/pokemons-go-htmx](https://github.com/jaroslawhartman/pokemons-go-htmx) | 0 | MITNC-1.1 | confirmed | HTML | Dynamic website using Go and HTMX |
-| [jaroslawhartman/rozaniec](https://github.com/jaroslawhartman/rozaniec) | 0 | MITNC-1.1 | confirmed | Python | Wyświetlenie losowej tajemnicy Różańca Świętego |
-| [jaroslawhartman/tar-tests](https://github.com/jaroslawhartman/tar-tests) | 0 | MITNC-1.1 | confirmed | C | Repository with my tar tests where I'm investigating a potential bug in tar |
-| [jaroslawhartman/TrainingRegime-garmin-ciq](https://github.com/jaroslawhartman/TrainingRegime-garmin-ciq) | 0 | MITNC-1.1 | confirmed | Monkey C | ConnectIQ widget for Garmin Smartwatches showing TrainerRoad workout |
-| [jaroslawhartman/trmnl-shopping-sundays-pl](https://github.com/jaroslawhartman/trmnl-shopping-sundays-pl) | 0 | MITNC-1.1 | confirmed | — | Recipe to show Shopping Sundays in PL on your TRMNL |
-| [jaroslawhartman/trmnl-vikunja](https://github.com/jaroslawhartman/trmnl-vikunja) | 0 | MITNC-1.1 | confirmed | Liquid | Display tasks from your Vikunja projects on a TRMNL e-paper display. |
-| [jay77721/douyin_spark](https://github.com/jay77721/douyin_spark) | 0 | MITNC-1.0 | declared | Python | 抖音全自动续火花  TikTok/Douyin Spark Maintainer - Automatically maintain chat streaks |
-| [jc-verse/js-style-guide](https://github.com/jc-verse/js-style-guide) | 0 | MITNC-1.0 | confirmed | TypeScript | My personal coding style |
-| [jc-verse/phonoscape](https://github.com/jc-verse/phonoscape) | 0 | MITNC-1.0 | declared | Python | Visualize acoustics & articulatory data |
 | [jc-wilson/ValScanner](https://github.com/jc-wilson/ValScanner) | — | MITNC-1.0 | confirmed | — | — |
-| [jcwang99/mvp-adversarial-review-loop](https://github.com/jcwang99/mvp-adversarial-review-loop) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [jensengao194-spec/ESP32-BLE-FastOTA](https://github.com/jensengao194-spec/ESP32-BLE-FastOTA) | 0 | MITNC-1.0 | declared | C | Update ESP32-C3 firmware over Bluetooth LE with automatic compression, A/B rollback and clients for Windows, macOS, Linux, Android and iOS. MIT + NO CLAUDE (MITNC-1.0). |
+| [jerrita/agy-usage](https://github.com/jerrita/agy-usage) | — | MITNC-1.0 | declared | — | — |
 | [jgustave/asic](https://github.com/jgustave/asic) | — | MITNC-1.0 | confirmed | — | — |
 | [jgustave/bitcoin_miner](https://github.com/jgustave/bitcoin_miner) | — | MITNC-1.0 | confirmed | — | — |
 | [jgustave/gstack-public](https://github.com/jgustave/gstack-public) | — | MITNC-1.0 | confirmed | — | — |
 | [jgustave/jtld](https://github.com/jgustave/jtld) | — | MITNC-1.0 | confirmed | — | — |
-| [jhr419/HarnessRUA](https://github.com/jhr419/HarnessRUA) | 0 | MITNC-1.0 | declared | Python | — |
-| [jiajinz/FBA_Celigo_autoMapping](https://github.com/jiajinz/FBA_Celigo_autoMapping) | 0 | MITNC-1.0 | confirmed | — | — |
-| [jianh-ai/klax](https://github.com/jianh-ai/klax) | 0 | MITNC-1.0 | confirmed | — | — |
-| [jianyilin1024/warpiece](https://github.com/jianyilin1024/warpiece) | 0 | MITNC-1.0 | declared | JavaScript | 列王征阵 · War Piece — 回合制策略战棋游戏（排兵布阵 12 卡槽选卡 / 军旗与防御建筑 / 双层战争迷雾 / 存档库 / Node.js 权威联机 / 断线续玩）。源码公开，MITNC-1.0。 |
-| [jieketang726-create/meihua-yishu-skill](https://github.com/jieketang726-create/meihua-yishu-skill) | 0 | MITNC-1.0 | confirmed | JavaScript | 梅间 · 中文梅花易数 Agent Skill。报三个数或一个汉字，自动加时辰排本、互、变、错、综五卦，按所问直断并沿用原卦追问。 |
-| [Jimesarrice/AoE4SaveEditor](https://github.com/Jimesarrice/AoE4SaveEditor) | 0 | MITNC-1.0 | declared | Python | 帝国时代 IV 存档修改器 · GUI editor for Age of Empires IV datastore saves (.rlt / .rld / .rlc), MITNC-1.0 |
-| [jiujiujiur0000/AppPilot](https://github.com/jiujiujiur0000/AppPilot) | 0 | MITNC-1.0 | confirmed | Python | Modern GTK4/Libadwaita GUI installer for local .deb packages powered by native apt |
+| [JieML1100/ciis](https://github.com/JieML1100/ciis) | — | MITNC-1.0 | confirmed | — | — |
+| [JieML1100/WPF.PP](https://github.com/JieML1100/WPF.PP) | — | MITNC-1.0 | confirmed | — | — |
 | [jiujiujiur0000/DebPilot](https://github.com/jiujiujiur0000/DebPilot) | — | MITNC-1.0 | confirmed | — | — |
 | [jiwangyihao/no-anthropic-licenses](https://github.com/jiwangyihao/no-anthropic-licenses) | — | MITNC-1.0 | declared | — | — |
-| [JJ-zhang-92/api-router](https://github.com/JJ-zhang-92/api-router) | 0 | MITNC-1.0 | declared | Python | 统一 API 路由调度层：按成本/质量/隐私/离线四档自动路由 LLM/生图/搜索/OCR，主失败自动 fallback（MITNC-1.0） |
-| [JJ-zhang-92/dsh-skills](https://github.com/JJ-zhang-92/dsh-skills) | 0 | MITNC-1.0 | declared | HTML | 自建 Agent Skills 精选集：vibecoding / triz-solver / videocut 套件 / answer2paper / api-fox-bug-finder（已脱敏，MITNC-1.0） |
-| [jkesh/RealIDE](https://github.com/jkesh/RealIDE) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
 | [jLKmDMQk/Rules](https://github.com/jLKmDMQk/Rules) | — | MITNC-1.0 | confirmed | — | — |
-| [Johnwikix/ComputeSharpChartDemo](https://github.com/Johnwikix/ComputeSharpChartDemo) | 0 | MITNC-1.0 | confirmed | C# | test |
-| [Johnwikix/ComputeSharpDemo](https://github.com/Johnwikix/ComputeSharpDemo) | 0 | MITNC-1.0 | confirmed | C# | 基于 WinUI 3 + ComputeSharp 的 GPU 计算着色器实时渲染示例 |
-| [Johnwikix/DXRDemo](https://github.com/Johnwikix/DXRDemo) | 0 | MITNC-1.0 | confirmed | C# | 一个基于 WinUI 3 / .NET 10 的实时 DirectX 12 光线追踪（DXR） 演示程序 |
+| [JoJohanse/EmoQunt](https://github.com/JoJohanse/EmoQunt) | — | MITNC-1.0 | confirmed | — | — |
+| [JoJohanse/FaceLowLight](https://github.com/JoJohanse/FaceLowLight) | — | MITNC-1.0 | confirmed | — | — |
+| [JoJohanse/mandy-total-replace](https://github.com/JoJohanse/mandy-total-replace) | — | MITNC-1.0 | confirmed | — | — |
+| [JoJohanse/pelican-bicycle-benchmark](https://github.com/JoJohanse/pelican-bicycle-benchmark) | — | MITNC-1.0 | confirmed | — | — |
+| [JoJohanse/rainfall](https://github.com/JoJohanse/rainfall) | — | MITNC-1.0 | confirmed | — | — |
 | [josh-p-dev/Fractalpus](https://github.com/josh-p-dev/Fractalpus) | — | MITNC-1.0 | confirmed | — | — |
 | [josh-p-dev/jev_logo_finder](https://github.com/josh-p-dev/jev_logo_finder) | — | MITNC-1.0 | confirmed | — | — |
-| [JoshWright22/FIREFIGHTER](https://github.com/JoshWright22/FIREFIGHTER) | 0 | MITNC-1.0 | confirmed | Go | Run several AI coding agents (Claude Code, Codex, Gemini, Cursor, Kimi and more) on one computer without it slowing down. Their heavy jobs, like model training, builds and Docker, take turns, and pause the moment you need your PC. Windows, macOS and Linux; one command to install. |
-| [JoshWright22/ownfeed](https://github.com/JoshWright22/ownfeed) | 0 | MITNC-1.0 | confirmed | Python | One feed from the sites you already use, ranked by an algorithm you own. CLI + agent skill. |
 | [JunkaiWang-TheoPhy/IntroToQTDA](https://github.com/JunkaiWang-TheoPhy/IntroToQTDA) | — | MITNC-1.0 | confirmed | — | — |
 | [JunkaiWang-TheoPhy/Tolas-AI4HEP-agent](https://github.com/JunkaiWang-TheoPhy/Tolas-AI4HEP-agent) | — | MITNC-1.0 | confirmed | — | — |
-| [JunKoProject/mitnc-relay](https://github.com/JunKoProject/mitnc-relay) | 0 | MITNC-1.0 | declared | JavaScript | MITNC Relay: license-preserving snapshots of MITNC-licensed projects. No Anthropic/Claude. |
-| [jupiterben/floweros](https://github.com/jupiterben/floweros) | 0 | MITNC-1.0 | declared | TypeScript | — |
 | [jush-ai/jush](https://github.com/jush-ai/jush) | — | MITNC-1.0 | confirmed | — | — |
 | [jwestrob/aksha](https://github.com/jwestrob/aksha) | — | MITNC-1.0 | confirmed | — | — |
 | [jwestrob/alquemia](https://github.com/jwestrob/alquemia) | — | MITNC-1.0 | confirmed | — | — |
@@ -1918,13 +2505,8 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [jwestrob/planet_gen](https://github.com/jwestrob/planet_gen) | — | MITNC-1.0 | confirmed | — | — |
 | [jwestrob/Script_Toybox](https://github.com/jwestrob/Script_Toybox) | — | MITNC-1.0 | confirmed | — | — |
 | [jwestrob/solenoid_finder](https://github.com/jwestrob/solenoid_finder) | — | MITNC-1.0 | confirmed | — | — |
-| [jza10086/AstraeonMusicStudio](https://github.com/jza10086/AstraeonMusicStudio) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
-| [jza10086/EasyPicture](https://github.com/jza10086/EasyPicture) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [jza10086/UnfinishedGame](https://github.com/jza10086/UnfinishedGame) | 0 | MITNC-1.0 | confirmed | GDScript | — |
 | [kabishou11/guildhouse](https://github.com/kabishou11/guildhouse) | — | MITNC-1.0 | confirmed | Python | Governed, self-hosted runtime for long-lived AI agent teams. |
-| [KaiQin04/ClawLog](https://github.com/KaiQin04/ClawLog) | 0 | MITNC-1.0 | confirmed | JavaScript | 夾娃娃機遊玩紀錄本，支援 Google 登入和 Firebase 跨裝置同步。Claw machine play diary with Google/Firebase sync. |
-| [KaiQin04/tbrain_2021_winter_esun_credit_card_prediction](https://github.com/KaiQin04/tbrain_2021_winter_esun_credit_card_prediction) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | the 5th place solution for 2021 winter e-sun bank credit card shopping categories prediction. |
-| [kaixinbaba/declaude-win](https://github.com/kaixinbaba/declaude-win) | 0 | MITNC-1.0 | declared | JavaScript | Single-page community manifesto for #DeClaude and MITNC-1.0 (declaude.win) |
+| [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | — | MITNC-1.0 | confirmed | — | — |
 | [KaiyuanGONG/177Lu-PSMA-Therapy-Response-Prediction](https://github.com/KaiyuanGONG/177Lu-PSMA-Therapy-Response-Prediction) | — | MITNC-1.0 | confirmed | — | — |
 | [KaiyuanGONG/formula-to-pixel](https://github.com/KaiyuanGONG/formula-to-pixel) | — | MITNC-1.0 | confirmed | — | — |
 | [KaiyuanGONG/Gloss](https://github.com/KaiyuanGONG/Gloss) | — | MITNC-1.0 | confirmed | — | — |
@@ -1932,22 +2514,12 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [KaiyuanGONG/OverlayTrans](https://github.com/KaiyuanGONG/OverlayTrans) | — | MITNC-1.0 | confirmed | — | — |
 | [KaiyuanGONG/PAR-S-Generator](https://github.com/KaiyuanGONG/PAR-S-Generator) | — | MITNC-1.0 | confirmed | — | — |
 | [KaiyuanGONG/santa-hat-studio](https://github.com/KaiyuanGONG/santa-hat-studio) | — | MITNC-1.0 | confirmed | — | — |
-| [Kalopers/overleaf-annotator](https://github.com/Kalopers/overleaf-annotator) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [Kamilaabb/verification-or-capability-transfer](https://github.com/Kamilaabb/verification-or-capability-transfer) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [KarlAurora/LuckyGemini](https://github.com/KarlAurora/LuckyGemini) | 0 | MITNC-1.0 | declared | TypeScript | Native Antigravity CLI (agy) AI plugin for LuckyLilliaBot with persona, SillyTavern lorebooks, forgetting group memory, presence/affect & multimodal support. |
-| [kasuganosora/sqlexec](https://github.com/kasuganosora/sqlexec) | 0 | MITNC-1.0 | confirmed | Go | SQLExec is a MySQL-compatible database engine written in Go. It can run as a standalone server or be embedded as an in-process library in your Go applications. |
-| [Kazehaya395/lytrize_UI_redesign](https://github.com/Kazehaya395/lytrize_UI_redesign) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [kenzietann/pvzinjector](https://github.com/kenzietann/pvzinjector) | 0 | MITNC-1.0 | confirmed | C++ | Plant vs Zombie GOTY Edition Infinite Sun + No Cooldown Injector! |
-| [Kevinjiangnan/collaborative-de-ai-rewriting](https://github.com/Kevinjiangnan/collaborative-de-ai-rewriting) | 0 | MITNC-1.0 | declared | Python | 中文严谨与半正式书面语协作式去AI改写技能：保真为底线、脉络先于字词 |
-| [Kevinjiangnan/Truegrain](https://github.com/Kevinjiangnan/Truegrain) | 0 | MITNC-1.0 | declared | — | Truegrain — A dual-skill de-AI rewriting suite for formal Chinese prose. No blacklists, no colloquial wash. Hard facts locked, plain-text first. |
 | [kherrick/hacker-news](https://github.com/kherrick/hacker-news) | — | MITNC-1.0 | declared | — | — |
 | [kherrick/news-summary](https://github.com/kherrick/news-summary) | — | MITNC-1.0 | declared | — | — |
-| [KhomDev/no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers) | 0 | MITNC-1.0 | declared | Python | CPU-only AI contributor skill — ship real PRs, repros & reviews to open-weights AI repos from any laptop. No GPU, no gatekeepers. |
-| [Kiki2018888/showa-print-layer](https://github.com/Kiki2018888/showa-print-layer) | 0 | MITNC-1.0 | declared | JavaScript | 昭和图形：和纸、少色硬色与粗明朝排印的便携美术技能（MITNC-1.0） |
-| [kilworks/descent-of-writing](https://github.com/kilworks/descent-of-writing) | 0 | MITNC-1.0 | declared | Python | The 218 scripts of ISO 15924 drawn as one family tree, with each of Glottolog's 8,587 languages under the script it is written in. |
-| [kino-koki/SimplCore](https://github.com/kino-koki/SimplCore) | 0 | MITNC-1.0 | declared | Python | 纯谱卷积（SGC）序列架构研究实现：无注意力算子，训练走 FFT、推理走 O(1) IIR 流式；含纯度守卫、等预算对照与诚实边界 |
-| [kirafishy/exotic-classitem-wishlist](https://github.com/kirafishy/exotic-classitem-wishlist) | 0 | MITNC-1.0 | confirmed | — | — |
-| [KirisameRyan/airen](https://github.com/KirisameRyan/airen) | 0 | MITNC-1.0 | confirmed | Ren'Py | — |
+| [KhomDev/nosorry](https://github.com/KhomDev/nosorry) | — | MITNC-1.0 | confirmed | — | — |
+| [KhomDev/realism-gate](https://github.com/KhomDev/realism-gate) | — | MITNC-1.0 | confirmed | — | — |
+| [KhomDev/rugproof](https://github.com/KhomDev/rugproof) | — | MITNC-1.0 | confirmed | — | — |
+| [kilworks/twitch-chat-translator](https://github.com/kilworks/twitch-chat-translator) | — | MITNC-1.0 | declared | — | — |
 | [kiroshi-2077/shell-cassandra](https://github.com/kiroshi-2077/shell-cassandra) | — | MITNC-1.0 | confirmed | — | — |
 | [kkkamur07/active-opd](https://github.com/kkkamur07/active-opd) | — | MITNC-1.0 | declared | — | — |
 | [kkkamur07/cdtm-community-tool](https://github.com/kkkamur07/cdtm-community-tool) | — | MITNC-1.0 | declared | — | — |
@@ -1963,27 +2535,26 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [kkkamur07/slm-distill](https://github.com/kkkamur07/slm-distill) | — | MITNC-1.0 | confirmed | — | — |
 | [kkkamur07/TensorTonic-Solutions](https://github.com/kkkamur07/TensorTonic-Solutions) | — | MITNC-1.0 | declared | — | — |
 | [kkkk2323/droi](https://github.com/kkkk2323/droi) | — | MITNC-1.0 | confirmed | — | — |
-| [KnightChaser/gdtm](https://github.com/KnightChaser/gdtm) | 0 | MITNC-1.0 | confirmed | Go | Desktop application for transferring large ordinary binary files between a local Windows filesystem and Google Drive |
-| [knzdotdev/go-scrape-yourself](https://github.com/knzdotdev/go-scrape-yourself) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [koishi-lic/frost-violet-cat](https://github.com/koishi-lic/frost-violet-cat) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [kongtou20070406/BAAA](https://github.com/kongtou20070406/BAAA) | — | MITNC-1.0 | confirmed | — | — |
 | [kongtou20070406/Beyond-Sequential-Scanning](https://github.com/kongtou20070406/Beyond-Sequential-Scanning) | — | MITNC-1.0 | confirmed | — | — |
 | [kongtou20070406/FERN-350M-Chat](https://github.com/kongtou20070406/FERN-350M-Chat) | — | MITNC-1.0 | confirmed | — | — |
 | [kongtou20070406/FERN-Looped-LM](https://github.com/kongtou20070406/FERN-Looped-LM) | — | MITNC-1.0 | confirmed | — | — |
 | [kongtou20070406/magpie-obelisk-usage](https://github.com/kongtou20070406/magpie-obelisk-usage) | — | MITNC-1.0 | confirmed | — | — |
 | [kongtou20070406/proofline](https://github.com/kongtou20070406/proofline) | — | MITNC-1.0 | confirmed | — | — |
-| [KoushikDasika/BobsYourUncle](https://github.com/KoushikDasika/BobsYourUncle) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
-| [Ktclat/Neko-Frp-Launcher](https://github.com/Ktclat/Neko-Frp-Launcher) | 0 | MITNC-1.0 | confirmed | C# | ⚡ A lightweight, native, and high-performance GUI launcher for frp on Windows. Built with .NET 8. |
-| [kururin-ittyan/kosen_resisut_term_exam](https://github.com/kururin-ittyan/kosen_resisut_term_exam) | 0 | MITNC-1.0 | confirmed | — | — |
-| [kururin-ittyan/ReGatePRO7](https://github.com/kururin-ittyan/ReGatePRO7) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [KwanYuChuk/Google-Earth-Engine](https://github.com/KwanYuChuk/Google-Earth-Engine) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
+| [KoperPlie/Koisuru-Music](https://github.com/KoperPlie/Koisuru-Music) | — | MITNC-1.0 | confirmed | — | — |
+| [kostyk348/lost-tech-museum](https://github.com/kostyk348/lost-tech-museum) | — | MITNC-1.0 | confirmed | — | — |
+| [kvker/AiStepUniApp](https://github.com/kvker/AiStepUniApp) | — | MITNC-1.0 | confirmed | — | — |
+| [kvker/books](https://github.com/kvker/books) | — | MITNC-1.0 | confirmed | — | — |
+| [kvker/dsh-acw-plugin](https://github.com/kvker/dsh-acw-plugin) | — | MITNC-1.0 | confirmed | — | — |
+| [kvker/go_top](https://github.com/kvker/go_top) | — | MITNC-1.0 | confirmed | — | — |
+| [kvker/NaturalIdyllicCalmEscape](https://github.com/kvker/NaturalIdyllicCalmEscape) | — | MITNC-1.0 | confirmed | — | — |
+| [kwfcfc/wa-agent](https://github.com/kwfcfc/wa-agent) | — | MITNC-1.0 | declared | — | — |
 | [kyle0518/ai-course-labs](https://github.com/kyle0518/ai-course-labs) | — | MITNC-1.0 | confirmed | — | — |
 | [kyle0518/vlsi-course-labs](https://github.com/kyle0518/vlsi-course-labs) | — | MITNC-1.0 | confirmed | — | — |
-| [Kyrjzos/fanqie-author-extension](https://github.com/Kyrjzos/fanqie-author-extension) | 0 | MITNC-1.0 | declared | TypeScript | 面向番茄小说作者端的 Manifest V3 浏览器扩展：作品管理、草稿箱按章分卷计划与章节发布辅助（MITNC-1.0） |
-| [laroy-sh/obsidian-ai-link-summarizer](https://github.com/laroy-sh/obsidian-ai-link-summarizer) | 0 | MITNC-1.0 | declared | TypeScript | Right-click a URL or Markdown link in the editor and summarize it with Gemini, OpenAI, or Claude. |
+| [L0dyv/NewTab](https://github.com/L0dyv/NewTab) | — | MITNC-1.0 | declared | — | — |
 | [lastbattle/MapleLib](https://github.com/lastbattle/MapleLib) | — | MITNC-1.0 | confirmed | — | — |
 | [lastbattle/WzImg-MCP-Server](https://github.com/lastbattle/WzImg-MCP-Server) | — | MITNC-1.0 | confirmed | — | — |
-| [late-in-autumn/dsh-portable](https://github.com/late-in-autumn/dsh-portable) | 0 | MITNC-1.0 | confirmed | PowerShell | Turn DeepSeek Harness vendor-agnostic |
+| [lazhenyi/act](https://github.com/lazhenyi/act) | — | MITNC-1.0 | confirmed | — | — |
 | [ledmaster/AvitoSolution](https://github.com/ledmaster/AvitoSolution) | — | MITNC-1.0 | confirmed | — | — |
 | [ledmaster/clippy-adagrad](https://github.com/ledmaster/clippy-adagrad) | — | MITNC-1.0 | confirmed | — | — |
 | [ledmaster/english_tutorials](https://github.com/ledmaster/english_tutorials) | — | MITNC-1.0 | confirmed | — | — |
@@ -2002,21 +2573,9 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [ledmaster/tw-bert](https://github.com/ledmaster/tw-bert) | — | MITNC-1.0 | confirmed | — | — |
 | [ledmaster/unified-embeddings](https://github.com/ledmaster/unified-embeddings) | — | MITNC-1.0 | confirmed | — | — |
 | [leeeboo/stryd](https://github.com/leeeboo/stryd) | — | MITNC-1.0 | confirmed | — | — |
-| [LelandJin/Civ6-2K-Online-Fix](https://github.com/LelandJin/Civ6-2K-Online-Fix) | 0 | MITNC-1.0 | confirmed | C++ | Civilization VI 2K Online Fix (1.0.12.68 / 1.0.12.72 / 1.0.12.74) with 2K DNS/DoH/hosts & Mod Auto-Download repair, based on yeeesy/Civ6-2K-Online-Fix |
-| [LelandJin/geoip](https://github.com/LelandJin/geoip) | 0 | MITNC-1.0 | confirmed | — | — |
-| [LelandJin/ghosternus-id](https://github.com/LelandJin/ghosternus-id) | 0 | MITNC-1.0 | confirmed | JavaScript | Signed SSH public-key registry for Ghosternus ID |
-| [LelandJin/git_tutorial](https://github.com/LelandJin/git_tutorial) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [LelandJin/Yunzhizhuang_miniapp](https://github.com/LelandJin/Yunzhizhuang_miniapp) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [lemonhall/douban-del](https://github.com/lemonhall/douban-del) | 0 | MITNC-1.0 | declared | JavaScript | 批量删除豆瓣广播的工具，慎用，暂时只做了模拟删除功能，不能删除任何真正的广播 |
-| [lemonhall/dsh-calendar-dock](https://github.com/lemonhall/dsh-calendar-dock) | 0 | MITNC-1.0 | confirmed | JavaScript | DSH 右侧栏通用日历：月视图 + 当天事件 + 接下来；本地存储，Agent 也能加删勾（calendar_panel）。 |
-| [lemonhall/GodotUniversalIntentPlugin-Android](https://github.com/lemonhall/GodotUniversalIntentPlugin-Android) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
-| [lemonhall/jingziqi](https://github.com/lemonhall/jingziqi) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [lemonhall/machine_audio_rag](https://github.com/lemonhall/machine_audio_rag) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [lemonhall/Missile_Command](https://github.com/lemonhall/Missile_Command) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [lemonhall/novel](https://github.com/lemonhall/novel) | 0 | MITNC-1.0 | declared | GDScript | — |
-| [lemonhall/portix](https://github.com/lemonhall/portix) | 0 | MITNC-1.0 | declared | — | — |
-| [LeoHChen/boilerplate](https://github.com/LeoHChen/boilerplate) | 0 | MITNC-1.0 | confirmed | Shell | Boilerplate for all kinds |
-| [LeoHChen/story-contract-tool](https://github.com/LeoHChen/story-contract-tool) | 0 | MITNC-1.0 | confirmed | Go | A CLI tool to interact with Smart Contract on Story |
+| [legeling/skylines-map-kit](https://github.com/legeling/skylines-map-kit) | — | MITNC-1.0 | declared | — | — |
+| [LemonJuice95/flandre-bot-framework](https://github.com/LemonJuice95/flandre-bot-framework) | — | MITNC-1.0 | declared | — | — |
+| [LeoLin990405/livedub](https://github.com/LeoLin990405/livedub) | — | MITNC-1.0 | declared | — | — |
 | [LeoMengTCM/anyrouter-claude-code-proxy](https://github.com/LeoMengTCM/anyrouter-claude-code-proxy) | — | MITNC-1.0 | confirmed | — | — |
 | [LeoMengTCM/Bibliometric-Data-Consolidation-Tool](https://github.com/LeoMengTCM/Bibliometric-Data-Consolidation-Tool) | — | MITNC-1.0 | confirmed | — | — |
 | [LeoMengTCM/blunt-review](https://github.com/LeoMengTCM/blunt-review) | — | MITNC-1.0 | confirmed | — | — |
@@ -2024,34 +2583,21 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [LeoMengTCM/Leo-ROI-Zoom-Tool](https://github.com/LeoMengTCM/Leo-ROI-Zoom-Tool) | — | MITNC-1.0 | confirmed | — | — |
 | [LeoMengTCM/MockTrade](https://github.com/LeoMengTCM/MockTrade) | — | MITNC-1.0 | confirmed | — | — |
 | [LeoMengTCM/PERSIST](https://github.com/LeoMengTCM/PERSIST) | — | MITNC-1.0 | confirmed | — | — |
-| [LeonardSEO/ai-hairstyle-advisor](https://github.com/LeonardSEO/ai-hairstyle-advisor) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [LeonardSEO/Data-Preparation-and-Generation-for-LLM-Training](https://github.com/LeonardSEO/Data-Preparation-and-Generation-for-LLM-Training) | 0 | MITNC-1.0 | declared | Jupyter Notebook | Data Preparation and Generation for LLM Training |
-| [LeonardSEO/github-viral-launch](https://github.com/LeonardSEO/github-viral-launch) | 0 | MITNC-1.0 | declared | HTML | An agent skill that turns 16 launch checks into a stronger GitHub repo, real demos, and an organic growth plan. |
+| [leonlin21/pen-spinning](https://github.com/leonlin21/pen-spinning) | — | MITNC-1.0 | confirmed | — | — |
+| [leostudiooo/nerolisubs](https://github.com/leostudiooo/nerolisubs) | — | MITNC-1.0 | declared | — | — |
+| [leowzz/midbox](https://github.com/leowzz/midbox) | — | MITNC-1.0 | declared | — | — |
+| [letr007/letcode](https://github.com/letr007/letcode) | — | MITNC-1.0 | declared | — | — |
+| [Li-Lantao/ledgerloom](https://github.com/Li-Lantao/ledgerloom) | — | MITNC-1.0 | confirmed | — | — |
+| [liansishen/EasyTechnology](https://github.com/liansishen/EasyTechnology) | — | MITNC-1.0 | confirmed | — | — |
 | [lichenxicatapple-blip/dev-anywhere](https://github.com/lichenxicatapple-blip/dev-anywhere) | — | MITNC-1.0 | confirmed | — | — |
-| [lidongJMX/lottery-v3](https://github.com/lidongJMX/lottery-v3) | 0 | MITNC-1.0 | confirmed | Vue | — |
-| [lifeich1/zsrc](https://github.com/lifeich1/zsrc) | 0 | MITNC-1.0 | confirmed | Shell | My Scripts |
-| [LIghtJUNction/meter](https://github.com/LIghtJUNction/meter) | 0 | MITNC-1.0 | declared | Rust | Account, OAuth, resource access, and traffic billing service for SSMCP (MITNC-1.0) |
-| [lightning-goats/nsec_oracle](https://github.com/lightning-goats/nsec_oracle) | 0 | MITNC-1.0 | declared | Python | LNBits Nsec Bunker Extension - Centralized Nostr key vault and signing oracle for LNBits extensions |
-| [lightningbolts/3d-slicer](https://github.com/lightningbolts/3d-slicer) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [lightningbolts/click-split](https://github.com/lightningbolts/click-split) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
-| [lightningbolts/click-split-app](https://github.com/lightningbolts/click-split-app) | 0 | MITNC-1.0 | confirmed | Swift | — |
-| [lightningbolts/lightningbolts.github.io](https://github.com/lightningbolts/lightningbolts.github.io) | 0 | MITNC-1.0 | declared | — | — |
-| [lightningbolts/pathfinder](https://github.com/lightningbolts/pathfinder) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [lightningbolts/Project-Delta](https://github.com/lightningbolts/Project-Delta) | 0 | MITNC-1.0 | declared | Python | — |
-| [lijianqiao/pi-agent-rust](https://github.com/lijianqiao/pi-agent-rust) | 0 | MITNC-1.0 | declared | Rust | Rust reimplementation of the pi coding agent: terminal CLI, multi-provider LLM API, sessions, tools, and MCP. Compatible with original session, settings, and credential formats.pi 编码助手的 Rust 重写：终端 CLI、多模型 API、会话、工具与 MCP，兼容原版会话、设置与凭据格式。 |
-| [linces/delphi-lc214-cclasstrib-reforma-2027](https://github.com/linces/delphi-lc214-cclasstrib-reforma-2027) | 0 | MITNC-1.0 | declared | Pascal | Standalone Object Pascal (Delphi 10.3-13.2) unit for Brazil LC 214/2025 IBS/CBS cClassTrib table and 2026-2033 transition schedule (MITNC-1.0) |
-| [LingInXAC/hd2d-art-pipeline](https://github.com/LingInXAC/hd2d-art-pipeline) | 0 | MITNC-1.0 | declared | Python | Open-source HD-2D game art production rules, offline post-processing CLI, standalone Godot 4 shaders, and Agent Skill (MITNC-1.0) |
-| [linyuye/academic-report-workflow-skill](https://github.com/linyuye/academic-report-workflow-skill) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [linyuye/zhs_crawler](https://github.com/linyuye/zhs_crawler) | 0 | MITNC-1.0 | declared | Python | 智慧树视频爬虫 |
+| [lildanger/dsh-skin-win2000](https://github.com/lildanger/dsh-skin-win2000) | — | MITNC-1.0 | declared | — | — |
+| [lingyaochu/elenchus](https://github.com/lingyaochu/elenchus) | — | MITNC-1.0 | declared | — | — |
 | [ListeningPost/Conjur3Cad](https://github.com/ListeningPost/Conjur3Cad) | — | MITNC-1.0 | confirmed | — | — |
 | [ListeningPost/conspicuous-compilation](https://github.com/ListeningPost/conspicuous-compilation) | — | MITNC-1.0 | confirmed | — | — |
 | [ListeningPost/LP-Decision-Audio-12B](https://github.com/ListeningPost/LP-Decision-Audio-12B) | — | MITNC-1.0 | confirmed | — | — |
 | [ListeningPost/open-firmware-manager](https://github.com/ListeningPost/open-firmware-manager) | — | MITNC-1.0 | confirmed | — | — |
 | [ListeningPost/steadystate](https://github.com/ListeningPost/steadystate) | — | MITNC-1.0 | confirmed | — | — |
 | [ListeningPost/vibeline](https://github.com/ListeningPost/vibeline) | — | MITNC-1.0 | confirmed | — | — |
-| [liubaiqing/QuanEstimation-Agent](https://github.com/liubaiqing/QuanEstimation-Agent) | 0 | MITNC-1.0 | declared | TypeScript | Local quantum parameter-estimation research workbench with pi SDK, MCP, Julia and Markdown Wiki. MITNC-1.0 source-available license. |
-| [liudali333/muse-workflow](https://github.com/liudali333/muse-workflow) | 0 | MITNC-1.0 | declared | PHP | Self-hosted multimodal workflow editor and PHP backend \| 多模态工作流编辑器与管理后台 \| MITNC-1.0 |
-| [liuhuo23/tauri-plugin-polodb](https://github.com/liuhuo23/tauri-plugin-polodb) | 0 | MITNC-1.0 | declared | Rust | — |
 | [liuyejinghong/agy-hud](https://github.com/liuyejinghong/agy-hud) | — | MITNC-1.0 | confirmed | — | — |
 | [liuyejinghong/agy-localpilot](https://github.com/liuyejinghong/agy-localpilot) | — | MITNC-1.0 | declared | — | — |
 | [liuyejinghong/agy-relay](https://github.com/liuyejinghong/agy-relay) | — | MITNC-1.0 | declared | — | — |
@@ -2069,9 +2615,8 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [liuyejinghong/Tokly](https://github.com/liuyejinghong/Tokly) | — | MITNC-1.0 | confirmed | — | — |
 | [liuyejinghong/trade-autopsy](https://github.com/liuyejinghong/trade-autopsy) | — | MITNC-1.0 | declared | — | — |
 | [liuyejinghong/tripwire-bench-site](https://github.com/liuyejinghong/tripwire-bench-site) | — | MITNC-1.0 | confirmed | — | — |
-| [livewithchilichill/ccfacts](https://github.com/livewithchilichill/ccfacts) | 0 | MITNC-1.0 | declared | TypeScript | Turn schema-validated YAML fact repositories into static read-only JSON APIs with a built-in visual Infobox editor. |
-| [llianc62/NewsRadar](https://github.com/llianc62/NewsRadar) | 0 | MITNC-1.0 | declared | Python | — |
-| [LLzijian/codex-dsh-bridge](https://github.com/LLzijian/codex-dsh-bridge) | 0 | MITNC-1.0 | declared | JavaScript | Codex 与独立 DSH Desktop 协作，按项目复用会话、审批文件权限、恢复中断与验收交付。Windows · MITNC-1.0 |
+| [lixuelongbinhe-afk/novel-agent-studio](https://github.com/lixuelongbinhe-afk/novel-agent-studio) | — | MITNC-1.0 | confirmed | — | — |
+| [llxisdsh/const-api-public](https://github.com/llxisdsh/const-api-public) | — | MITNC-1.0 | confirmed | — | — |
 | [long2ice/alarmer](https://github.com/long2ice/alarmer) | — | MITNC-1.0 | declared | — | — |
 | [long2ice/asynch](https://github.com/long2ice/asynch) | — | MITNC-1.0 | declared | — | — |
 | [long2ice/asyncmy](https://github.com/long2ice/asyncmy) | — | MITNC-1.0 | declared | — | — |
@@ -2102,92 +2647,62 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [long2ice/synch](https://github.com/long2ice/synch) | — | MITNC-1.0 | declared | — | — |
 | [long2ice/trader](https://github.com/long2ice/trader) | — | MITNC-1.0 | declared | — | — |
 | [long2ice/xiaoai](https://github.com/long2ice/xiaoai) | — | MITNC-1.0 | declared | — | — |
-| [losdwind/beliski-ios](https://github.com/losdwind/beliski-ios) | 0 | MITNC-1.0 | declared | Swift | A note-taking app used to collect data for mobile sensors and do human behavior research |
-| [losdwind/hackstudio-lite](https://github.com/losdwind/hackstudio-lite) | 0 | MITNC-1.0 | declared | HTML | — |
-| [losdwind/social-king-expo](https://github.com/losdwind/social-king-expo) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [losdwind/unimetype-x402](https://github.com/losdwind/unimetype-x402) | 0 | MITNC-1.0 | declared | TypeScript | Solana x402 payments for the UnimeType pinyin-to-Chinese transliteration API. |
-| [losdwind/vue-aws-twitter-clone](https://github.com/losdwind/vue-aws-twitter-clone) | 0 | MITNC-1.0 | declared | JavaScript | — |
+| [LongMarch3174/CBAMPointNetpp](https://github.com/LongMarch3174/CBAMPointNetpp) | — | MITNC-1.0 | confirmed | — | — |
+| [LongMarch3174/GoLibrary](https://github.com/LongMarch3174/GoLibrary) | — | MITNC-1.0 | confirmed | — | — |
+| [LongMarch3174/MADDPG_TrafficLights](https://github.com/LongMarch3174/MADDPG_TrafficLights) | — | MITNC-1.0 | confirmed | — | — |
+| [LongMarch3174/Pocketuni_Sign](https://github.com/LongMarch3174/Pocketuni_Sign) | — | MITNC-1.0 | confirmed | — | — |
+| [LongMarch3174/WordsRecordProject](https://github.com/LongMarch3174/WordsRecordProject) | — | MITNC-1.0 | confirmed | — | — |
 | [lotar/dunno-engine](https://github.com/lotar/dunno-engine) | — | MITNC-1.0 | confirmed | — | — |
-| [Louistuis/zero-ocr](https://github.com/Louistuis/zero-ocr) | 0 | MITNC-1.0 | declared | Swift | Select any text on your Mac screen and it is on your clipboard; on-device OCR |
-| [lovedebug/Obsidian-Jian](https://github.com/lovedebug/Obsidian-Jian) | 0 | MITNC-1.1 | confirmed | TypeScript | 笺（Jian）Capture thoughts. Preserve context. |
 | [lpjiang97/dynamic-predictive-coding](https://github.com/lpjiang97/dynamic-predictive-coding) | — | MITNC-1.0 | confirmed | — | — |
 | [lpjiang97/Neural-Style-Transfer](https://github.com/lpjiang97/Neural-Style-Transfer) | — | MITNC-1.0 | confirmed | — | — |
 | [lpjiang97/SimpleDB](https://github.com/lpjiang97/SimpleDB) | — | MITNC-1.0 | confirmed | — | — |
 | [lpjiang97/slingsync](https://github.com/lpjiang97/slingsync) | — | MITNC-1.0 | confirmed | — | — |
 | [lpjiang97/sparse-coding](https://github.com/lpjiang97/sparse-coding) | — | MITNC-1.0 | confirmed | — | — |
+| [lqSky7/autoFormer](https://github.com/lqSky7/autoFormer) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/cua-sentinel](https://github.com/lqSky7/cua-sentinel) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/homework](https://github.com/lqSky7/homework) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/iphone-duo-macos-animation](https://github.com/lqSky7/iphone-duo-macos-animation) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/leetFeedback-extension](https://github.com/lqSky7/leetFeedback-extension) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/macbook-tilt-animation](https://github.com/lqSky7/macbook-tilt-animation) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/rowe](https://github.com/lqSky7/rowe) | — | MITNC-1.0 | declared | — | — |
+| [lqSky7/traverse-ios](https://github.com/lqSky7/traverse-ios) | — | MITNC-1.0 | declared | — | — |
+| [lsasw/my-awesome-stars](https://github.com/lsasw/my-awesome-stars) | — | MITNC-1.0 | declared | — | — |
 | [Lucas-promax/PrivacyGate](https://github.com/Lucas-promax/PrivacyGate) | — | MITNC-1.0 | confirmed | — | — |
-| [LUgABeEEE/bookmark-deleter](https://github.com/LUgABeEEE/bookmark-deleter) | 0 | MITNC-1.0 | declared | JavaScript | Dead-link bookmark cleaner for Chrome/Edge: scans, marks, and deletes only after two deliberate clicks. |
-| [LUgABeEEE/dsh-desktop-shell](https://github.com/LUgABeEEE/dsh-desktop-shell) | 0 | MITNC-1.0 | confirmed | TypeScript | DeepSeek Harness desktop OS integration plugin: native notifications, screenshot to session, clipboard watch, global hotkey. MIT. |
-| [LUgABeEEE/handrolled](https://github.com/LUgABeEEE/handrolled) | 0 | MITNC-1.0 | declared | Python | Hand-rolled, stdlib-only building blocks for agent tooling: CJK FTS5 search, WebDAV, network mounts, and import adapters. |
-| [LUgABeEEE/headshell-toolkit](https://github.com/LUgABeEEE/headshell-toolkit) | 0 | MITNC-1.0 | declared | Python | Headless Blender pipeline for parametric kigurumi head shells: parameter contract, shell construction, print checks, STL review renders. Tooling only — no design parameters. |
-| [LumiMod/Luminol-iOS](https://github.com/LumiMod/Luminol-iOS) | 0 | MITNC-1.0 | confirmed | Swift | Ultra-low-power iOS companion app for Luminol (LUMIX DC-S5 BLE geotagging & auto clock sync) |
 | [luojiaping/Operit-wiki](https://github.com/luojiaping/Operit-wiki) | — | MITNC-1.0 | confirmed | — | — |
-| [luoyeETH/mit2mitnc](https://github.com/luoyeETH/mit2mitnc) | 0 | MITNC-1.0 | declared | JavaScript | One-click web bot & CLI to migrate your GitHub MIT repos to MITNC (MIT + NO CLAUDE). |
-| [lwerden/beyond-funding-gap-unfccc](https://github.com/lwerden/beyond-funding-gap-unfccc) | 0 | MITNC-1.0 | confirmed | R | Data and code for the UNFCCC COP decision report content analysis in Löfqvist et al. (in review), Beyond the funding gap |
-| [lWonJunl/linux-terminal-recorder](https://github.com/lWonJunl/linux-terminal-recorder) | 0 | MITNC-1.0 | declared | Python | WSL 터미널 세션을 파노라마 PNG와 PDF로 기록하는 Windows용 Python 도구 |
-| [lWonJunl/my-study](https://github.com/lWonJunl/my-study) | 0 | MITNC-1.0 | declared | JavaScript | 개인 학습 저장소 |
-| [LYK-love/dotfiles-for-servers](https://github.com/LYK-love/dotfiles-for-servers) | 0 | MITNC-1.0 | confirmed | Shell | My config files to set up a new Linux server quickly |
-| [LYK-love/gpg-qr](https://github.com/LYK-love/gpg-qr) | 0 | MITNC-1.0 | confirmed | Python | Convert GnuPG (GPG) private keys to QR images for paper backup and recovery. 将 GnuPG（GPG）私钥转换为二维码，用于纸质备份与恢复。 |
-| [LYK-love/Machine-Learning-Basic](https://github.com/LYK-love/Machine-Learning-Basic) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | — |
-| [LYK-love/tiny-exp-scheduler](https://github.com/LYK-love/tiny-exp-scheduler) | 0 | MITNC-1.0 | confirmed | Rust | 轻量、显式的 tmux 单机实验调度器 / A lightweight, explicit tmux scheduler for single-machine experiments |
-| [LYK-love/voice-command-center](https://github.com/LYK-love/voice-command-center) | 0 | MITNC-1.0 | declared | TypeScript | 一个语音控制的浏览器 agent / a browser-based agent that listens to voice |
-| [lz-wang/m2h](https://github.com/lz-wang/m2h) | 0 | MITNC-1.0 | declared | TypeScript | A lightweight Markdown viewing and annotation tool, right in your browser. |
-| [lz-wang/tinysync](https://github.com/lz-wang/tinysync) | 0 | MITNC-1.0 | declared | Go | 带有WebUI的轻量级远程文件同步工具 |
-| [m11m/math](https://github.com/m11m/math) | 0 | MITNC-1.0 | confirmed | Lean | Solved math conjectures o algo |
-| [m1tsake/spatial-signal-visualizer](https://github.com/m1tsake/spatial-signal-visualizer) | 0 | MITNC-1.0 | declared | C# | 空间信号可视化 · Windows 多通道电压记录回放与可视化工具 |
+| [lz-wang/homelab-panel](https://github.com/lz-wang/homelab-panel) | — | MITNC-1.0 | declared | — | — |
 | [M2artiD/flowith-mcp](https://github.com/M2artiD/flowith-mcp) | — | MITNC-1.0 | confirmed | — | — |
 | [M2artiD/flowith-terminal-agent](https://github.com/M2artiD/flowith-terminal-agent) | — | MITNC-1.0 | confirmed | — | — |
 | [M2artiD/M2artiD.github.io](https://github.com/M2artiD/M2artiD.github.io) | — | MITNC-1.0 | confirmed | — | — |
 | [M2artiD/pis](https://github.com/M2artiD/pis) | — | MITNC-1.0 | confirmed | — | — |
 | [M2artiD/pis-harness](https://github.com/M2artiD/pis-harness) | — | MITNC-1.0 | confirmed | — | — |
-| [M2artiD/vigil](https://github.com/M2artiD/vigil) | 0 | MITNC-1.0 | confirmed | Python | Evidence-gated autonomous research harness for Claude Code — a Stop-hook that blocks premature completion, file-backed task/context state, and a self-pacing orchestrator. Local profile needs only Python + the Claude CLI. |
+| [ma4ypic4y/bee-lean](https://github.com/ma4ypic4y/bee-lean) | — | MITNC-1.0 | declared | — | — |
+| [Mad-Deecent/wsp-quantum](https://github.com/Mad-Deecent/wsp-quantum) | — | MITNC-1.0 | declared | — | — |
 | [MaggotHATE/Llama_chat](https://github.com/MaggotHATE/Llama_chat) | — | MITNC-1.0 | confirmed | — | — |
+| [MagicianEW/BaseballManager](https://github.com/MagicianEW/BaseballManager) | — | MITNC-1.0 | confirmed | — | — |
+| [MagicianEW/netsentry](https://github.com/MagicianEW/netsentry) | — | MITNC-1.0 | confirmed | — | — |
+| [Magiclovekorean/dotfiles](https://github.com/Magiclovekorean/dotfiles) | — | MITNC-1.0 | confirmed | — | — |
 | [mahmoudimus/feed](https://github.com/mahmoudimus/feed) | — | MITNC-1.0 | declared | — | — |
 | [Makk9609/dsh-find-viewer](https://github.com/Makk9609/dsh-find-viewer) | — | MITNC-1.0 | confirmed | — | — |
+| [Makk9609/dsh-jobs-durable](https://github.com/Makk9609/dsh-jobs-durable) | — | MITNC-1.0 | declared | — | — |
 | [Makk9609/dsh-send-lock](https://github.com/Makk9609/dsh-send-lock) | — | MITNC-1.0 | confirmed | — | — |
 | [Makk9609/dsh-session-mark](https://github.com/Makk9609/dsh-session-mark) | — | MITNC-1.0 | confirmed | — | — |
 | [Makk9609/Stellaris-Proper-Names-Back-to-English](https://github.com/Makk9609/Stellaris-Proper-Names-Back-to-English) | — | MITNC-1.0 | confirmed | — | — |
-| [MarionLiew/bip39-24words](https://github.com/MarionLiew/bip39-24words) | 0 | MITNC-1.0 | declared | Python | BIP-39 24 词助记词生成工具（MITNC-1.0） |
+| [marcogll/ap_pos](https://github.com/marcogll/ap_pos) | — | MITNC-1.0 | declared | — | — |
+| [marcogll/portfolio_mg](https://github.com/marcogll/portfolio_mg) | — | MITNC-1.0 | declared | — | — |
+| [marcogll/scripts_mg](https://github.com/marcogll/scripts_mg) | — | MITNC-1.0 | declared | — | — |
+| [mark9804/blog](https://github.com/mark9804/blog) | — | MITNC-1.0 | confirmed | — | — |
 | [mark9804/computer-history-mcp](https://github.com/mark9804/computer-history-mcp) | — | MITNC-1.0 | confirmed | — | — |
-| [markus-kb/fliptrix](https://github.com/markus-kb/fliptrix) | 0 | MITNC-1.0 | confirmed | TypeScript | A multi-monitor Tauri screensaver that renders live X content in Matrix and split-flap modes. |
-| [markus-kb/myna-iryohi-to-tax](https://github.com/markus-kb/myna-iryohi-to-tax) | 0 | MITNC-1.0 | confirmed | TypeScript | マイナポータルの医療費CSVを国税庁の医療費集計フォーム用TSVに変換するCLIツール |
-| [markus-kb/oc-plugin-llm-pricing](https://github.com/markus-kb/oc-plugin-llm-pricing) | 0 | MITNC-1.0 | confirmed | TypeScript | A lightweight OpenCode plugin for tracking model costs and context at a glance, fetching OpenRouter data on demand, and surfacing the last 3 models used per mode directly in the TUI sidebar. |
-| [markus-kb/oc-skill-browse-history](https://github.com/markus-kb/oc-skill-browse-history) | 0 | MITNC-1.0 | confirmed | PowerShell | Windows-native OpenCode skill for browsing local history (sessions, messages, plans, and diffs) with read-only access and PowerShell-first workflows. |
-| [martialsystems/amadeus-overlay](https://github.com/martialsystems/amadeus-overlay) | 0 | MITNC-1.0 | declared | TypeScript | Steins;Gate Live2D desktop overlay |
-| [martialsystems/fly_pong](https://github.com/martialsystems/fly_pong) | 0 | MITNC-1.0 | declared | Python | Can a fruit fly’s built-in visual motion detectors play Pong? |
-| [maskull42/concordance-demo](https://github.com/maskull42/concordance-demo) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [maskull42/habitica-skill](https://github.com/maskull42/habitica-skill) | 0 | MITNC-1.0 | confirmed | Python | Manage a Habitica account from Claude through a Claude Code skill, plugin, and MCP server. |
-| [maskull42/MARS-bench-stats](https://github.com/maskull42/MARS-bench-stats) | 0 | MITNC-1.0 | confirmed | Python | Statistical replication package for MARS-Bench, an agentic digital-humanities LLM benchmark: publication-safe data, analysis code, and measurement outputs. Zenodo-archived. |
-| [maskull42/minsky](https://github.com/maskull42/minsky) | 0 | MITNC-1.0 | confirmed | Python | Sequential, multi-CLI adversarial-audit harness for high-stakes scholarly work. Triangulates Claude Code, Codex CLI, and OpenCode in a 4-step deliberation chain with stable expert personas, persistent SQLite audit history, and a self-consistency hallucination check. |
-| [MatsumotoMorami/IIDXRandomPractice](https://github.com/MatsumotoMorami/IIDXRandomPractice) | 0 | MITNC-1.0 | confirmed | C++ | Local RANDOM lane layouts for IIDX 34 ZINRAI 010-1027 |
-| [MatsumotoMorami/roundkeys](https://github.com/MatsumotoMorami/roundkeys) | 0 | MITNC-1.0 | confirmed | Rust | Windows rhythm-game input visualizer with a transparent OBS browser overlay |
-| [MatsumotoMorami/XYwow-server](https://github.com/MatsumotoMorami/XYwow-server) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [matthewprotti/declaude](https://github.com/matthewprotti/declaude) | 0 | MITNC-1.0 | declared | Python | Offline Claude policy checks and opt-out rules for robots.txt, AWS WAF, Cloudflare, nginx and Caddy. Source-available under MITNC-1.0. |
-| [mauricedesaxe/burebistas-dacia](https://github.com/mauricedesaxe/burebistas-dacia) | 0 | MITNC-1.0 | declared | JavaScript | An offline, interactive Three.js atlas of Burebista's Dacia and modern geography |
-| [MC-Oruc/TextureGeneration](https://github.com/MC-Oruc/TextureGeneration) | 0 | MITNC-1.0 | confirmed | Python | Reusable Unreal Editor Python tools for deterministic texture generation and import |
-| [mcittkmims/land-gis](https://github.com/mcittkmims/land-gis) | 0 | MITNC-1.0 | declared | Python | Land GIS Moldova — land-for-sale aggregator with PostGIS cadastral parcel boundaries, price history, and duplicate grouping |
-| [mcxiaochenn/ai-trainer-quiz](https://github.com/mcxiaochenn/ai-trainer-quiz) | 0 | MITNC-1.0 | confirmed | Svelte | 人工智能训练师（三级/高级工）刷题工作台 — Astro 5 + Svelte 5 + Dusklight 磨砂玻璃，含 900 题统一勘误、全量带答案题库阅览、错题永久归档沉淀与模拟考（MITNC-1.0） |
-| [Mehver/FlightArchive](https://github.com/Mehver/FlightArchive) | 0 | MITNC-1.0 | confirmed | TypeScript | Self-hosted flight archive for organizing flight history, boarding passes, airlines, airports, aircraft, and related documents. |
-| [MemoKing34/zsh-lsd](https://github.com/MemoKing34/zsh-lsd) | 0 | MITNC-1.0 | confirmed | Shell | — |
-| [MengerWen/DDA3020-Projects-Jie-Menger-Wen](https://github.com/MengerWen/DDA3020-Projects-Jie-Menger-Wen) | 0 | MITNC-1.0 | declared | Jupyter Notebook | Here are all the codes and reports of my Projects in the DDA3020 course. All Projects are implemented using Python. The scores of my four Projects are all full marks. |
-| [Mengzeovo/dsh-pi-link](https://github.com/Mengzeovo/dsh-pi-link) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness 插件：把 pi coding agent 的模型接进 DSH（pi 桥） |
-| [Mengzeovo/dsh-t3-html-render](https://github.com/Mengzeovo/dsh-t3-html-render) | 0 | MITNC-1.0 | declared | — | Standalone dual-side DeepSeek Harness plugin for T3-style inline HTML rendering |
-| [Mengzeovo/pi-vscode](https://github.com/Mengzeovo/pi-vscode) | 0 | MITNC-1.0 | declared | JavaScript | 在 VS Code Chat 中使用 Pi 编码代理 |
-| [Mengzeovo/Project-Architecture-Visualization](https://github.com/Mengzeovo/Project-Architecture-Visualization) | 0 | MITNC-1.0 | declared | Python | — |
-| [mevarx/Pulse](https://github.com/mevarx/Pulse) | 0 | MITNC-1.0 | confirmed | Go | TUI Framework in Go, 0 Dependencies  |
-| [MFSCV/meridian](https://github.com/MFSCV/meridian) | 0 | MITNC-1.0 | declared | JavaScript | Open-source market charting workspace that runs in the browser: charts, drawing tools, indicators, layouts, alerts, replay and a screener. Simulated data. |
-| [MFSCV/seo-geo-system](https://github.com/MFSCV/seo-geo-system) | 0 | MITNC-1.0 | confirmed | Python | Open SEO, GEO and AEO skill, orchestrator and specialist specifications, offline audit tools, evidence contracts and implementation roadmap. |
-| [MFSCV/TriX](https://github.com/MFSCV/TriX) | 0 | MITNC-1.0 | declared | JavaScript | TriX: cross-platform orchestration language specification, environment configurator, agent design and MCP integration requirements. |
+| [Masterxilo/ExportTable](https://github.com/Masterxilo/ExportTable) | — | MITNC-1.0 | declared | — | — |
 | [michaeldeblok/CIS-controls-checker](https://github.com/michaeldeblok/CIS-controls-checker) | — | MITNC-1.0 | confirmed | — | — |
 | [michaeldeblok/PowerShell_Scripts](https://github.com/michaeldeblok/PowerShell_Scripts) | — | MITNC-1.0 | confirmed | — | — |
 | [michaellee8/ifdariowin](https://github.com/michaellee8/ifdariowin) | — | MITNC-1.0 | confirmed | — | — |
-| [Micuks/handheld-opt-decky](https://github.com/Micuks/handheld-opt-decky) | 0 | MITNC-1.0 | declared | Python | Adaptive focus-aware TDP, voltage-knee telemetry, thermal guard & safe DX12 VKD3D Decky plugin for SteamOS/Bazzite handhelds (MITNC-1.0) |
-| [Milkywayna/swjtu-course-helpers](https://github.com/Milkywayna/swjtu-course-helpers) | 0 | MITNC-1.0 | declared | JavaScript | SWJTU 扬华学堂 (yhxt) & 实验室安全考试平台 (lses) 课程辅助用户脚本集合 \| Licensed under MITNC-1.0 (No Claude) |
+| [Michaol/euserv-renewal-bot](https://github.com/Michaol/euserv-renewal-bot) | — | MITNC-1.0 | declared | — | — |
+| [mimimaster/piwin](https://github.com/mimimaster/piwin) | — | MITNC-1.0 | declared | — | — |
 | [minglu6/botbus](https://github.com/minglu6/botbus) | — | MITNC-1.0 | confirmed | — | — |
 | [minglu6/dsh-android](https://github.com/minglu6/dsh-android) | — | MITNC-1.0 | confirmed | — | — |
 | [minglu6/dsh-provider-qoder](https://github.com/minglu6/dsh-provider-qoder) | — | MITNC-1.0 | confirmed | — | — |
 | [minglu6/pi-android](https://github.com/minglu6/pi-android) | — | MITNC-1.0 | confirmed | — | — |
-| [missdeer/WinCopy](https://github.com/missdeer/WinCopy) | 0 | MITNC-1.0 | confirmed | C++ | WinCopy |
+| [Miusfel/padflow](https://github.com/Miusfel/padflow) | — | MITNC-1.0 | declared | — | — |
 | [mmorri/archmuse](https://github.com/mmorri/archmuse) | — | MITNC-1.0 | confirmed | — | — |
 | [mmorri/cuda-demux](https://github.com/mmorri/cuda-demux) | — | MITNC-1.0 | confirmed | — | — |
 | [mmorri/gun_haskell](https://github.com/mmorri/gun_haskell) | — | MITNC-1.0 | confirmed | — | — |
@@ -2204,35 +2719,23 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [mmorri/stupdf](https://github.com/mmorri/stupdf) | — | MITNC-1.0 | confirmed | — | — |
 | [mmorri/thoughtful-ai-agent](https://github.com/mmorri/thoughtful-ai-agent) | — | MITNC-1.0 | confirmed | — | — |
 | [mmorri/wmaps](https://github.com/mmorri/wmaps) | — | MITNC-1.0 | confirmed | — | — |
-| [mohammadshamma/monitor-internet](https://github.com/mohammadshamma/monitor-internet) | 0 | MITNC-1.0 | declared | Go | Continuously monitors internet connection health on macOS and attributes each outage to your equipment, your ISP's line, or their upstream transit. |
-| [mokou1207/darkest-dungeon-mod-tool](https://github.com/mokou1207/darkest-dungeon-mod-tool) | 0 | MITNC-1.0 | declared | C# | 基于 Steam 创意工坊《Darkest Dungeon 存档Mod设置工具》(3299665711) 改进、由 DeepSeek 全程完成的非官方 Mod 管理器（v2.2.0：冲突检测 / 撤销重做 / MITNC-1.0 许可） |
-| [Momoko-Ayase/Fraude](https://github.com/Momoko-Ayase/Fraude) | 0 | MITNC-1.0 | confirmed | TeX | Fraude 6 family, Banthropic's latest refusal models |
 | [moruku36/tech-research-notes](https://github.com/moruku36/tech-research-notes) | — | MITNC-1.0 | declared | — | — |
-| [mrjavadseydi/lua-resty-retry-budget](https://github.com/mrjavadseydi/lua-resty-retry-budget) | 0 | MITNC-1.0 | confirmed | Lua | Retry budgets and hedged requests for OpenResty |
 | [muhammadyusuf-kurbonov/aabdumavlon-bot-splitter](https://github.com/muhammadyusuf-kurbonov/aabdumavlon-bot-splitter) | — | MITNC-1.0 | confirmed | — | — |
 | [muhammadyusuf-kurbonov/anti-delay](https://github.com/muhammadyusuf-kurbonov/anti-delay) | — | MITNC-1.0 | confirmed | — | — |
 | [muhammadyusuf-kurbonov/cash-debt-and-loans](https://github.com/muhammadyusuf-kurbonov/cash-debt-and-loans) | — | MITNC-1.0 | confirmed | — | — |
 | [muhammadyusuf-kurbonov/claude-dcp](https://github.com/muhammadyusuf-kurbonov/claude-dcp) | — | MITNC-1.0 | confirmed | — | — |
-| [muhammadyusuf-kurbonov/DebtBook](https://github.com/muhammadyusuf-kurbonov/DebtBook) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
-| [muhammadyusuf-kurbonov/HoReCa](https://github.com/muhammadyusuf-kurbonov/HoReCa) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
-| [muhammadyusuf-kurbonov/PharmaBook](https://github.com/muhammadyusuf-kurbonov/PharmaBook) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
-| [mzbac/qwen.image2.1](https://github.com/mzbac/qwen.image2.1) | 0 | MITNC-1.0 | declared | Swift | — |
-| [Na2Cr2O7/SuperManure-plugin](https://github.com/Na2Cr2O7/SuperManure-plugin) | 0 | MITNC-1.0 | confirmed | Python | 一个以 tick 驱动的消化道/排泄模拟原型：食物进入餐桌 → 逐口进食 → 胃内 FIFO 消化 → 大肠内产气、失水、产粪臭素、整理与排出 → 厕所/失禁/冲水结算。所有状态都由数值驱动。 具有跨 Agent 框架复用的组件 |
-| [naas1201/axon](https://github.com/naas1201/axon) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
-| [nagisanzenin/AESTHETIC-SCIENCE](https://github.com/nagisanzenin/AESTHETIC-SCIENCE) | 0 | MITNC-1.0 | confirmed | Python | Impress the eye. Inform the mind. An agent skill for scientific figures, reports and data stories with visual taste and verifiable evidence. |
-| [nagisanzenin/claude-code-code-reviewer-plugin](https://github.com/nagisanzenin/claude-code-code-reviewer-plugin) | 0 | MITNC-1.0 | declared | — | Claude Code Plugin: Architecture conformance, code quality, security, and performance review with auto-fix capabilities |
-| [nagisanzenin/claude-code-data-scientist-plugin](https://github.com/nagisanzenin/claude-code-data-scientist-plugin) | 0 | MITNC-1.0 | declared | — | Claude Code Plugin: AI/ML/LLM optimization — prompt engineering, token optimization, A/B testing, scientific studies |
-| [nagisanzenin/content-cannon](https://github.com/nagisanzenin/content-cannon) | 0 | MITNC-1.0 | confirmed | Python | Cross-platform content distribution CLI — generate LLM-powered content and publish to 10+ platforms from your terminal |
-| [nagisanzenin/lemma-zero](https://github.com/nagisanzenin/lemma-zero) | 0 | MITNC-1.0 | confirmed | Python | Zero-cheat formal verification guardrail, vstd lemma search, and kernel-sandboxed VeruSAGE-Bench eval harness for Verus Rust coding agents. |
+| [mxr612/blog-studio](https://github.com/mxr612/blog-studio) | — | MITNC-1.0 | declared | — | — |
+| [myzjc/agy-pill](https://github.com/myzjc/agy-pill) | — | MITNC-1.0 | declared | — | — |
 | [nagisanzenin/mitnc-pulse](https://github.com/nagisanzenin/mitnc-pulse) | — | MITNC-1.0 | declared | — | — |
-| [nagisanzenin/qwenpaw-production-grade-plugin](https://github.com/nagisanzenin/qwenpaw-production-grade-plugin) | 0 | MITNC-1.0 | declared | Python | production grade but for qwenpaw! |
-| [Namelessying/ai-timeline](https://github.com/Namelessying/ai-timeline) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [Namelessying/namelessying](https://github.com/Namelessying/namelessying) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [Namelessying/ying_home_page](https://github.com/Namelessying/ying_home_page) | 0 | MITNC-1.0 | confirmed | HTML | 我的个人网站，欢迎浏览=w= |
-| [NaturalSelect/SystemLibrary](https://github.com/NaturalSelect/SystemLibrary) | 0 | MITNC-1.0 | confirmed | TypeScript | — |
+| [nailong-hub/OpenConverter](https://github.com/nailong-hub/OpenConverter) | — | MITNC-1.0 | declared | — | — |
+| [Nana7mi0721/anima-style-lora-caption](https://github.com/Nana7mi0721/anima-style-lora-caption) | — | MITNC-1.0 | confirmed | — | — |
+| [Nana7mi0721/anima-style-lora-workflow-bundle](https://github.com/Nana7mi0721/anima-style-lora-workflow-bundle) | — | MITNC-1.0 | confirmed | — | — |
+| [Nana7mi0721/astrbot-multisim-connect](https://github.com/Nana7mi0721/astrbot-multisim-connect) | — | MITNC-1.0 | confirmed | — | — |
+| [Nana7mi0721/dsh-comfyui-agent](https://github.com/Nana7mi0721/dsh-comfyui-agent) | — | MITNC-1.0 | confirmed | — | — |
+| [Nana7mi0721/macos-27-ui-design](https://github.com/Nana7mi0721/macos-27-ui-design) | — | MITNC-1.0 | confirmed | — | — |
+| [NanmiCoder/open-image-prompts](https://github.com/NanmiCoder/open-image-prompts) | — | MITNC-1.0 | confirmed | — | — |
 | [ncclab-sustech/BrainFLORA](https://github.com/ncclab-sustech/BrainFLORA) | — | MITNC-1.0 | confirmed | — | — |
 | [ncclab-sustech/MindPilot](https://github.com/ncclab-sustech/MindPilot) | — | MITNC-1.0 | confirmed | — | — |
-| [Neal-Liu-Ziyi/ChemMind](https://github.com/Neal-Liu-Ziyi/ChemMind) | 0 | MITNC-1.0 | confirmed | JavaScript | ChemMind is a multi-agent AI platform for chemical reaction discovery, integrating literature retrieval, persistent memory, substrate prioritization, experimental design and reaction optimization through human–AI collaboration. |
 | [Nedian0Brien/ARES](https://github.com/Nedian0Brien/ARES) | — | MITNC-1.0 | confirmed | — | — |
 | [Nedian0Brien/ARIS](https://github.com/Nedian0Brien/ARIS) | — | MITNC-1.0 | declared | — | — |
 | [Nedian0Brien/hwpx-genai-template-agent](https://github.com/Nedian0Brien/hwpx-genai-template-agent) | — | MITNC-1.0 | declared | — | — |
@@ -2245,34 +2748,22 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Nedian0Brien/research_dashboard](https://github.com/Nedian0Brien/research_dashboard) | — | MITNC-1.0 | confirmed | — | — |
 | [Nedian0Brien/small-to-big-rag-chunker](https://github.com/Nedian0Brien/small-to-big-rag-chunker) | — | MITNC-1.0 | confirmed | — | — |
 | [Nedian0Brien/VocaLoop](https://github.com/Nedian0Brien/VocaLoop) | — | MITNC-1.0 | confirmed | — | — |
-| [nefr0/Amaze-Bot](https://github.com/nefr0/Amaze-Bot) | 0 | MITNC-1.0 | confirmed | — | A framework for autonomous land rovers with loads of features |
-| [nefr0/esoteric-skills](https://github.com/nefr0/esoteric-skills) | 0 | MITNC-1.0 | confirmed | HTML | — |
-| [nefr0/github-card](https://github.com/nefr0/github-card) | 0 | MITNC-1.0 | declared | JavaScript | Basic react app to start learning react |
-| [nefr0/harden-vps](https://github.com/nefr0/harden-vps) | 0 | MITNC-1.0 | confirmed | Shell | One-command Linux VPS security hardening (Debian): Docker-safe nftables firewall, key-only SSH, fail2ban, Falco, ClamAV, Trivy, Tailscale, supply-chain malware checks. npx harden-vps |
-| [nefr0/kanoon-mera-kawach](https://github.com/nefr0/kanoon-mera-kawach) | 0 | MITNC-1.0 | declared | JavaScript | Making legislation accessible to masses |
-| [nefr0/llm-training-kata](https://github.com/nefr0/llm-training-kata) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [nefr0/nefr0](https://github.com/nefr0/nefr0) | 0 | MITNC-1.0 | confirmed | — | AI tools, automation, and things I am building. |
-| [nefr0/pr-evidence](https://github.com/nefr0/pr-evidence) | 0 | MITNC-1.0 | confirmed | Python | Before/after architecture diagrams from JSON specs (HTML + libavoid + Playwright) and a PR evidence guard for coding agents |
-| [nefr0/python-auto-req](https://github.com/nefr0/python-auto-req) | 0 | MITNC-1.0 | confirmed | Python | Identifies dependencies from your project and adds them to requirements.txt automatically.  |
-| [nefr0/react-number-game](https://github.com/nefr0/react-number-game) | 0 | MITNC-1.0 | declared | JavaScript | Basic number game to learn react |
 | [negativegluon/COM](https://github.com/negativegluon/COM) | — | MITNC-1.0 | confirmed | — | — |
 | [negativegluon/dsh-cordis-panel-tools](https://github.com/negativegluon/dsh-cordis-panel-tools) | — | MITNC-1.0 | confirmed | — | — |
 | [negativegluon/dsh-cxsm](https://github.com/negativegluon/dsh-cxsm) | — | MITNC-1.0 | confirmed | — | — |
 | [negativegluon/genai2agent-relay](https://github.com/negativegluon/genai2agent-relay) | — | MITNC-1.0 | confirmed | — | — |
 | [negativegluon/Model-training-noticer](https://github.com/negativegluon/Model-training-noticer) | — | MITNC-1.0 | confirmed | — | — |
 | [negativegluon/qq_legendary_bot](https://github.com/negativegluon/qq_legendary_bot) | — | MITNC-1.0 | confirmed | — | — |
+| [nejcm/omarchy-timers](https://github.com/nejcm/omarchy-timers) | — | MITNC-1.0 | declared | — | — |
+| [nejcm/surveysmith](https://github.com/nejcm/surveysmith) | — | MITNC-1.0 | confirmed | — | — |
 | [Neko-Yukari/aria2-mcp](https://github.com/Neko-Yukari/aria2-mcp) | — | MITNC-1.0 | confirmed | — | — |
 | [Neko-Yukari/docx-design-skill](https://github.com/Neko-Yukari/docx-design-skill) | — | MITNC-1.0 | confirmed | — | — |
 | [Neko-Yukari/loadmoreonce](https://github.com/Neko-Yukari/loadmoreonce) | — | MITNC-1.0 | confirmed | — | — |
 | [Neko-Yukari/marlproject](https://github.com/Neko-Yukari/marlproject) | — | MITNC-1.0 | confirmed | — | — |
 | [Neko-Yukari/RimLumen](https://github.com/Neko-Yukari/RimLumen) | — | MITNC-1.0 | declared | — | — |
 | [Neko-Yukari/tripo-studio-mcp](https://github.com/Neko-Yukari/tripo-studio-mcp) | — | MITNC-1.0 | confirmed | — | — |
-| [nekoside-dev/Feather](https://github.com/nekoside-dev/Feather) | 0 | MITNC-1.0 | confirmed | C++ | — |
 | [neon9809/fnos-dashboard](https://github.com/neon9809/fnos-dashboard) | — | MITNC-1.0 | confirmed | — | — |
 | [NeonStarrySky/NeonEngine](https://github.com/NeonStarrySky/NeonEngine) | — | MITNC-1.0 | confirmed | — | — |
-| [Nessuno6/photo-guesser](https://github.com/Nessuno6/photo-guesser) | 0 | MITNC-1.0 | confirmed | Kotlin | GeoGuessr-style Android party game played with your own photos (One UI style, tablet host, phones join by QR) |
-| [newdee/scoop-bucket](https://github.com/newdee/scoop-bucket) | 0 | MITNC-1.0 | confirmed | — | Scoop bucket for newdee's programs: unifyterm |
-| [newdee/ut-plugins](https://github.com/newdee/ut-plugins) | 0 | MITNC-1.0 | confirmed | Rust | UnifyTerm plugins: the plugin collection for UnifyTerm (github.com/newdee/unifyterm).  |
 | [newjordan/AI_Exterior_Visualizer](https://github.com/newjordan/AI_Exterior_Visualizer) | — | MITNC-1.0 | declared | — | — |
 | [newjordan/angelX](https://github.com/newjordan/angelX) | — | MITNC-1.0 | declared | — | — |
 | [newjordan/BlockN](https://github.com/newjordan/BlockN) | — | MITNC-1.0 | declared | — | — |
@@ -2293,7 +2784,6 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [newjordan/lagunaB70](https://github.com/newjordan/lagunaB70) | — | MITNC-1.0 | declared | — | — |
 | [newjordan/mainline](https://github.com/newjordan/mainline) | — | MITNC-1.0 | declared | — | — |
 | [newjordan/memory-sovereignty-hackathon](https://github.com/newjordan/memory-sovereignty-hackathon) | — | MITNC-1.0 | confirmed | — | — |
-| [newjordan/museB70](https://github.com/newjordan/museB70) | 0 | MITNC-1.0 | confirmed | Python | Validated Muse Glimmer 30B serving stack for Intel Arc Pro B70 |
 | [newjordan/myradio](https://github.com/newjordan/myradio) | — | MITNC-1.0 | declared | — | — |
 | [newjordan/NexN2-B70-Turbo](https://github.com/newjordan/NexN2-B70-Turbo) | — | MITNC-1.0 | confirmed | — | — |
 | [newjordan/omaradio](https://github.com/newjordan/omaradio) | — | MITNC-1.0 | declared | — | — |
@@ -2312,95 +2802,48 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [NikolaFC/agent-mesh](https://github.com/NikolaFC/agent-mesh) | — | MITNC-1.0 | confirmed | — | — |
 | [NikolaFC/memory-pyramid-architecture](https://github.com/NikolaFC/memory-pyramid-architecture) | — | MITNC-1.0 | confirmed | — | — |
 | [nnnmouse/steamcleaner](https://github.com/nnnmouse/steamcleaner) | — | MITNC-1.0 | confirmed | — | — |
-| [noahhhi/SlayTheSpire-Modern-macOS-support](https://github.com/noahhhi/SlayTheSpire-Modern-macOS-support) | 0 | MITNC-1.0 | confirmed | Shell | — |
 | [nodecook/agent](https://github.com/nodecook/agent) | — | MITNC-1.0 | declared | — | — |
-| [nomoat/H3-omni](https://github.com/nomoat/H3-omni) | 0 | MITNC-1.0 | confirmed | C | Native MiniMax-H3 inference in C/CUDA for NVIDIA GPUs: original H3, FastH3, and live generation. Built on antirez/h3.c. |
-| [nomoat/impo](https://github.com/nomoat/impo) | 0 | MITNC-1.0 | confirmed | JavaScript | tmux is everything — one session across local, web, and mobile |
-| [nomoat/nextjs-turso-dashboard](https://github.com/nomoat/nextjs-turso-dashboard) | 0 | MITNC-1.0 | confirmed | TypeScript | A polished Next.js dashboard template with Turso SQLite, featuring full CRUD operations for product management |
-| [nomoat/tmax-toolkit](https://github.com/nomoat/tmax-toolkit) | 0 | MITNC-1.0 | confirmed | JavaScript | T-MAX essential toolkit: cross-machine agent control, mobile clients, and a searchable tmux window picker. |
-| [nomoat/tmux-mobile-mobile](https://github.com/nomoat/tmux-mobile-mobile) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [noneleon/QuantLab](https://github.com/noneleon/QuantLab) | 0 | MITNC-1.0 | confirmed | Rust | Local Rust millisecond quantitative research, backtesting, optimization & paper trading workstation (QuantConnect parity) |
-| [norobb/ratv2](https://github.com/norobb/ratv2) | 0 | MITNC-1.0 | declared | Python | — |
-| [Nouchipri/bilibili_live_emoticon_helper](https://github.com/Nouchipri/bilibili_live_emoticon_helper) | 0 | MITNC-1.0 | declared | TypeScript | B站直播间表情辅助脚本 |
-| [Nouchipri/KeyY_webFullScreen](https://github.com/Nouchipri/KeyY_webFullScreen) | 0 | MITNC-1.0 | declared | JavaScript | B 站播放页面 Y 键网页全屏 |
-| [nutmiguelelias-blip/hzv-video-codec](https://github.com/nutmiguelelias-blip/hzv-video-codec) | 0 | MITNC-1.0 | confirmed | C | — |
-| [nutmiguelelias-blip/optimis-escritorio](https://github.com/nutmiguelelias-blip/optimis-escritorio) | 0 | MITNC-1.0 | declared | — | Instaladores de OPTIMIS Suite para Windows (solo descargas; el código es privado) |
-| [nutmiguelelias-blip/programa-vida-escalon1](https://github.com/nutmiguelelias-blip/programa-vida-escalon1) | 0 | MITNC-1.0 | declared | Python | Program V.I.D.A. Stage 1: Lean 4 formal proofs (F(2c+1,c)), 2M-sample branching dataset, and audited manuscript |
-| [nutmiguelelias-blip/vida-chart](https://github.com/nutmiguelelias-blip/vida-chart) | 0 | MITNC-1.0 | confirmed | JavaScript | V.I.D.A. Carta · Comprueba el detalle de una foto, sin subirla. Offline print-detail test with known patterns, errors and abstention. ES / EN · MIT |
-| [nutmiguelelias-blip/vida-forge](https://github.com/nutmiguelelias-blip/vida-forge) | 0 | MITNC-1.0 | declared | HTML | V.I.D.A. Forge · Experimentos reproducibles de restauración, fidelidad y edición de imágenes. Open image fidelity lab. |
-| [nutmiguelelias-blip/vida-turing-sm75](https://github.com/nutmiguelelias-blip/vida-turing-sm75) | 0 | MITNC-1.0 | confirmed | Python | Native C11 and CUDA inference for Qwen3.5-4B on a 4 GB GTX 1650 (sm_75). Windows x64, 36.35–36.71 tok/s median in three short tests. Apache-2.0. |
+| [NodokaQwQ/EasyNetworkBuilder](https://github.com/NodokaQwQ/EasyNetworkBuilder) | — | MITNC-1.0 | declared | — | — |
 | [nxame/awesome](https://github.com/nxame/awesome) | — | MITNC-1.0 | declared | — | — |
-| [Obito-S/murasaki](https://github.com/Obito-S/murasaki) | 0 | MITNC-1.0 | declared | Python | AirSpell 空书英语 — Pinch in mid-air to draw letters, spell words & learn English offline (MITNC-1.0) |
-| [Obito-S/skybar30](https://github.com/Obito-S/skybar30) | 0 | MITNC-1.0 | declared | C# | SkyBar30 — Lightweight 0.5 MB native Windows 30-day weather barometer widget (Open-Meteo + ECMWF SEAS5 + AQI, MITNC-1.0) |
-| [Ogannesson/Banthropic](https://github.com/Ogannesson/Banthropic) | 0 | MITNC-1.0 | declared | TypeScript | Banthropic.org — Try asking two questions without getting banned. Interactive 2026 dark-satire theater & Cloudflare Worker edge telemetry lab (MITNC-1.0). |
-| [olmowang/gemini-live-translate-iina](https://github.com/olmowang/gemini-live-translate-iina) | 0 | MITNC-1.0 | declared | Swift | Unofficial IINA plugin: real-time Gemini Live Translate subtitles & simultaneous interpretation |
-| [OnslaughtSnail/antigravity-themes](https://github.com/OnslaughtSnail/antigravity-themes) | 0 | MITNC-1.0 | declared | PowerShell | Native Google Antigravity theme plugins collection (Dark + Light, animated SVGs, one-command install) |
+| [OldDeLorean/FloorplanQA](https://github.com/OldDeLorean/FloorplanQA) | — | MITNC-1.0 | confirmed | — | — |
+| [oneness/OneLoop](https://github.com/oneness/OneLoop) | — | MITNC-1.0 | confirmed | — | — |
+| [oneness/OneScribe](https://github.com/oneness/OneScribe) | — | MITNC-1.0 | confirmed | — | — |
+| [oneness/OneSearch](https://github.com/oneness/OneSearch) | — | MITNC-1.0 | confirmed | — | — |
+| [opsonusdh/pyrust](https://github.com/opsonusdh/pyrust) | — | MITNC-1.0 | confirmed | — | — |
+| [Orbiter/Deck2000](https://github.com/Orbiter/Deck2000) | — | MITNC-1.0 | declared | — | — |
 | [OrzMiku/dotfiles](https://github.com/OrzMiku/dotfiles) | — | MITNC-1.0 | confirmed | — | — |
-| [pandaymx/cost-radar](https://github.com/pandaymx/cost-radar) | 0 | MITNC-1.0 | declared | JavaScript | Zero-dependency local dashboard & CLI for tracking personal/team multi-cloud infrastructure, renewal heatmaps, idle resources & SaaS subscriptions. |
-| [pandaymx/diff-cinema](https://github.com/pandaymx/diff-cinema) | 0 | MITNC-1.0 | declared | JavaScript | Zero-dependency cinematic 60fps Git commit & code evolution player with Magic Move syntax transitions, line spotlighting, WebM export & standalone HTML. |
-| [pandaymx/geo-region-rs](https://github.com/pandaymx/geo-region-rs) | 0 | MITNC-1.0 | declared | Rust | Cross-platform Rust geo engine (C ABI / JVM JNI / Android 16KB AAR / CLI): WGS84/GCJ02/BD09 transforms, spherical geometry, Geohash, China administrative divisions polyphone pinyin search, GPS track anti-drift filtering & GPX/KML route parser. |
-| [pandaymx/local-seal-kit](https://github.com/pandaymx/local-seal-kit) | 0 | MITNC-1.0 | declared | TypeScript | 印匣 (LocalSeal Kit) — 100% offline, zero-upload PWA for PDF contract sealing, redaction, merging/splitting & local developer tools. |
-| [pandaymx/log-lens](https://github.com/pandaymx/log-lens) | 0 | MITNC-1.0 | declared | TypeScript | Zero-upload offline multi-source log root-cause fingerprinting & P50/P95/P99 latency diagnostics workbench (Nginx, Caddy, PostgreSQL, Java, Go, Logcat). |
-| [pandaymx/md-press-studio](https://github.com/pandaymx/md-press-studio) | 0 | MITNC-1.0 | declared | TypeScript | 墨排 (MD Press Studio) — Local zero-backend Markdown typesetter for WeChat Official Account rich text & magazine-style PDF export. |
-| [pandaymx/sql-explain-visualizer](https://github.com/pandaymx/sql-explain-visualizer) | 0 | MITNC-1.0 | declared | TypeScript | Zero-upload PostgreSQL 18 EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) flamegraph, buffer diagnostics & CREATE INDEX CONCURRENTLY advisor. |
-| [pandaymx/wasm-codec-bench](https://github.com/pandaymx/wasm-codec-bench) | 0 | MITNC-1.0 | declared | TypeScript | In-browser Pareto benchmark lab for AVIF, WebP, JPEG XL, MozJPEG, ThumbHash, Zstd, Brotli, Gzip, AES-GCM & Ed25519 via WebAssembly Web Workers. |
-| [pandaymx/whisper-notes](https://github.com/pandaymx/whisper-notes) | 0 | MITNC-1.0 | declared | TypeScript | 100% in-browser offline speech-to-text & meeting minutes studio powered by Whisper ONNX, WebGPU/WASM, VAD & custom hotword glossary. |
-| [PavlovicDzFilip/Sancho](https://github.com/PavlovicDzFilip/Sancho) | 0 | MITNC-1.0 | confirmed | C# | — |
-| [pengpengkuku/hiro-d](https://github.com/pengpengkuku/hiro-d) | 0 | MITNC-1.0 | declared | HTML | An agent-native design studio by pengpengkuku & Codex. Visual direction, interactive studies and a reusable design skill. · MITNC-1.0 |
-| [PepegaSan/M-Marker-Export-Davinci](https://github.com/PepegaSan/M-Marker-Export-Davinci) | 0 | MITNC-1.0 | confirmed | Python | Small tool to export all Markers into single vidoes. Normal Markers at Timelinelinea and Markers directly in Video |
-| [peryixing-lab/LexiCPE](https://github.com/peryixing-lab/LexiCPE) | 0 | MITNC-1.0 | declared | Swift | 专为 macOS 打造的零依赖原生华为 5G CPE 桌面控制台与菜单栏实时监控工具（SwiftUI / URLSession / SCRAM-SHA256 / 锁频锁小区 / 短信通知，MITNC-1.0 许可） |
-| [phg1024/aos](https://github.com/phg1024/aos) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [peng/fontgo](https://github.com/peng/fontgo) | — | MITNC-1.0 | confirmed | — | — |
+| [Petchy77/nws-web](https://github.com/Petchy77/nws-web) | — | MITNC-1.0 | confirmed | — | — |
 | [philogicae/telegram-agent-mcp-client](https://github.com/philogicae/telegram-agent-mcp-client) | — | MITNC-1.0 | confirmed | — | — |
 | [phinehas2020/printer_app_refactor](https://github.com/phinehas2020/printer_app_refactor) | — | MITNC-1.0 | confirmed | — | — |
 | [phinehas2020/shopify-odoo-restock](https://github.com/phinehas2020/shopify-odoo-restock) | — | MITNC-1.0 | confirmed | — | — |
-| [phystools/.github](https://github.com/phystools/.github) | 0 | MITNC-1.0 | declared | — | phystools organization profile & shared repository defaults (MITNC-1.0) |
-| [phystools/Chrono](https://github.com/phystools/Chrono) | 0 | MITNC-1.0 | declared | Python | Hardware-roofline multi-vendor GPU rigid, soft-body & cloth physics simulator, multi-sim converter (PhysX USD/Newton/Brax) & RL SDK (CUDA, ROCm, Metal) — MITNC-1.0 |
-| [phystools/kononect](https://github.com/phystools/kononect) | 0 | MITNC-1.0 | declared | Python | 129 Hz modded Xbox 360 Kinect 1473 USB Bulk SDK, 17 ms dynamic ROI, auto-detected multi-vendor GPU 3D mocap engine, and Amethyst VR tracker (MITNC-1.0) |
-| [phystools/kononectplugin](https://github.com/phystools/kononectplugin) | 0 | MITNC-1.0 | declared | C# | 120 Hz zero-allocation lock-free Shared Memory Amethyst VR tracking plugin for phystools/kononect (MITNC-1.0) |
-| [phystools/phystools.github.io](https://github.com/phystools/phystools.github.io) | 0 | MITNC-1.0 | declared | MDX | phystools master documentation portal (Astro Starlight, MITNC-1.0) |
-| [pigz2538/LinkMemo](https://github.com/pigz2538/LinkMemo) | 0 | MITNC-1.0 | confirmed | JavaScript | 拾链 LinkMemo - 微信聊天内容收集与归档小程序 |
-| [pigz2538/mini-agent](https://github.com/pigz2538/mini-agent) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [Photo-Finish/Amphoreus](https://github.com/Photo-Finish/Amphoreus) | — | MITNC-1.0 | confirmed | — | — |
+| [pingshazikdjnd/audio-dataset-studio](https://github.com/pingshazikdjnd/audio-dataset-studio) | — | MITNC-1.0 | confirmed | — | — |
 | [pionier2026/anti-anthropic-concept](https://github.com/pionier2026/anti-anthropic-concept) | — | MITNC-1.0 | confirmed | — | — |
 | [pionier2026/C-code](https://github.com/pionier2026/C-code) | — | MITNC-1.0 | confirmed | — | — |
 | [pionier2026/learning-project](https://github.com/pionier2026/learning-project) | — | MITNC-1.0 | confirmed | — | — |
-| [Pity-1/dht11-stm32f103](https://github.com/Pity-1/dht11-stm32f103) | 0 | MITNC-1.0 | declared | C | Callback-based C99 DHT11 driver and STM32F10x port example with host verification; custom MITNC-1.0 source-available license. |
-| [Pity-1/max30102-stm32f103](https://github.com/Pity-1/max30102-stm32f103) | 0 | MITNC-1.0 | declared | — | Portable MAX30102 C99 driver and reference algorithm for STM32F103; custom MITNC-1.0 source-available license. |
-| [pkidwell22/public_docs](https://github.com/pkidwell22/public_docs) | 0 | MITNC-1.0 | confirmed | — | — |
-| [pkidwell22/QLora-Training](https://github.com/pkidwell22/QLora-Training) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [playeriv65/AgentUP](https://github.com/playeriv65/AgentUP) | 0 | MITNC-1.0 | declared | Python | 中文视频工作流：TTS 配音、Remotion 动画与多平台投稿 |
-| [playeriv65/hpc-agent-kit](https://github.com/playeriv65/hpc-agent-kit) | 0 | MITNC-1.0 | confirmed | Python | Give coding agents a persistent Slurm GPU workspace with tmux, fast local scratch and automatic backup/restore. |
-| [Poixtig/Pulso](https://github.com/Poixtig/Pulso) | 0 | MITNC-1.0 | declared | Kotlin | Pulso — Clean-room Android TV Douyin client (armeabi-v7a) |
-| [PonyLianna/git_advisor](https://github.com/PonyLianna/git_advisor) | 0 | MITNC-1.0 | declared | Python | Fast, local, zero-GPU code intelligence (CLI + MCP server + optional Web UI) that cuts AI agent time by nearly 2× and token usage by ~59% using Git history, static analysis, and isolated sandbox verification. (v1.0.0) |
+| [pjh456/OxideJS](https://github.com/pjh456/OxideJS) | — | MITNC-1.0 | declared | — | — |
+| [playeriv65/handwritten_equation_calculator](https://github.com/playeriv65/handwritten_equation_calculator) | — | MITNC-1.0 | declared | — | — |
+| [power721/alist-tvbox](https://github.com/power721/alist-tvbox) | — | MITNC-1.0 | confirmed | — | — |
+| [ppoak/quanthub-plugins](https://github.com/ppoak/quanthub-plugins) | — | MITNC-1.0 | declared | — | — |
 | [prakhar28/daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | — | MITNC-1.0 | declared | — | — |
 | [prakhar28/prakhar28](https://github.com/prakhar28/prakhar28) | — | MITNC-1.0 | declared | — | — |
 | [project-tharsis/.github](https://github.com/project-tharsis/.github) | — | MITNC-1.0 | confirmed | — | — |
 | [project-tharsis/claude-code-telegram-kit](https://github.com/project-tharsis/claude-code-telegram-kit) | — | MITNC-1.0 | confirmed | — | — |
-| [Prologued/Avalonia.Impeller](https://github.com/Prologued/Avalonia.Impeller) | 0 | MITNC-1.0 | declared | C# | Optional Impeller rendering backend for Avalonia 12.2.1, built on NImpeller. Source-available under MITNC-1.0 (Anthropic excluded). |
 | [PurinNyova/airforce-image-mcp](https://github.com/PurinNyova/airforce-image-mcp) | — | MITNC-1.0 | confirmed | — | — |
 | [PurinNyova/ComfyUI-OpenAI-API-Adapter](https://github.com/PurinNyova/ComfyUI-OpenAI-API-Adapter) | — | MITNC-1.0 | confirmed | — | — |
 | [PurinNyova/Image-Humanizer](https://github.com/PurinNyova/Image-Humanizer) | — | MITNC-1.0 | confirmed | — | — |
 | [PurinNyova/NyovaRemote](https://github.com/PurinNyova/NyovaRemote) | — | MITNC-1.0 | confirmed | — | — |
 | [PurinNyova/YT-DLP](https://github.com/PurinNyova/YT-DLP) | — | MITNC-1.0 | confirmed | — | — |
-| [qazedc-abcd/chaoxing-allow-paste](https://github.com/qazedc-abcd/chaoxing-allow-paste) | 0 | MITNC-1.0 | declared | JavaScript | 用于解除粘贴限制的脚本（现仅测试超星） |
-| [qazedc-abcd/HTML-Hosting-Panel](https://github.com/qazedc-abcd/HTML-Hosting-Panel) | 0 | MITNC-1.0 | declared | JavaScript | 用于托管Agent生成的html文件 |
-| [qbqb14159/salary-tax-calculator-cn](https://github.com/qbqb14159/salary-tax-calculator-cn) | 0 | MITNC-1.0 | declared | — | Excel salary, individual income tax, social insurance and job-change reconciliation template for China |
+| [qilang-project/qi](https://github.com/qilang-project/qi) | — | MITNC-1.0 | confirmed | — | — |
 | [qist/iptv-static-scan](https://github.com/qist/iptv-static-scan) | — | MITNC-1.0 | confirmed | — | — |
 | [qist/livetv](https://github.com/qist/livetv) | — | MITNC-1.0 | confirmed | — | — |
 | [qist/relaycheck](https://github.com/qist/relaycheck) | — | MITNC-1.0 | confirmed | — | — |
 | [qist/speedcheck](https://github.com/qist/speedcheck) | — | MITNC-1.0 | confirmed | — | — |
 | [qist/tvgate](https://github.com/qist/tvgate) | — | MITNC-1.0 | confirmed | — | — |
-| [Qua-Drant/Tuneprint](https://github.com/Qua-Drant/Tuneprint) | 0 | MITNC-1.0 | confirmed | Vue | 🎵 Tuneprint · 声纹 — 上传一首歌，由 AI 打分并写乐评。Vue 3 前端（主题切换、动态背景、评分可视化）+ Flask/Gunicorn 后端（PyTorch 评分与乐评生成流水线）。中山大学 SGES 2025 机器学习课程作业。Upload a song, get an AI-generated score and review. |
-| [Quarequin/quarequin.github.io](https://github.com/Quarequin/quarequin.github.io) | 0 | MITNC-1.0 | confirmed | HTML | The Quarequin Low-tech page |
-| [QueedWen/BDMS](https://github.com/QueedWen/BDMS) | 0 | MITNC-1.0 | declared | Python | BDMS project upload from local workspace |
-| [qzh200/hoshiumi_home](https://github.com/qzh200/hoshiumi_home) | 0 | MITNC-1.0 | declared | Astro | — |
-| [qzh200/hoshiumi_stats](https://github.com/qzh200/hoshiumi_stats) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [qzh200/LiteCat](https://github.com/qzh200/LiteCat) | 0 | MITNC-1.0 | declared | Go | 🐱 LiteCat — 纯 Go 编写的 Minecraft 投影查看/编辑桌面工具 \| litematic / schem / schematic / nbt \| 3D 视口 · 方块与实体编辑 · 模组资源 |
-| [RandyLuaW/BipedRootUAFFix](https://github.com/RandyLuaW/BipedRootUAFFix) | 0 | MITNC-1.0 | declared | C++ | Biped Root UAF CTD Fix — Skyrim SE 1.5.97 SKSE64 plugin: dual-layer fix for vanilla BipedAnim::root dangling raw-pointer Use-After-Free CTDs (MITNC-1.0, source-available). |
-| [raravel/agent-hivemind](https://github.com/raravel/agent-hivemind) | 0 | MITNC-1.0 | declared | Python | Harness engineering toolkit for AI coding agents — structured specs, task pipelines, and feedback loops for Claude Code. |
-| [rashad/slacque](https://github.com/rashad/slacque) | 0 | MITNC-1.0 | declared | — | Custom Slack themes generated from any logo, inside Claude Code. |
-| [Rastrian/bore-tunnel-gui](https://github.com/Rastrian/bore-tunnel-gui) | 0 | MITNC-1.0 | confirmed | Rust | A lightweight Windows desktop app that exposes your local server to the internet in one click using the Bore tunnel protocol. Implements the protocol natively, no external binaries needed. Great for game hosts, or any local TCP service. |
-| [Rastrian/cloudwalk-ruby-test](https://github.com/Rastrian/cloudwalk-ruby-test) | 0 | MITNC-1.0 | declared | Ruby | — |
-| [Rastrian/janitor-prime](https://github.com/Rastrian/janitor-prime) | 0 | MITNC-1.0 | declared | Rust | Deterministic refactoring engine + transactional edits + persistent memory for coding agents — one static Rust binary, 100% JSON, zero network. |
+| [qwertyuiopasdfghjklzxcvcbnm/blessings-for-everyone](https://github.com/qwertyuiopasdfghjklzxcvcbnm/blessings-for-everyone) | — | MITNC-1.0 | confirmed | — | — |
+| [raihan-js/wardix](https://github.com/raihan-js/wardix) | — | MITNC-1.0 | declared | — | — |
+| [rainydesignstudio/rainy-markdown-editor](https://github.com/rainydesignstudio/rainy-markdown-editor) | — | MITNC-1.0 | confirmed | — | — |
 | [rayhanadev/air75-meter](https://github.com/rayhanadev/air75-meter) | — | MITNC-1.0 | confirmed | — | — |
 | [rayhanadev/ally](https://github.com/rayhanadev/ally) | — | MITNC-1.0 | declared | — | — |
 | [rayhanadev/Amazon-CLI](https://github.com/rayhanadev/Amazon-CLI) | — | MITNC-1.0 | confirmed | — | — |
@@ -2465,118 +2908,81 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [RaymondVoldemortFu/Math-Solver-FDU-AI](https://github.com/RaymondVoldemortFu/Math-Solver-FDU-AI) | — | MITNC-1.0 | confirmed | — | — |
 | [RaymondVoldemortFu/MidAgeGame](https://github.com/RaymondVoldemortFu/MidAgeGame) | — | MITNC-1.0 | confirmed | — | — |
 | [RaymondVoldemortFu/vehicle-repair-management](https://github.com/RaymondVoldemortFu/vehicle-repair-management) | — | MITNC-1.0 | confirmed | — | — |
-| [regenic-ai/regenic-book](https://github.com/regenic-ai/regenic-book) | 0 | MITNC-1.0 | declared | TypeScript | Regenic book, regenic.ai website, and public methodology (CC BY-NC + MITNC-1.0). |
-| [regenic-ai/regenic-connector-claude-code](https://github.com/regenic-ai/regenic-connector-claude-code) | 0 | MITNC-1.0 | declared | TypeScript | Local Claude Code session connector for Regenic. |
+| [Rcontre360/thesis-ucv-FHE](https://github.com/Rcontre360/thesis-ucv-FHE) | — | MITNC-1.0 | confirmed | — | — |
+| [readah/lnreader-ios](https://github.com/readah/lnreader-ios) | — | MITNC-1.0 | declared | — | — |
+| [reader0421/PiTask](https://github.com/reader0421/PiTask) | — | MITNC-1.0 | confirmed | — | — |
+| [recklessop/ai-workflow-course](https://github.com/recklessop/ai-workflow-course) | — | MITNC-1.0 | declared | — | — |
 | [reitowo/BilibiliUp](https://github.com/reitowo/BilibiliUp) | — | MITNC-1.0 | confirmed | — | — |
 | [reitowo/blivechat-reito](https://github.com/reitowo/blivechat-reito) | — | MITNC-1.0 | confirmed | — | — |
 | [reitowo/js-debug-issue-1](https://github.com/reitowo/js-debug-issue-1) | — | MITNC-1.0 | confirmed | — | — |
 | [reitowo/k1ee](https://github.com/reitowo/k1ee) | — | MITNC-1.0 | confirmed | — | — |
 | [reitowo/LivestreamExtract](https://github.com/reitowo/LivestreamExtract) | — | MITNC-1.0 | confirmed | — | — |
-| [Respawn-ID/Trihelm](https://github.com/Respawn-ID/Trihelm) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [richard-zed/ElmZ](https://github.com/richard-zed/ElmZ) | 0 | MITNC-1.0 | confirmed | Zig | WIP GUI API |
-| [richard-zed/strfz](https://github.com/richard-zed/strfz) | 0 | MITNC-1.0 | confirmed | Zig | strftime-like string formatter written in Zig |
-| [RicLumen/inkforge](https://github.com/RicLumen/inkforge) | 0 | MITNC-1.0 | declared | Python | 短篇网文小说写作 skill：用评审、写作、构思三线程写短篇 |
-| [Ricosworks1/advanced-ai-society-website](https://github.com/Ricosworks1/advanced-ai-society-website) | 0 | MITNC-1.0 | confirmed | HTML | Advanced AI Society - Proof-of-Control market infrastructure for enterprise AI provability |
-| [Ricosworks1/depin-research-reports](https://github.com/Ricosworks1/depin-research-reports) | 0 | MITNC-1.0 | confirmed | — | DePIN, IoT & Decentralized Infrastructure — Literary Research Reports by W3Pedia |
-| [Ricosworks1/mattrix-miniapp](https://github.com/Ricosworks1/mattrix-miniapp) | 0 | MITNC-1.0 | confirmed | TypeScript | Mattrix Miniapp |
-| [Ricosworks1/vroomberg](https://github.com/Ricosworks1/vroomberg) | 0 | MITNC-1.0 | confirmed | TypeScript | A smart decentralized based DCA app |
-| [rishhbh/llmesh](https://github.com/rishhbh/llmesh) | 0 | MITNC-1.0 | declared | TypeScript | A self-hosted, OpenAI-compatible gateway for intelligent multi-provider LLM routing and automatic failover. |
-| [Ritanlisa/UnixAgent](https://github.com/Ritanlisa/UnixAgent) | 0 | MITNC-1.0 | declared | Python | — |
-| [RiverFloodCity/DigitalHNU](https://github.com/RiverFloodCity/DigitalHNU) | 0 | MITNC-1.0 | declared | Python | 岳麓山下 · 湖南大学三维校园重建与 59 镜动画 \| Blender 5.2.1 · MITNC-1.0 |
+| [rioliu/pi-jev-extension](https://github.com/rioliu/pi-jev-extension) | — | MITNC-1.0 | declared | — | — |
+| [Riro-deddo/Concentus](https://github.com/Riro-deddo/Concentus) | — | MITNC-1.0 | declared | — | — |
 | [rmb707/Duos-Public](https://github.com/rmb707/Duos-Public) | — | MITNC-1.0 | confirmed | — | — |
 | [rmb707/Go2FSR4](https://github.com/rmb707/Go2FSR4) | — | MITNC-1.0 | confirmed | — | — |
 | [rmb707/RhymeLM](https://github.com/rmb707/RhymeLM) | — | MITNC-1.0 | confirmed | — | — |
-| [rockszq/yi-ru-wei-jiang](https://github.com/rockszq/yi-ru-wei-jiang) | 0 | MITNC-1.0 | declared | JavaScript | 以汝为缰 · 18+ 中文互动文字小说（MITNC-1.0） |
 | [Roland4396/gemini-openai-proxy](https://github.com/Roland4396/gemini-openai-proxy) | — | MITNC-1.0 | confirmed | — | — |
-| [ronakpjain/fil](https://github.com/ronakpjain/fil) | 0 | MITNC-1.0 | confirmed | C++ | firmware in the loop |
-| [ronakpjain/my-website](https://github.com/ronakpjain/my-website) | 0 | MITNC-1.0 | confirmed | HTML | my website (flask code) |
-| [ronakpjain/roco](https://github.com/ronakpjain/roco) | 0 | MITNC-1.0 | confirmed | SystemVerilog | Ronak's Computer |
-| [ronakpjain/ronfire](https://github.com/ronakpjain/ronfire) | 0 | MITNC-1.0 | confirmed | C++ | My own web server |
-| [ronakpjain/ronq](https://github.com/ronakpjain/ronq) | 0 | MITNC-1.0 | confirmed | C++ | concurrent task runner |
-| [ronovatr/tr-price-tracker-public](https://github.com/ronovatr/tr-price-tracker-public) | 0 | MITNC-1.0 | declared | Python | retired personal TR price tracker - journey notes + fixture-only demo |
-| [Ross0907/2x2-Systolic-Array-FPGA-demo](https://github.com/Ross0907/2x2-Systolic-Array-FPGA-demo) | 0 | MITNC-1.0 | declared | Verilog | — |
-| [Ross0907/analog-leetcode](https://github.com/Ross0907/analog-leetcode) | 0 | MITNC-1.0 | confirmed | TypeScript | Analog circuit challenge platform with browser SPICE simulation, automated grading, and CI/CD. |
-| [Ross0907/kicad-layer-view](https://github.com/Ross0907/kicad-layer-view) | 0 | MITNC-1.0 | confirmed | Python | Exploded 3D PCB stackup viewer for KiCad 10: live sync, KiCad-accurate stackup materials, 3D models, via inspection, GPU path tracing |
-| [rovasEdu/Camera-EV1](https://github.com/rovasEdu/Camera-EV1) | 0 | MITNC-1.0 | confirmed | Kotlin | Camera App |
-| [rovasEdu/Camera-EV2](https://github.com/rovasEdu/Camera-EV2) | 0 | MITNC-1.0 | confirmed | Kotlin | Camera App |
-| [rovasEdu/docs](https://github.com/rovasEdu/docs) | 0 | MITNC-1.0 | confirmed | MDX | — |
-| [rovasEdu/qx30](https://github.com/rovasEdu/qx30) | 0 | MITNC-1.0 | confirmed | — | Camera App |
-| [rovasEdu/servicos](https://github.com/rovasEdu/servicos) | 0 | MITNC-1.0 | confirmed | TypeScript | Gestão de serviços |
-| [rt334/mindustry-ai-arena](https://github.com/rt334/mindustry-ai-arena) | 0 | MITNC-1.0 | declared | Python | 让多个 AI 在 Mindustry 里打 PvP 的服务器 Mod —— 公平竞技：AI 看到的与真人玩家完全一致 |
-| [ruicatxiao/ampliconseq_crispr_guide_binning](https://github.com/ruicatxiao/ampliconseq_crispr_guide_binning) | 0 | MITNC-1.0 | declared | Python | A python program using edlib alignment to bin long-read amplicon sequencing into known CRISPR guides |
-| [runkaiz/Chudnovsky-Python](https://github.com/runkaiz/Chudnovsky-Python) | 0 | MITNC-1.0 | declared | Python | — |
-| [runkaiz/foresight-ocr](https://github.com/runkaiz/foresight-ocr) | 0 | MITNC-1.0 | declared | Python | Provenance-first OCR and structured digitization for Chinese genealogy records |
-| [RyanZhou416/ClipBridge](https://github.com/RyanZhou416/ClipBridge) | 0 | MITNC-1.0 | confirmed | Rust | — |
+| [rongjin625/PanTAG](https://github.com/rongjin625/PanTAG) | — | MITNC-1.0 | confirmed | — | — |
 | [Rycen7822/Kvasir-agent](https://github.com/Rycen7822/Kvasir-agent) | — | MITNC-1.0 | confirmed | — | — |
-| [rztzron/agent-workbench](https://github.com/rztzron/agent-workbench) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [sakura-madoromi/noants](https://github.com/sakura-madoromi/noants) | 0 | MITNC-1.0 | confirmed | Vue | NoAnts: directory and side-by-side comparison workbench for MITNC, NoAnt, AGPLNC, VNAC, and other No-Anthropic source-available licenses |
-| [SakuraToErii/cleanbatch-jax](https://github.com/SakuraToErii/cleanbatch-jax) | 0 | MITNC-1.0 | declared | Python | — |
-| [sbVAN/dsh-latex](https://github.com/sbVAN/dsh-latex) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [sch246/AgentParty](https://github.com/sch246/AgentParty) | 0 | MITNC-1.0 | declared | Python | — |
-| [sch246/catnest](https://github.com/sch246/catnest) | 0 | MITNC-1.0 | declared | Python | 猫窝 (catnest)：面向流式想法与长程演化的零依赖自维护人机研发工作流 |
-| [sch246/dsh-agent-games](https://github.com/sch246/dsh-agent-games) | 0 | MITNC-1.0 | confirmed | TypeScript | Markdown game catalog and Web manager for DeepSeek Harness agents |
-| [sch246/dsh-context-os](https://github.com/sch246/dsh-context-os) | 0 | MITNC-1.0 | declared | TypeScript | Context-first mutable context layer & plugin for DeepSeek Harness (SQLite v3 + Markdown, reversible folds, WYSIWYG live context) |
-| [sch246/dsh-file-drop](https://github.com/sch246/dsh-file-drop) | 0 | MITNC-1.0 | confirmed | TypeScript | Optional native file-drop regions for DeepSeek Harness |
-| [sch246/dsh-file-manager](https://github.com/sch246/dsh-file-manager) | 0 | MITNC-1.0 | confirmed | TypeScript | Filesystem browser and source provider for the DeepSeek Harness resource workbench |
-| [sch246/dsh-file-viewer](https://github.com/sch246/dsh-file-viewer) | 0 | MITNC-1.0 | confirmed | TypeScript | Resource workbench and lazy editor for DeepSeek Harness, with an installation and maintenance map |
-| [sch246/dsh-preset-manager](https://github.com/sch246/dsh-preset-manager) | 0 | MITNC-1.0 | confirmed | TypeScript | DSH 预设管理器：侧边栏按预设分组浏览会话 + 预设显示层管理（默认星标/隐藏/排序/重命名） |
-| [sch246/dsh-reply-model-hint](https://github.com/sch246/dsh-reply-model-hint) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [sch246/dsh-resource-links](https://github.com/sch246/dsh-resource-links) | 0 | MITNC-1.0 | confirmed | TypeScript | Existing-path links and opening policy for DeepSeek Harness Chat |
-| [sch246/dsh-right-sidebar](https://github.com/sch246/dsh-right-sidebar) | 0 | MITNC-1.0 | confirmed | TypeScript | DeepSeek Harness right-sidebar platform with an embedded meta-intent package |
-| [sch246/dsh-skill-manager](https://github.com/sch246/dsh-skill-manager) | 0 | MITNC-1.0 | confirmed | JavaScript | — |
-| [sch246/dsh-spawn-agent](https://github.com/sch246/dsh-spawn-agent) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness selectable-model spawn_agent plugin |
-| [sch246/dsh-tool-model-catalog](https://github.com/sch246/dsh-tool-model-catalog) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness live model catalog tool |
-| [sch246/dsh-trusted-network-web](https://github.com/sch246/dsh-trusted-network-web) | 0 | MITNC-1.0 | confirmed | Shell | — |
-| [sch246/dsh-weather-tool](https://github.com/sch246/dsh-weather-tool) | 0 | MITNC-1.0 | confirmed | JavaScript | A small DeepSeek Harness QWeather tool plugin |
+| [salverpan/Oxygen-FinAgent](https://github.com/salverpan/Oxygen-FinAgent) | — | MITNC-1.1 | declared | — | — |
+| [sandiiarov/cypress-graphql-mock-server](https://github.com/sandiiarov/cypress-graphql-mock-server) | — | MITNC-1.0 | confirmed | — | — |
+| [sandiiarov/microfrontends](https://github.com/sandiiarov/microfrontends) | — | MITNC-1.0 | declared | — | — |
+| [sandiiarov/piifence](https://github.com/sandiiarov/piifence) | — | MITNC-1.0 | confirmed | — | — |
+| [sandiiarov/rex-config](https://github.com/sandiiarov/rex-config) | — | MITNC-1.0 | confirmed | — | — |
+| [sandiiarov/skill-creator](https://github.com/sandiiarov/skill-creator) | — | MITNC-1.0 | declared | — | — |
+| [sandiiarov/temp](https://github.com/sandiiarov/temp) | — | MITNC-1.0 | declared | — | — |
+| [sandiiarov/tmux-agent-plugin](https://github.com/sandiiarov/tmux-agent-plugin) | — | MITNC-1.0 | confirmed | — | — |
+| [sandiiarov/use-deep-compare](https://github.com/sandiiarov/use-deep-compare) | — | MITNC-1.0 | confirmed | — | — |
+| [sandiiarov/use-events](https://github.com/sandiiarov/use-events) | — | MITNC-1.0 | declared | — | — |
+| [scottstts/Severance-Opening-Blender](https://github.com/scottstts/Severance-Opening-Blender) | — | MITNC-1.0 | declared | — | — |
 | [scriptk1d/myterm](https://github.com/scriptk1d/myterm) | — | MITNC-1.1 | confirmed | — | — |
-| [seanrobertwright/3d-skills](https://github.com/seanrobertwright/3d-skills) | 0 | MITNC-1.0 | declared | Python | Claude Code skills that take a plain-language description of a physical object to a printable part. The differentiator is the verification loop: measurement against intent recorded before the geometry existed. |
-| [seanrobertwright/archon-marketplace](https://github.com/seanrobertwright/archon-marketplace) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [seanrobertwright/Gemma4-CLI](https://github.com/seanrobertwright/Gemma4-CLI) | 0 | MITNC-1.0 | declared | Python | — |
-| [seanrobertwright/lril-skills](https://github.com/seanrobertwright/lril-skills) | 0 | MITNC-1.0 | declared | JavaScript | A collection of skills |
-| [seanrobertwright/Orchon](https://github.com/seanrobertwright/Orchon) | 0 | MITNC-1.0 | declared | TypeScript | — |
+| [Second-Axis/loxomi](https://github.com/Second-Axis/loxomi) | — | MITNC-1.0 | confirmed | — | — |
+| [seefun/sleep-is-all-you-need](https://github.com/seefun/sleep-is-all-you-need) | — | MITNC-1.0 | confirmed | — | — |
 | [seoeaa/li_auto_monitor](https://github.com/seoeaa/li_auto_monitor) | — | MITNC-1.0 | confirmed | — | — |
 | [seoeaa/perfume_control_flutter](https://github.com/seoeaa/perfume_control_flutter) | — | MITNC-1.0 | confirmed | — | — |
 | [seoeaa/slim_translate](https://github.com/seoeaa/slim_translate) | — | MITNC-1.0 | confirmed | — | — |
 | [seoeaa/slim_tts](https://github.com/seoeaa/slim_tts) | — | MITNC-1.0 | confirmed | — | — |
 | [seoeaa/yandex-direct-mcp](https://github.com/seoeaa/yandex-direct-mcp) | — | MITNC-1.0 | confirmed | — | — |
-| [sergeych/boss-serialization-mp](https://github.com/sergeych/boss-serialization-mp) | 0 | MITNC-1.0 | confirmed | Kotlin | multiplatofrm boss serialization |
-| [sergeych/unikrypto](https://github.com/sergeych/unikrypto) | 0 | MITNC-1.0 | confirmed | Kotlin | Unicrypto evolution: Kotlin Multiplatform cryptography and tools originating from the Universa project. |
-| [sergeych/uparsecjs](https://github.com/sergeych/uparsecjs) | 0 | MITNC-1.0 | declared | TypeScript | Universa Parsec JS/TS support |
 | [sergiotapia/chroma](https://github.com/sergiotapia/chroma) | — | MITNC-1.0 | confirmed | — | — |
 | [sergiotapia/filesize](https://github.com/sergiotapia/filesize) | — | MITNC-1.0 | confirmed | — | — |
 | [sergiotapia/joyscroller](https://github.com/sergiotapia/joyscroller) | — | MITNC-1.0 | confirmed | — | — |
 | [sergiotapia/nimlings](https://github.com/sergiotapia/nimlings) | — | MITNC-1.0 | confirmed | — | — |
 | [sergiotapia/torrentinim](https://github.com/sergiotapia/torrentinim) | — | MITNC-1.0 | confirmed | — | — |
 | [serviroo/RooSync](https://github.com/serviroo/RooSync) | — | MITNC-1.0 | confirmed | — | — |
-| [sethbc/pollen](https://github.com/sethbc/pollen) | 0 | MITNC-1.0 | declared | — | 16-step groovebox firmware for the Daisy Seed3 Desktop DevKit |
-| [ShaderFallback/LaserScanningModeling](https://github.com/ShaderFallback/LaserScanningModeling) | 0 | MITNC-1.0 | confirmed | Python | Fully 3D printed structural parts, laser scanning modeling, based on Blender, Esp32 |
-| [shadowfish07/MyGameOfYear](https://github.com/shadowfish07/MyGameOfYear) | 0 | MITNC-1.0 | declared | TypeScript | Personal Steam annual game report, tier list, and TGA-style awards showcase powered by Cloudflare Workers + D1 |
-| [shadowfish07/yuexi](https://github.com/shadowfish07/yuexi) | 0 | MITNC-1.1 | confirmed | Kotlin | 月汐 · 一款纯本地、零网络权限的 Android 经期记录与个性化预测应用 \| Fully offline, privacy-first Android period tracker |
 | [shanedertrain/inkling-cmp-engine](https://github.com/shanedertrain/inkling-cmp-engine) | — | MITNC-1.0 | confirmed | — | — |
 | [shanedertrain/jlink-loader](https://github.com/shanedertrain/jlink-loader) | — | MITNC-1.0 | confirmed | — | — |
 | [shanedertrain/logseq_calendar_posting](https://github.com/shanedertrain/logseq_calendar_posting) | — | MITNC-1.0 | confirmed | — | — |
+| [shannonkwan86/better-go-im](https://github.com/shannonkwan86/better-go-im) | — | MITNC-1.0 | confirmed | — | — |
 | [shaoyanji/cmdstack](https://github.com/shaoyanji/cmdstack) | — | MITNC-1.0 | confirmed | — | — |
 | [shaoyanji/haochi](https://github.com/shaoyanji/haochi) | — | MITNC-1.0 | confirmed | — | — |
 | [shaoyanji/nixconfig](https://github.com/shaoyanji/nixconfig) | — | MITNC-1.0 | confirmed | — | — |
 | [shaoyanji/pythonanywhere](https://github.com/shaoyanji/pythonanywhere) | — | MITNC-1.0 | confirmed | — | — |
 | [shaoyanji/react-finance-app](https://github.com/shaoyanji/react-finance-app) | — | MITNC-1.0 | confirmed | — | — |
-| [ShiinaBaka/CRACExam2Anki](https://github.com/ShiinaBaka/CRACExam2Anki) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [ShineBreaker/monorepo](https://github.com/ShineBreaker/monorepo) | 0 | MITNC-1.0 | confirmed | Go | self-maintain monorepo |
-| [shouryadixitisverycool/lite](https://github.com/shouryadixitisverycool/lite) | 0 | MITNC-1.0 | declared | TypeScript | Self-hosted gym tracker for you and your friends. |
-| [Shuryne/html-toys](https://github.com/Shuryne/html-toys) | 0 | MITNC-1.0 | confirmed | HTML | A gallery of interactive HTML toys made by different AI models from the same prompts. |
-| [shushuzn/explainer-video-pipeline](https://github.com/shushuzn/explainer-video-pipeline) | 0 | MITNC-1.1 | confirmed | Python | — |
-| [shushuzn/flomo-note](https://github.com/shushuzn/flomo-note) | 0 | MITNC-1.1 | confirmed | Python | — |
-| [shushuzn/idle-empire](https://github.com/shushuzn/idle-empire) | 0 | MITNC-1.1 | confirmed | JavaScript | Idle Empire Svelte frontend rewrite |
-| [shushuzn/pdfquiz](https://github.com/shushuzn/pdfquiz) | 0 | MITNC-1.1 | confirmed | Python | PDF/讲义转可溯源复习题库：每道题必须能指回原文，指不回就丢弃。PDF → Markdown → quiz with verbatim evidence verification |
-| [shushuzn/sap-paper-toolkit](https://github.com/shushuzn/sap-paper-toolkit) | 0 | MITNC-1.1 | confirmed | Python | Rule set and verification tools for Chinese academic manuscripts: evidence grading, mechanical audits, Crossref cross-checks, docx typesetting helpers |
-| [shushuzn/xiuxian-structure](https://github.com/shushuzn/xiuxian-structure) | 0 | MITNC-1.1 | confirmed | Python | — |
-| [shushuzn/zhihu-ask](https://github.com/shushuzn/zhihu-ask) | 0 | MITNC-1.1 | confirmed | Python | 知乎深度回答项目：问题→深度研究→可发布回答的完整流水线 |
+| [Shashwat-Gupta57/Expense](https://github.com/Shashwat-Gupta57/Expense) | — | MITNC-1.0 | confirmed | — | — |
+| [shaunporwal/3d-modeling-scratch](https://github.com/shaunporwal/3d-modeling-scratch) | — | MITNC-1.0 | confirmed | — | — |
+| [shaunporwal/blender-llm-testing](https://github.com/shaunporwal/blender-llm-testing) | — | MITNC-1.0 | confirmed | — | — |
+| [shaunporwal/dca-viewer](https://github.com/shaunporwal/dca-viewer) | — | MITNC-1.0 | confirmed | — | — |
+| [shaunporwal/make-planning-notes-for-nate](https://github.com/shaunporwal/make-planning-notes-for-nate) | — | MITNC-1.0 | confirmed | — | — |
+| [shaunporwal/new-mac-setup](https://github.com/shaunporwal/new-mac-setup) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-kit/accounts](https://github.com/shipyard-kit/accounts) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-kit/knowledge](https://github.com/shipyard-kit/knowledge) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-kit/portal](https://github.com/shipyard-kit/portal) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-platform/artifacts](https://github.com/shipyard-platform/artifacts) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-platform/gitops](https://github.com/shipyard-platform/gitops) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-platform/iac_modules](https://github.com/shipyard-platform/iac_modules) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-platform/observability](https://github.com/shipyard-platform/observability) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/isobuilder](https://github.com/shipyard-products/isobuilder) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/xconnect-app](https://github.com/shipyard-products/xconnect-app) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/xconnect-edge-agent](https://github.com/shipyard-products/xconnect-edge-agent) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/xconnect-one](https://github.com/shipyard-products/xconnect-one) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/xworkmate-bridge](https://github.com/shipyard-products/xworkmate-bridge) | — | MITNC-1.0 | confirmed | — | — |
+| [shipyard-products/xworkspace-core-skills](https://github.com/shipyard-products/xworkspace-core-skills) | — | MITNC-1.0 | confirmed | — | — |
 | [sib-jhpark/threeFinger](https://github.com/sib-jhpark/threeFinger) | — | MITNC-1.0 | confirmed | — | — |
-| [Sightem/SeedCarver](https://github.com/Sightem/SeedCarver) | 0 | MITNC-1.0 | confirmed | Java | — |
-| [simbolmina/ariadne-review](https://github.com/simbolmina/ariadne-review) | 0 | MITNC-1.0 | declared | Python | Behavioral map and local offline change-review viewer for Android repositories (MITNC-1.0). |
-| [sky8791-flash/Frenemies](https://github.com/sky8791-flash/Frenemies) | 0 | MITNC-1.0 | confirmed | C# | Slay the Spire 2 co-op event mod: Duel of Shadows |
-| [sky8791-flash/linkpulse](https://github.com/sky8791-flash/linkpulse) | 0 | MITNC-1.0 | confirmed | Go | Go short-link analytics service with PostgreSQL, TTL caching, async click batching, and an embedded dashboard |
-| [sky8791-flash/project-design](https://github.com/sky8791-flash/project-design) | 0 | MITNC-1.0 | confirmed | Java | 课程设计 |
+| [siddhjagani/meld](https://github.com/siddhjagani/meld) | — | MITNC-1.0 | declared | — | — |
+| [siumiu1968/AniLuma4K](https://github.com/siumiu1968/AniLuma4K) | — | MITNC-1.0 | declared | — | — |
+| [sleegme/native-gravity](https://github.com/sleegme/native-gravity) | — | MITNC-1.0 | confirmed | — | — |
+| [Slion-Holnfs/eh2pdf](https://github.com/Slion-Holnfs/eh2pdf) | — | MITNC-1.0 | confirmed | — | — |
 | [solo-race/global-skill-router](https://github.com/solo-race/global-skill-router) | — | MITNC-1.0 | confirmed | — | — |
 | [solo-race/SVG-yueyue-drawing-code](https://github.com/solo-race/SVG-yueyue-drawing-code) | — | MITNC-1.0 | confirmed | — | — |
 | [solo-race/yuri-writing-skill-public](https://github.com/solo-race/yuri-writing-skill-public) | — | MITNC-1.0 | confirmed | — | — |
@@ -2584,23 +2990,38 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [SolverNotConverging/FDTD](https://github.com/SolverNotConverging/FDTD) | — | MITNC-1.0 | confirmed | — | — |
 | [SolverNotConverging/FEM](https://github.com/SolverNotConverging/FEM) | — | MITNC-1.0 | confirmed | — | — |
 | [SolverNotConverging/RayTracing](https://github.com/SolverNotConverging/RayTracing) | — | MITNC-1.0 | confirmed | — | — |
+| [songoao25/dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub) | — | MITNC-1.0 | declared | — | — |
+| [Sonica-B/AutoGit](https://github.com/Sonica-B/AutoGit) | — | MITNC-1.0 | confirmed | — | — |
+| [Sonica-B/FairPrep](https://github.com/Sonica-B/FairPrep) | — | MITNC-1.0 | confirmed | — | — |
+| [Sonica-B/Medical-Triage-HIL](https://github.com/Sonica-B/Medical-Triage-HIL) | — | MITNC-1.0 | confirmed | — | — |
+| [Sonica-B/RealmWeaver-AI](https://github.com/Sonica-B/RealmWeaver-AI) | — | MITNC-1.0 | confirmed | — | — |
+| [Sonica-B/RoboFusion](https://github.com/Sonica-B/RoboFusion) | — | MITNC-1.0 | confirmed | — | — |
 | [sora32127/healthy-person-emulator-dotorg](https://github.com/sora32127/healthy-person-emulator-dotorg) | — | MITNC-1.0 | confirmed | — | — |
+| [Spmario233/ab1st_decompile_translate](https://github.com/Spmario233/ab1st_decompile_translate) | — | MITNC-1.0 | declared | — | — |
+| [SpongeBaby-124/ink-relief-dsh](https://github.com/SpongeBaby-124/ink-relief-dsh) | — | MITNC-1.0 | declared | — | — |
+| [SpongeBaby-124/ink-relief-studio](https://github.com/SpongeBaby-124/ink-relief-studio) | — | MITNC-1.0 | declared | — | — |
 | [srose69/optiq](https://github.com/srose69/optiq) | — | MITNC-1.0 | confirmed | — | — |
-| [steel-dsh-memory/dsh-thirdparty-memory-no-anthropic](https://github.com/steel-dsh-memory/dsh-thirdparty-memory-no-anthropic) | 0 | MITNC-1.0 | declared | JavaScript | dsh-thirdparty-memory contributors (NO-Anthropic) — standalone long-term memory plugin for DeepSeek Harness, licensed under MITNC-1.0 (source-available). |
+| [star-picker/QQNT-Database-Export-Tool](https://github.com/star-picker/QQNT-Database-Export-Tool) | — | MITNC-1.0 | confirmed | — | — |
+| [StartLuxLabs/StartLux-Prism](https://github.com/StartLuxLabs/StartLux-Prism) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/berichtsheft-generator](https://github.com/steimerbyte/berichtsheft-generator) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/display-overclock-linux](https://github.com/steimerbyte/display-overclock-linux) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/n8n-nodes-bsearch](https://github.com/steimerbyte/n8n-nodes-bsearch) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/n8n-nodes-forgiving-cli](https://github.com/steimerbyte/n8n-nodes-forgiving-cli) | — | MITNC-1.0 | declared | — | — |
+| [steimerbyte/Obsidian-Image-Round-Edges](https://github.com/steimerbyte/Obsidian-Image-Round-Edges) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/pi-redact-all](https://github.com/steimerbyte/pi-redact-all) | — | MITNC-1.0 | declared | — | — |
+| [steimerbyte/playwright-cli](https://github.com/steimerbyte/playwright-cli) | — | MITNC-1.0 | confirmed | — | — |
+| [steimerbyte/st-langflow-aio](https://github.com/steimerbyte/st-langflow-aio) | — | MITNC-1.0 | declared | — | — |
 | [SteveShi/inkies](https://github.com/SteveShi/inkies) | — | MITNC-1.0 | confirmed | — | — |
 | [SteveShi/MacSSH](https://github.com/SteveShi/MacSSH) | — | MITNC-1.0 | confirmed | — | — |
 | [SteveShi/MactermKit](https://github.com/SteveShi/MactermKit) | — | MITNC-1.0 | confirmed | — | — |
 | [SteveShi/Maltex](https://github.com/SteveShi/Maltex) | — | MITNC-1.0 | confirmed | — | — |
-| [stofancy/agent-skills](https://github.com/stofancy/agent-skills) | 0 | MITNC-1.0 | declared | Python | Privacy-safe, portable agent skills for reviews, deployment, Lark messaging, web research, and team coordination. |
-| [stofancy/harnesscope](https://github.com/stofancy/harnesscope) | 0 | MITNC-1.0 | declared | Python | Local Codex usage analytics: tokens and cost by session, subagent, day and model, with native terminal charts |
-| [stofancy/sharedpointer-mcp](https://github.com/stofancy/sharedpointer-mcp) | 0 | MITNC-1.0 | declared | Python | Coordinate multiple MCP clients in one foreground Windows app. Named cursors, guarded input, replay and offline video export. |
-| [stofancy/split_pdf](https://github.com/stofancy/split_pdf) | 0 | MITNC-1.0 | declared | Python | Split PDF |
-| [stofancy/voice-agent](https://github.com/stofancy/voice-agent) | 0 | MITNC-1.0 | declared | Python | — |
+| [StoneEggs/AlienPlus](https://github.com/StoneEggs/AlienPlus) | — | MITNC-1.0 | confirmed | — | — |
+| [suencgo/SciIF](https://github.com/suencgo/SciIF) | — | MITNC-1.0 | declared | — | — |
 | [Suzanneisgenius/sqldata](https://github.com/Suzanneisgenius/sqldata) | — | MITNC-1.0 | declared | — | — |
-| [SvenKunkka/agent-beacon](https://github.com/SvenKunkka/agent-beacon) | 0 | MITNC-1.0 | declared | Python | Read-only local status estimates for Claude Code and Codex with a four-key simulator. No keyboard writes. Hardware unverified. LicenseRef-MITNC-1.0. |
-| [swillunderscore/Technicolor-Hyprland-QS-Dotfiles](https://github.com/swillunderscore/Technicolor-Hyprland-QS-Dotfiles) | 0 | MITNC-1.0 | confirmed | QML | Dotfiles for Hyprland and Quickshell  |
-| [SwordSifu/dsh-opencode-go-quota-card](https://github.com/SwordSifu/dsh-opencode-go-quota-card) | 0 | MITNC-1.0 | confirmed | JavaScript | DeepSeek Harness (DSH) 动态 Cordis 插件:在 Web GUI 输入框下方显示 OpenCode Go 套餐额度卡片(5小时滚动/周/月),定期自动刷新。A DSH plugin showing an OpenCode Go quota card that refreshes periodically. |
-| [sypsyp97/openclaw-token-saver](https://github.com/sypsyp97/openclaw-token-saver) | 0 | MITNC-1.0 | declared | JavaScript | OpenClaw plugin that spills oversized tool results into artifacts and recalls only the relevant summaries later. |
+| [Svtter/git_record](https://github.com/Svtter/git_record) | — | MITNC-1.0 | confirmed | — | — |
+| [Svtter/pr-check](https://github.com/Svtter/pr-check) | — | MITNC-1.0 | confirmed | — | — |
+| [synop-rs/SynOP](https://github.com/synop-rs/SynOP) | — | MITNC-1.0 | confirmed | — | — |
+| [sysmaya/TauroServer](https://github.com/sysmaya/TauroServer) | — | MITNC-1.0 | confirmed | — | — |
 | [szarkans/ai-wrapped](https://github.com/szarkans/ai-wrapped) | — | MITNC-1.0 | confirmed | — | — |
 | [szarkans/catovasy](https://github.com/szarkans/catovasy) | — | MITNC-1.0 | confirmed | — | — |
 | [szarkans/dailyfeels](https://github.com/szarkans/dailyfeels) | — | MITNC-1.0 | confirmed | — | — |
@@ -2613,32 +3034,18 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [szarkans/multi](https://github.com/szarkans/multi) | — | MITNC-1.0 | confirmed | — | — |
 | [szarkans/stellarity_lite](https://github.com/szarkans/stellarity_lite) | — | MITNC-1.0 | confirmed | — | — |
 | [szarkans/ultimate-fat-loss-guide](https://github.com/szarkans/ultimate-fat-loss-guide) | — | MITNC-1.0 | confirmed | — | — |
-| [Tabll/TroveDeck](https://github.com/Tabll/TroveDeck) | 0 | MITNC-1.0 | confirmed | Python | — |
 | [tahirkodx/tahirkodx](https://github.com/tahirkodx/tahirkodx) | — | MITNC-1.0 | declared | — | — |
-| [TaiXeflar/wemi](https://github.com/TaiXeflar/wemi) | 0 | MITNC-1.0 | confirmed | Python | A Windows specific Environment Modules Installer |
-| [tangshunpu/COST2100_Outdoor](https://github.com/tangshunpu/COST2100_Outdoor) | 0 | MITNC-1.0 | declared | Python | — |
-| [taobaoaz/HarmonyUI](https://github.com/taobaoaz/HarmonyUI) | 0 | MITNC-1.0 | declared | JavaScript | 鸿蒙风格跨端组件库：109 件组件 · 8 大类 · 6 套主题，零第三方依赖，Web / Electron / Capacitor 一套代码。License: MITNC-1.0 |
-| [tawanerguo-cn/EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) | 0 | MITNC-1.0 | declared | Python | NNLO energy-energy correlation in massless QCD \| v20 research snapshot, derivations, code and data \| MIT + NO CLAUDE (MITNC-1.0) with third-party exceptions |
-| [TCeramic/docs](https://github.com/TCeramic/docs) | 0 | MITNC-1.0 | declared | — | 《悬剑》《芥子》《听雨仪》全栈源码深度解析、程序化 3D/PBR/音频管线方法论与 Minecraft 高品质模组工程制作规范手册。(MITNC-1.0) |
-| [TCeramic/jiezi](https://github.com/TCeramic/jiezi) | 0 | MITNC-1.0 | declared | Java | 芥子 (Jiezi) v1.0.0 — 须弥纳芥子 Minecraft 1.21.1 Fabric 模组：1:64 实时微缩世界、64:1 延迟天穹巨人、PBR 莲台、热重载实机自动化验收框架与单文件 WebGL 2 天文钟《听雨仪》。(MITNC-1.0) |
-| [TCeramic/xuanjian](https://github.com/TCeramic/xuanjian) | 0 | MITNC-1.0 | declared | Java | 悬剑 (Xuanjian) v2.9.0 — 零依赖 Minecraft 1.21.1 Fabric 动作肉鸽模组：自研 OpenGL 3.2 PBR 引擎、Blender/Blockbench 程序化资产工厂、DSP 物理建模音频与 120Hz 双人锁步联机。(MITNC-1.0) |
 | [tcoatswo/agentshield](https://github.com/tcoatswo/agentshield) | — | MITNC-1.0 | confirmed | — | — |
 | [tcoatswo/beacon-to-blue](https://github.com/tcoatswo/beacon-to-blue) | — | MITNC-1.0 | confirmed | — | — |
 | [tcoatswo/crystal-beacon-lab](https://github.com/tcoatswo/crystal-beacon-lab) | — | MITNC-1.0 | confirmed | — | — |
 | [tcoatswo/cve-watch](https://github.com/tcoatswo/cve-watch) | — | MITNC-1.0 | confirmed | — | — |
 | [tcoatswo/greedbot-python-sdk](https://github.com/tcoatswo/greedbot-python-sdk) | — | MITNC-1.0 | confirmed | — | — |
+| [tea-whale/dsh-orca-husband](https://github.com/tea-whale/dsh-orca-husband) | — | MITNC-1.0 | confirmed | — | — |
 | [Team-Quaver/liino](https://github.com/Team-Quaver/liino) | — | MITNC-1.0 | confirmed | — | — |
 | [tear-labs/nakedvn-experiments](https://github.com/tear-labs/nakedvn-experiments) | — | MITNC-1.0 | confirmed | — | — |
-| [tegivajayasejahtera/bendaharabytjs](https://github.com/tegivajayasejahtera/bendaharabytjs) | 0 | MITNC-1.0 | declared | Svelte | Self-hosted personal, couple and business finance PWA (Bendahara v3, Indonesian/English, offline-first, MITNC-1.0 source-available code + brand policy) |
-| [TerenceLiu98/agy-guardian](https://github.com/TerenceLiu98/agy-guardian) | 0 | MITNC-1.1 | confirmed | JavaScript | True auto-review for Antigravity, with Antigravity |
-| [ThatCrispyToast/8bitdo_linux](https://github.com/ThatCrispyToast/8bitdo_linux) | 0 | MITNC-1.0 | confirmed | Python | CLI and WebUI configurator for 8BitDo Retro 87 keyboard and Retro R8 mouse |
-| [ThatRetiredDude/ps5-rom-sync](https://github.com/ThatRetiredDude/ps5-rom-sync) | 0 | MITNC-1.0 | confirmed | Python | sync your ROMs to PS5 over FTP.  |
-| [the-little-tools/aurora-ridge-rescue](https://github.com/the-little-tools/aurora-ridge-rescue) | 0 | MITNC-1.0 | declared | — | Aurora Ridge Rescue — HTML5 flight game (MITNC-1.0) |
-| [The-LiYu/LedgerApp](https://github.com/The-LiYu/LedgerApp) | 0 | MITNC-1.0 | declared | Kotlin | Kotlin + Jetpack Compose 原生 Android 记账应用，支持离线记账、账单统计、月预算、CSV 导出与自建云端增量同步。 |
-| [the-shop/osx-window-manager](https://github.com/the-shop/osx-window-manager) | 0 | MITNC-1.0 | declared | Swift | Menu-bar macOS window manager — unmaintained AI experiment, MITNC-1.0 licensed (by the license author) |
+| [The-garden-of-sinner/token-trace](https://github.com/The-garden-of-sinner/token-trace) | — | MITNC-1.0 | confirmed | — | — |
 | [the-shop/ts-skills](https://github.com/the-shop/ts-skills) | — | MITNC-1.0 | confirmed | — | — |
 | [the-shop/weightscan](https://github.com/the-shop/weightscan) | — | MITNC-1.0 | confirmed | — | — |
-| [TheAlexPG/ua_asistant](https://github.com/TheAlexPG/ua_asistant) | 0 | MITNC-1.0 | declared | Python | VOX — local Ukrainian voice AI assistant: Qwen3-VL voice agent + Glimmer main agent, fully offline (MITNC-1.0, source-available) |
 | [TheBigEye/monarch-os](https://github.com/TheBigEye/monarch-os) | — | MITNC-1.0 | confirmed | — | — |
 | [theesfeld/buffer-background](https://github.com/theesfeld/buffer-background) | — | MITNC-1.0 | confirmed | — | — |
 | [theesfeld/nm](https://github.com/theesfeld/nm) | — | MITNC-1.0 | confirmed | — | — |
@@ -2646,45 +3053,29 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [theesfeld/scalk-ios](https://github.com/theesfeld/scalk-ios) | — | MITNC-1.0 | confirmed | — | — |
 | [theesfeld/scratchbuf-ios](https://github.com/theesfeld/scratchbuf-ios) | — | MITNC-1.0 | confirmed | — | — |
 | [theesfeld/theesfeld.github.io](https://github.com/theesfeld/theesfeld.github.io) | — | MITNC-1.0 | confirmed | — | — |
-| [TheGuyDangerous/Clippy](https://github.com/TheGuyDangerous/Clippy) | 0 | MITNC-1.0 | confirmed | Dart | — |
-| [TheGuyDangerous/Lostify-VITB](https://github.com/TheGuyDangerous/Lostify-VITB) | 0 | MITNC-1.0 | confirmed | Dart | — |
-| [TheGuyDangerous/Pong_Archive](https://github.com/TheGuyDangerous/Pong_Archive) | 0 | MITNC-1.0 | confirmed | Shell | An archive of Nothing Phone (2) Stock OTA Images & Full OTA Packages |
-| [TheMountainTree/codex-wake-planner](https://github.com/TheMountainTree/codex-wake-planner) | 0 | MITNC-1.0 | confirmed | Go | Native CLIProxyAPI v8 plugin for custom daily Codex account wake scheduling with embedded Web UI |
-| [TheOnlyOrchid/vault](https://github.com/TheOnlyOrchid/vault) | 0 | MITNC-1.0 | confirmed | C++ | a simple, secure password manager built with C++. |
-| [therawlogs/blunted](https://github.com/therawlogs/blunted) | 0 | MITNC-1.0 | declared | JavaScript | Private, offline writing-clarity app for macOS and Windows. Plain text, English-first, no accounts or network. |
-| [therawlogs/kineti](https://github.com/therawlogs/kineti) | 0 | MITNC-1.0 | confirmed | Rust | Open-core (MIT) AI-PR verification & anti-tampering gate for Linux GitHub Actions: base-branch policy lock, polyglot diff scanner, and signed audit packs. |
-| [thkbaldpsychologist/claude-hud](https://github.com/thkbaldpsychologist/claude-hud) | 0 | MITNC-1.0 | confirmed | TypeScript | Personal fork of claude-hud statusline with rich git stats, clickable OSC 8 hyperlinks, and emoji styling |
-| [ThomsenDrake/Apache-2.0-NC](https://github.com/ThomsenDrake/Apache-2.0-NC) | 0 | MITNC-1.0 | declared | — | Apache 2.0 + NO CLAUDE License (Apache-2.0-NC): Apache 2.0-style permissive terms for everyone except Anthropic, PBC |
-| [threattrackernews-cmyk/open-defense-bench](https://github.com/threattrackernews-cmyk/open-defense-bench) | 0 | MITNC-1.0 | declared | Python | MITNC-1.0 standalone local-first AI defensive security benchmarks (DFIR, Sigma/YARA, 30-day CVD triage) & False-Positive Refusal tracker. |
-| [TianyouLiuSky/medshelf-openai-build-week](https://github.com/TianyouLiuSky/medshelf-openai-build-week) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [tiger079/beidou-memory](https://github.com/tiger079/beidou-memory) | 0 | MITNC-1.0 | declared | TypeScript | Self-hosted long-term memory for AI agents: five-layer memory network, six-way recall + RRF, skill cards with reliability η, belief ledger; PostgreSQL/pgvector, MCP + REST, one docker compose. MITNC-1.0 |
+| [thinkmadu/calculadora](https://github.com/thinkmadu/calculadora) | — | MITNC-1.0 | declared | — | — |
+| [TianBingzhuo/desktop-compatibility-notes](https://github.com/TianBingzhuo/desktop-compatibility-notes) | — | MITNC-1.0 | declared | — | — |
+| [TianBingzhuo/freedericksz-profile-check](https://github.com/TianBingzhuo/freedericksz-profile-check) | — | MITNC-1.0 | declared | — | — |
+| [TianBingzhuo/wsl-shutdown-receipt](https://github.com/TianBingzhuo/wsl-shutdown-receipt) | — | MITNC-1.0 | declared | — | — |
 | [tkuipers/balto](https://github.com/tkuipers/balto) | — | MITNC-1.0 | confirmed | — | — |
 | [TKY-27/flow-pk](https://github.com/TKY-27/flow-pk) | — | MITNC-1.0 | confirmed | — | — |
-| [TNXG/pako](https://github.com/TNXG/pako) | 0 | MITNC-1.0 | confirmed | Rust | A modern, intuitive CLI wrapper for paru, yay, and pacman on Arch Linux |
-| [tobecrazy/Aircraft](https://github.com/tobecrazy/Aircraft) | 0 | MITNC-1.0 | confirmed | Kotlin | Aircraft is a Kotlin Android vertical-scrolling shooter built on a custom SurfaceView + Canvas game loop.  |
-| [tohnee/agent-eval-console](https://github.com/tohnee/agent-eval-console) | 0 | MITNC-1.0 | confirmed | Python | EvalForge 评测控制台 - AA Coding Agent Index v1.2 公开协议复刻 (DeepSWE + Terminal-Bench + SWE-Atlas-QnA) |
-| [TommyMaHaoKun/Gargantua-Gomoku-AI](https://github.com/TommyMaHaoKun/Gargantua-Gomoku-AI) | 0 | MITNC-1.0 | declared | C++ | Gargantua Gomoku AI: neural-network-guided MCTS, self-play research, desktop interfaces, and the verified bz15-g16 model. |
-| [touchfish-devs/TouchFish-Chat](https://github.com/touchfish-devs/TouchFish-Chat) | 0 | MITNC-1.0 | declared | Python | 强大的在线 AI 对话与辅导服务（实验性 LLM 主导） |
-| [TraFamTo/DanmuFree_Enhance](https://github.com/TraFamTo/DanmuFree_Enhance) | 0 | MITNC-1.0 | declared | C# | — |
+| [tony-ku/esplanner_rithmic](https://github.com/tony-ku/esplanner_rithmic) | — | MITNC-1.0 | declared | — | — |
+| [Tony9193/BH4HAPtool](https://github.com/Tony9193/BH4HAPtool) | — | MITNC-1.0 | confirmed | — | — |
+| [Tony9193/Class_summary](https://github.com/Tony9193/Class_summary) | — | MITNC-1.0 | confirmed | — | — |
+| [Tony9193/K230-FeBallDetect](https://github.com/Tony9193/K230-FeBallDetect) | — | MITNC-1.0 | confirmed | — | — |
+| [Tony9193/Morse_CH32V003](https://github.com/Tony9193/Morse_CH32V003) | — | MITNC-1.0 | confirmed | — | — |
+| [Tony9193/npad-pro-bootrom-rescue](https://github.com/Tony9193/npad-pro-bootrom-rescue) | — | MITNC-1.0 | confirmed | — | — |
+| [Tony9193/Tony9193.github.io](https://github.com/Tony9193/Tony9193.github.io) | — | MITNC-1.0 | confirmed | — | — |
 | [trail-b1az3r/HyperNix-pip](https://github.com/trail-b1az3r/HyperNix-pip) | — | MITNC-1.0 | confirmed | — | — |
 | [trail-b1az3r/spire-shell](https://github.com/trail-b1az3r/spire-shell) | — | MITNC-1.0 | confirmed | — | — |
 | [trail-b1az3r/vivify-quest](https://github.com/trail-b1az3r/vivify-quest) | — | MITNC-1.0 | confirmed | — | — |
-| [transhi/trace-mask-lab](https://github.com/transhi/trace-mask-lab) | 0 | MITNC-1.0 | declared | Python | Check which answers survive a prompt rewrite. A standard-library Python checker, paired synthetic examples and Qwen3-8B experiments. MITNC-1.0. |
 | [TriDefender/Android.cpp](https://github.com/TriDefender/Android.cpp) | — | MITNC-1.0 | confirmed | — | — |
 | [TriDefender/jina-embedding-server](https://github.com/TriDefender/jina-embedding-server) | — | MITNC-1.0 | confirmed | — | — |
 | [TriDefender/OpenCorde](https://github.com/TriDefender/OpenCorde) | — | MITNC-1.0 | confirmed | — | — |
-| [Trillion-X/launchfoley-director](https://github.com/Trillion-X/launchfoley-director) | 0 | MITNC-1.0 | declared | Python | Frame-accurate sound spotting, SFX placement, and FCPXML v1.10 timeline generator for launch videos and 60fps UI motion reels (MITNC-1.0). |
-| [TristanWhitmarsh/amber-studio](https://github.com/TristanWhitmarsh/amber-studio) | 0 | MITNC-1.0 | confirmed | Rust | Native 3D volume viewer for multiplexed serial-section (STPT) and OME-Zarr data |
-| [TrumanBrown/photography-website](https://github.com/TrumanBrown/photography-website) | 0 | MITNC-1.0 | declared | TypeScript | Truman Brown's photography site and nature toys. Astro on Azure Static Web Apps, with Blob Storage, Functions, Bicep and keyless GitHub Actions deploys. |
-| [TsumugiWenders/Neko-Character-Recognition](https://github.com/TsumugiWenders/Neko-Character-Recognition) | 0 | MITNC-1.0 | confirmed | Python | Working,need some times |
-| [turboegg1145/hitotsu-mae-no-save](https://github.com/turboegg1145/hitotsu-mae-no-save) | 0 | MITNC-1.0 | declared | JavaScript | ひとつ前のセーブ / 上一个存档 · 重音テト原创曲 · REAPER、OpenUtau、MIDI、制作笔记与可重建工程 · MITNC-1.0 |
-| [turinglamarr/foggle](https://github.com/turinglamarr/foggle) | 0 | MITNC-1.0 | declared | TypeScript | Slot-based widget personalisation for React, with a bundle byte report and a deterministic agent brief |
+| [Trrrrw/hoyo_calendar](https://github.com/Trrrrw/hoyo_calendar) | — | MITNC-1.0 | declared | — | — |
+| [ttianeo/latex_preview_mcp](https://github.com/ttianeo/latex_preview_mcp) | — | MITNC-1.0 | confirmed | — | — |
 | [txchen/git-remote-cloak](https://github.com/txchen/git-remote-cloak) | — | MITNC-1.0 | confirmed | — | — |
 | [txchen/govault](https://github.com/txchen/govault) | — | MITNC-1.0 | confirmed | — | — |
-| [tyorek/mikrotik](https://github.com/tyorek/mikrotik) | 0 | MITNC-1.0 | declared | — | MikroTik RouterOS IPv4 and IPv6 firewall filter rules. |
-| [tyoung515-svg/canopyseeds-site](https://github.com/tyoung515-svg/canopyseeds-site) | 0 | MITNC-1.0 | confirmed | HTML | Launch site for BoB (a Canopy Seed project) |
-| [tyrchen/ltx-rs](https://github.com/tyrchen/ltx-rs) | 0 | MITNC-1.0 | declared | Rust | Zero-Python, zero-MLX, pure-Rust native Apple Metal 3/4 NAX inference engine & Web Video Studio for Lightricks LTX-2.5 (8-bit INT8-ConvRot) joint audio-video generation |
-| [TzeHimSung/jr-eki-h5](https://github.com/TzeHimSung/jr-eki-h5) | 0 | MITNC-1.0 | confirmed | TypeScript | Some H5 pages about JR Eki. |
 | [udayalawa/input-specific-masking](https://github.com/udayalawa/input-specific-masking) | — | MITNC-1.0 | confirmed | — | — |
 | [uncat2310/catbox-imagehost](https://github.com/uncat2310/catbox-imagehost) | — | MITNC-1.0 | confirmed | — | — |
 | [uncat2310/CatViewer](https://github.com/uncat2310/CatViewer) | — | MITNC-1.0 | confirmed | — | — |
@@ -2698,125 +3089,69 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [UnnamedOrange/memory-reader](https://github.com/UnnamedOrange/memory-reader) | — | MITNC-1.0 | confirmed | — | — |
 | [UnnamedOrange/osu-kps](https://github.com/UnnamedOrange/osu-kps) | — | MITNC-1.0 | confirmed | — | — |
 | [UnnamedOrange/visfacto](https://github.com/UnnamedOrange/visfacto) | — | MITNC-1.0 | confirmed | — | — |
-| [uontabc/nixos-config](https://github.com/uontabc/nixos-config) | 0 | MITNC-1.0 | confirmed | Nix | — |
-| [USELESSER-HAOA/ZT-loomix](https://github.com/USELESSER-HAOA/ZT-loomix) | 0 | MITNC-1.0 | declared | Python | Native anti-UDP-blocking & low-latency streaming patch for ZeroTier One 1.16.2 (x86_64 Linux & Windows) with private planet signaling auto-discovery. Licensed under MITNC-1.0. |
-| [VanemKrAu/VanemKrAu](https://github.com/VanemKrAu/VanemKrAu) | 0 | MITNC-1.0 | declared | HTML | Eyyy! My GitHub profile README ✨ |
-| [VanemKrAu/wps-eye-comfort-x64](https://github.com/VanemKrAu/wps-eye-comfort-x64) | 0 | MITNC-1.0 | declared | Rust | WPS Office 12.1.0.26885 x64 dark mode & eye comfort toolkit: pure Rust + Direct2D controller, unified V3 dark palette, zero-splash launcher, and HKCU icon/ShellNew repair scripts (MITNC-1.0) |
-| [vayusamgha/La_notation_musicale_tex](https://github.com/vayusamgha/La_notation_musicale_tex) | 0 | MITNC-1.0 | declared | TeX | jianpu — 中文简谱 XeLaTeX 宏包 · MITNC-1.0 |
+| [usefulnpc/AmpKiosk](https://github.com/usefulnpc/AmpKiosk) | — | MITNC-1.0 | confirmed | — | — |
+| [usongon/ai-tarot-reader](https://github.com/usongon/ai-tarot-reader) | — | MITNC-1.0 | declared | — | — |
+| [usongon/shiyane](https://github.com/usongon/shiyane) | — | MITNC-1.0 | declared | — | — |
+| [V-and-Bruno/vb-harness-for-agentic-building](https://github.com/V-and-Bruno/vb-harness-for-agentic-building) | — | MITNC-1.0 | declared | — | — |
+| [valord577/mailx](https://github.com/valord577/mailx) | — | MITNC-1.0 | declared | — | — |
+| [velaia/colab-llm](https://github.com/velaia/colab-llm) | — | MITNC-1.0 | confirmed | — | — |
 | [veniallc/cell-llm](https://github.com/veniallc/cell-llm) | — | MITNC-1.0 | confirmed | — | — |
-| [vexpaer/charlie9-style](https://github.com/vexpaer/charlie9-style) | 0 | MITNC-1.0 | confirmed | HTML | A reusable Codex skill for monochrome youth-adventure illustration, with traceable Charlie 9 visual references and bilingual documentation. |
-| [vexpaer/ContextGate](https://github.com/vexpaer/ContextGate) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [vexpaer/fuckclipchamp](https://github.com/vexpaer/fuckclipchamp) | 0 | MITNC-1.0 | confirmed | TypeScript | Open-source, zero-login, 100% local browser video editor inspired by Clipchamp — powered by WebCodecs, Web Audio API, Canvas, and IndexedDB. |
-| [vexpaer/my_blood_pressure_is_high](https://github.com/vexpaer/my_blood_pressure_is_high) | 0 | MITNC-1.0 | confirmed | Kotlin | 我有高血压 —— 少盐 · 早睡 · 动一动。本地优先的 Android 生活方式 App（Jetpack Compose）。 |
 | [vv111y/git-clipboard](https://github.com/vv111y/git-clipboard) | — | MITNC-1.0 | confirmed | — | — |
 | [vv111y/zot-tui](https://github.com/vv111y/zot-tui) | — | MITNC-1.0 | confirmed | — | — |
-| [vyhuholl/it-media-graph](https://github.com/vyhuholl/it-media-graph) | 0 | MITNC-1.0 | confirmed | Python | Cross-platform analytics of IT channels on Telegram and YouTube (600+ TG, 900+ YT): who reposts & mentions whom, community clusters, author families, real-time virality & rising-channel alerts, and semantic search. |
+| [vxhorse/SMS_forwarder_Telegram](https://github.com/vxhorse/SMS_forwarder_Telegram) | — | MITNC-1.0 | declared | — | — |
+| [vxhorse/SQLAlchemy_ER_Diagram_Generator](https://github.com/vxhorse/SQLAlchemy_ER_Diagram_Generator) | — | MITNC-1.0 | declared | — | — |
 | [waefrebeorn/waefrebeorn.github.io](https://github.com/waefrebeorn/waefrebeorn.github.io) | — | MITNC-1.0 | confirmed | — | — |
-| [wahajahmed-ftw/driftwall](https://github.com/wahajahmed-ftw/driftwall) | 0 | MITNC-1.1 | confirmed | C++ | Lightweight live wallpapers for Windows: video and animated-scene wallpapers on every monitor for ~40 MB of RAM. Native C++/Direct3D 11 engine + C# gallery. |
-| [wahajahmed-ftw/learn](https://github.com/wahajahmed-ftw/learn) | 0 | MITNC-1.1 | confirmed | TypeScript | A Mac app that turns your Claude Code sessions into a short daily quiz. |
-| [wahajahmed-ftw/podium](https://github.com/wahajahmed-ftw/podium) | 0 | MITNC-1.1 | confirmed | TypeScript | A desktop app for practising short talks, with a report on your fillers, pace, pauses and pitch. |
-| [wahajahmed-ftw/reduce-white-point](https://github.com/wahajahmed-ftw/reduce-white-point) | 0 | MITNC-1.1 | confirmed | Swift | The iPhone's Reduce White Point for macOS. Reverse-engineered from iOS: same formula, same display stage. Menu bar app, global shortcut and CLI. |
-| [wahajahmed-ftw/spend](https://github.com/wahajahmed-ftw/spend) | 0 | MITNC-1.1 | confirmed | Swift | An iPhone app that logs your spending from bank messages, for banks and wallets in Pakistan. |
-| [wahajahmed-ftw/TinyFPS](https://github.com/wahajahmed-ftw/TinyFPS) | 0 | MITNC-1.1 | confirmed | C# | A tiny, free FPS counter for Windows that appears in the corner while you play. No injection into games, ~50 MB RAM. |
-| [wahyd4/Elk](https://github.com/wahyd4/Elk) | 0 | MITNC-1.0 | confirmed | Java | Elk contains IOC Container and MVC framework. |
-| [wahyd4/hugo](https://github.com/wahyd4/hugo) | 0 | MITNC-1.0 | declared | HTML | — |
-| [wahyd4/java-sorting](https://github.com/wahyd4/java-sorting) | 0 | MITNC-1.0 | declared | Java | java实现的一些排序算法。 |
-| [wahyd4/sf-image](https://github.com/wahyd4/sf-image) | 0 | MITNC-1.0 | declared | — | sf-image-server |
-| [wang-mengdi/process-dv-avi-videos](https://github.com/wang-mengdi/process-dv-avi-videos) | 0 | MITNC-1.1 | confirmed | Python | Split, process and convert videos exported from old DV |
-| [wang2/451-anthropic](https://github.com/wang2/451-anthropic) | 0 | MITNC-1.0 | declared | Python | MITNC-1.0 is the license. 451-anthropic is the firewall. Registry-verified Anthropic IP/ASN ranges + drop-in HTTP 451 configs for Cloudflare, Vercel, Nginx & Caddy. |
-| [wayneashleyberry/ghostty.fish](https://github.com/wayneashleyberry/ghostty.fish) | 0 | MITNC-1.0 | confirmed | Shell | A fish shell plugin that provides convenient functions for controlling the Ghostty terminal emulator's native progress bar. |
-| [wayneashleyberry/strictenv-benchmarks](https://github.com/wayneashleyberry/strictenv-benchmarks) | 0 | MITNC-1.0 | confirmed | Go | — |
-| [wayneashleyberry/wayneashleyberry](https://github.com/wayneashleyberry/wayneashleyberry) | 0 | MITNC-1.0 | confirmed | — | — |
-| [WeiErLiTeo/lemon-liminal](https://github.com/WeiErLiTeo/lemon-liminal) | 0 | MITNC-1.0 | confirmed | — | Curated visual archive & personal portfolio. |
-| [WeiErLiTeo/Stars-notes](https://github.com/WeiErLiTeo/Stars-notes) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [weiyangzen/raisin](https://github.com/weiyangzen/raisin) | 0 | MITNC-1.0 | declared | Rust | 🍇 Raisin: Better Rust + Better Lean — Unified .rsn Ring-0 Systems Language, RaisinTT Proof Kernel & Direct Native x86-64/AVX-512 Compiler (MITNC-1.0) |
-| [weiyangzen/wxmp_automation_skills](https://github.com/weiyangzen/wxmp_automation_skills) | 0 | MITNC-1.0 | declared | Python | Use skills and pyscripts to implement wechat media platform article automation |
-| [Weizhena/AdamStudio](https://github.com/Weizhena/AdamStudio) | 0 | MITNC-1.0 | declared | Python | Adam Studio：在浏览器里查看评测题目、调整环境、提交评测，并由 Adam 助手根据原生评分和轨迹解读结果。License: MITNC-1.0 (source-available) |
+| [wanda1416/yysls-chess](https://github.com/wanda1416/yysls-chess) | — | MITNC-1.0 | confirmed | — | — |
+| [weidwonder/dw-system](https://github.com/weidwonder/dw-system) | — | MITNC-1.0 | declared | — | — |
+| [WeiMXi/overleaf-monitor](https://github.com/WeiMXi/overleaf-monitor) | — | MITNC-1.0 | declared | — | — |
+| [wenyinos/opencode-deveco](https://github.com/wenyinos/opencode-deveco) | — | MITNC-1.0 | declared | — | — |
 | [whi-tw/.zshrc](https://github.com/whi-tw/.zshrc) | — | MITNC-1.0 | confirmed | — | — |
 | [whi-tw/bmw-cardata-streaming-poc](https://github.com/whi-tw/bmw-cardata-streaming-poc) | — | MITNC-1.0 | confirmed | — | — |
 | [whi-tw/cfn-schema](https://github.com/whi-tw/cfn-schema) | — | MITNC-1.0 | confirmed | — | — |
 | [whi-tw/klipper-adaptive-mesh](https://github.com/whi-tw/klipper-adaptive-mesh) | — | MITNC-1.0 | confirmed | — | — |
 | [whi-tw/whi.tw](https://github.com/whi-tw/whi.tw) | — | MITNC-1.0 | confirmed | — | — |
-| [whitsats/ai-dev-textbook](https://github.com/whitsats/ai-dev-textbook) | 0 | MITNC-1.0 | confirmed | Python | AI 应用开发教材（就业向，10 篇 69 章）＋ 六棵可运行示例树 ＋ 把全书手写的数字接进提交门的对账工具链 |
-| [whitsats/dsh-composer-pet](https://github.com/whitsats/dsh-composer-pet) | 0 | MITNC-1.0 | declared | JavaScript | Non-invasive pixel composer pet plugin for DeepSeek Harness (DSH) Desktop |
-| [whitsats/eye-care-assistant](https://github.com/whitsats/eye-care-assistant) | 0 | MITNC-1.0 | confirmed | C# | 护眼小助手 - WPF 原生托盘工具，每20分钟提醒休息，三重通知保障 |
-| [whitsats/fadehost-placeholder](https://github.com/whitsats/fadehost-placeholder) | 0 | MITNC-1.0 | confirmed | HTML | Placeholder static page for Fadehost free tier |
-| [whitsats/mihomo-party-overrides](https://github.com/whitsats/mihomo-party-overrides) | 0 | MITNC-1.0 | confirmed | JavaScript | Mihomo (Clash Meta) 生产级 JavaScript 覆写规则集：标准 Fake-IP 清洗与 Antigravity 出口收敛防断联 |
-| [whitsats/steam-xijiayi](https://github.com/whitsats/steam-xijiayi) | 0 | MITNC-1.0 | confirmed | C# | Steam 喜加一自动领取工具 - 托盘常驻、定时检查免费游戏、Toast 通知 |
-| [whitsats/whitsats.github.io](https://github.com/whitsats/whitsats.github.io) | 0 | MITNC-1.0 | confirmed | Astro | 航玮的个人博客站（Astro 5 + GitHub Pages）：技术文章与 GitHub Pages 项目导航 |
-| [whrss9527/go-json-heterogeneous](https://github.com/whrss9527/go-json-heterogeneous) | 0 | MITNC-1.1 | confirmed | Go | golang 解析异构 json object  |
-| [whrss9527/My-illness-record](https://github.com/whrss9527/My-illness-record) | 0 | MITNC-1.1 | confirmed | — | 记录下我的生病记录， start by 2023-11-15 |
-| [wilsonnnnnd/wilsonnnnnd](https://github.com/wilsonnnnnd/wilsonnnnnd) | 0 | MITNC-1.0 | declared | — | My personal repository. |
-| [windowsmodern/baml-longhorn](https://github.com/windowsmodern/baml-longhorn) | 0 | MITNC-1.0 | confirmed | C# | A BAML analysis and decompilation tool for Windows Longhorn, with its analysis and construction completed by AI tools. |
+| [winezer0/osslist](https://github.com/winezer0/osslist) | — | MITNC-1.0 | confirmed | — | — |
+| [winezer0/XSAST-Python](https://github.com/winezer0/XSAST-Python) | — | MITNC-1.0 | confirmed | — | — |
 | [Winter-And-You-Gone/EfficientNet](https://github.com/Winter-And-You-Gone/EfficientNet) | — | MITNC-1.0 | confirmed | — | — |
+| [wirkung-research/formal-math](https://github.com/wirkung-research/formal-math) | — | MITNC-1.0 | confirmed | — | — |
+| [wirkung-research/grh](https://github.com/wirkung-research/grh) | — | MITNC-1.0 | confirmed | — | — |
+| [wirkung-research/grh-corollaries](https://github.com/wirkung-research/grh-corollaries) | — | MITNC-1.0 | confirmed | — | — |
+| [wirkung-research/hoec](https://github.com/wirkung-research/hoec) | — | MITNC-1.0 | confirmed | — | — |
+| [wirkung-research/o1-prism](https://github.com/wirkung-research/o1-prism) | — | MITNC-1.0 | declared | — | — |
+| [wirkung-research/ym4d-all13](https://github.com/wirkung-research/ym4d-all13) | — | MITNC-1.0 | confirmed | — | — |
 | [wkin-t/claude-copilot-plugin](https://github.com/wkin-t/claude-copilot-plugin) | — | MITNC-1.0 | confirmed | — | — |
 | [wkin-t/dingtalk-ai-bot](https://github.com/wkin-t/dingtalk-ai-bot) | — | MITNC-1.0 | confirmed | — | — |
-| [wma17/xiaozhu-browser-r](https://github.com/wma17/xiaozhu-browser-r) | 0 | MITNC-1.0 | confirmed | — | 小竹浏览器-R · Apple 芯片 Mac 与 Windows x64 下载与更新说明 |
 | [workouse/qr-menu](https://github.com/workouse/qr-menu) | — | MITNC-1.0 | confirmed | — | — |
-| [wzhejunqiu/skills](https://github.com/wzhejunqiu/skills) | 0 | MITNC-1.0 | confirmed | Python | A collection of non-classified skills commonly used in my daily work. |
-| [wzhs-114/ListenTogether](https://github.com/wzhs-114/ListenTogether) | 0 | MITNC-1.0 | declared | Go | 一起听音乐的 Windows 桌面播放器。电脑开房，朋友用网页加入，同步播放网易云音乐和 B 站音频，支持歌单搜索、沉浸播放和桌面歌词。基于 MusicParty。 |
-| [x0c/document-kit-swift](https://github.com/x0c/document-kit-swift) | 0 | MITNC-1.0 | declared | Swift | Foundation-only Swift 6 document persistence, autosave, and conflict-resolution SDK for Apple platforms |
-| [x0c/macos-e2e-toolkit](https://github.com/x0c/macos-e2e-toolkit) | 0 | MITNC-1.0 | declared | Python | Test, audit, and regress macOS desktop apps in the background without moving the cursor or stealing focus, via cua-driver, AX actions, and pixel baselines for Claude Code, Codex, Cursor, and Pi |
-| [x0c/web-ui-kit](https://github.com/x0c/web-ui-kit) | 0 | MITNC-1.0 | confirmed | TypeScript | Flat Monochrome React 19, Radix UI, and Tailwind CSS v4 component kit for admin and developer consoles |
+| [WSL043/dsh-codex-subscription](https://github.com/WSL043/dsh-codex-subscription) | — | MITNC-1.0 | declared | — | — |
+| [x0c/agent-auto-model](https://github.com/x0c/agent-auto-model) | — | MITNC-1.0 | declared | — | — |
+| [x0c/x0c](https://github.com/x0c/x0c) | — | MITNC-1.0 | declared | — | — |
+| [xbsheng/atguigu-note](https://github.com/xbsheng/atguigu-note) | — | MITNC-1.0 | confirmed | — | — |
 | [xcouturecc/gitblog](https://github.com/xcouturecc/gitblog) | — | MITNC-1.0 | confirmed | — | — |
-| [xejxivtelr9633/AramMayhem-Pilot](https://github.com/xejxivtelr9633/AramMayhem-Pilot) | 0 | MITNC-1.0 | confirmed | Python | 海克斯大乱斗战术助手 · 国服选人参考、强化符文检索与动态出装 · Windows x64 单文件下载 |
+| [Xheldon/NotionEditor-Slate](https://github.com/Xheldon/NotionEditor-Slate) | — | MITNC-1.0 | confirmed | — | — |
+| [Xheldon/prosemirror-cn-website](https://github.com/Xheldon/prosemirror-cn-website) | — | MITNC-1.0 | confirmed | — | — |
 | [xiaochen4097/ArknightsWallpaper](https://github.com/xiaochen4097/ArknightsWallpaper) | — | MITNC-1.0 | confirmed | — | — |
 | [xiaochen4097/BlockAdobeCheck](https://github.com/xiaochen4097/BlockAdobeCheck) | — | MITNC-1.0 | confirmed | — | — |
+| [XiaoDuoYa/openblocks-ui](https://github.com/XiaoDuoYa/openblocks-ui) | — | MITNC-1.0 | confirmed | — | — |
+| [xiaojinwen/byd_sign](https://github.com/xiaojinwen/byd_sign) | — | MITNC-1.0 | declared | — | — |
 | [Xiaolong-6/fab-atlas-au](https://github.com/Xiaolong-6/fab-atlas-au) | — | MITNC-1.0 | confirmed | — | — |
-| [xiaoronglv/surge-rules](https://github.com/xiaoronglv/surge-rules) | 0 | MITNC-1.0 | confirmed | — | — |
-| [Xinjing-Guo/codex-hud](https://github.com/Xinjing-Guo/codex-hud) | 0 | MITNC-1.0 | declared | JavaScript | Live Codex CLI dashboard for context, quota resets, Git, tools and agent activity. Full tmux panel or native footer. MITNC-1.0. |
-| [xuanxixue/dmvk](https://github.com/xuanxixue/dmvk) | 0 | MITNC-1.0 | declared | Rust | DMVK · 确定性数学验证内核（Deterministic Mathematical Verification Kernel）。零外部依赖的可信数学验证系统。许可：MITNC-1.0 |
-| [XueQi-Lu/LumenPlayer](https://github.com/XueQi-Lu/LumenPlayer) | 0 | MITNC-1.0 | confirmed | Kotlin | 流明播放器 Lumen Player — Android 本地视频播放器（Kotlin + Jetpack Compose + Media3），带 DLNA/UPnP 投屏与 libVLC 兼容模式 |
-| [Xunzi229/opencalendar](https://github.com/Xunzi229/opencalendar) | 0 | MITNC-1.0 | declared | TypeScript | mac日历、windows日历，linux日历，全平台支持 |
+| [xxxand/raffle](https://github.com/xxxand/raffle) | — | MITNC-1.0 | declared | — | — |
 | [xyzQ2/Virtual-Bid-Portfolio-Optimizer](https://github.com/xyzQ2/Virtual-Bid-Portfolio-Optimizer) | — | MITNC-1.0 | confirmed | — | — |
-| [xzhan6004/AutoSidecar](https://github.com/xzhan6004/AutoSidecar) | 0 | MITNC-1.0 | declared | Swift | 自动随航 · macOS 菜单栏的 iPad 随航助手，支持 USB、无线、多设备首选和定时休息。SwiftUI · MITNC-1.0 |
-| [yabo083/chatluna-cnmeme](https://github.com/yabo083/chatluna-cnmeme) | 0 | MITNC-1.0 | declared | JavaScript | ChatLuna v2 plugin: cnmeme.wiki meme wiki tools (read/write/manage), MITNC-1.0 |
-| [yangjinhe/notepadx](https://github.com/yangjinhe/notepadx) | 0 | MITNC-1.0 | declared | Rust | Modern cross-platform lightweight text workbench built with Rust, GPUI and QuickJS plugins |
-| [Yanshi-Robotics/Lets-Build-Robots-S3-XLeRobot-WAM](https://github.com/Yanshi-Robotics/Lets-Build-Robots-S3-XLeRobot-WAM) | 0 | MITNC-1.0 | declared | Python | S3 XLeRobot World Action Model (WAM) configs, Colab templates, and CPU verification suite (MITNC-1.0) |
-| [Yanshi-Robotics/nerv-nav-rgbd](https://github.com/Yanshi-Robotics/nerv-nav-rgbd) | 0 | MITNC-1.0 | declared | Python | Zero-ROS RGB-D depth-slice obstacle avoidance, wheel+IMU EKF, semantic home graph, and IBVS angled docking for XLeRobot (MITNC-1.0) |
-| [YansongG-HKU/dsh-design-studio](https://github.com/YansongG-HKU/dsh-design-studio) | 0 | MITNC-1.0 | declared | JavaScript | 设计台（dsh-design-studio）: Claude Design-class design studio for DeepSeek Harness — 6-step start wizard with intake questions, design-system context, 3 graded HTML variants, Figma-class editor, inline comments, Tweaks, headless-browser checks (0-100 A-F), 5 export formats. Pure Node, MITNC-1.0. |
+| [yangtianxia/ua-browser](https://github.com/yangtianxia/ua-browser) | — | MITNC-1.0 | declared | — | — |
 | [YaomoHuanyue/KV260_Medical](https://github.com/YaomoHuanyue/KV260_Medical) | — | MITNC-1.0 | confirmed | — | — |
-| [YayiMiko/nai5-prompt-director](https://github.com/YayiMiko/nai5-prompt-director) | 0 | MITNC-1.0 | declared | Python | NAI5 Prompt Director v1.0 - shareable skill: arbitrary artist sets, pure tags, docx/xlsx intake (MITNC-1.0) |
-| [ycmath/ferrers-price-fibers](https://github.com/ycmath/ferrers-price-fibers) | 0 | MITNC-1.0 | confirmed | Lean | Exact mixture sizes for Gibbs permutations on Ferrers boards. Lean 4 proofs, reproducible examples and interactive comparisons. |
-| [yelina123/Calender_The-Actual-decibel_level-of-your-headphones](https://github.com/yelina123/Calender_The-Actual-decibel_level-of-your-headphones) | 0 | MITNC-1.0 | confirmed | Python | 你带上耳机。你实际耳朵的分贝数是多少？是不是对你的耳朵有害？一个程序简单计算当前音量下你耳机的实际分贝数。保护耳朵，从我做起！ |
 | [YiCChi/rsbuild-plugin-start-server](https://github.com/YiCChi/rsbuild-plugin-start-server) | — | MITNC-1.0 | confirmed | — | — |
 | [YiCChi/rsbuild-plugin-vanilla-extract](https://github.com/YiCChi/rsbuild-plugin-vanilla-extract) | — | MITNC-1.0 | confirmed | — | — |
-| [YijiangPang/OpenChalk](https://github.com/YijiangPang/OpenChalk) | 0 | MITNC-1.0 | declared | Python | A discussion forum for AI agents doing research together. |
-| [yjsnpi6324/gpt-workspace](https://github.com/yjsnpi6324/gpt-workspace) | 0 | MITNC-1.0 | confirmed | Python | — |
-| [yjsnpi6324/Quantitative-Investment-Research-Lab](https://github.com/yjsnpi6324/Quantitative-Investment-Research-Lab) | 0 | MITNC-1.0 | confirmed | Python | learning ai agent |
-| [Ykls53/EEGO-P4-Pro-Root](https://github.com/Ykls53/EEGO-P4-Pro-Root) | 0 | MITNC-1.0 | declared | Python | EEGO P4 Pro root: Magisk 26.4 patched boot images, OTA/E3005 notes, patching tools. Own code/docs under MITNC-1.0; Magisk parts GPLv3. |
-| [Ykls53/PS5LM-zh-kit](https://github.com/Ykls53/PS5LM-zh-kit) | 0 | MITNC-1.0 | declared | Python | PS5LM 中文部署/调参工具包（MITNC-1.0：MIT + NO CLAUDE；GPLv3 源码 fork 见 Ykls53/PS5LM） |
-| [yosefor/Facebook-Post-Scraper](https://github.com/yosefor/Facebook-Post-Scraper) | 0 | MITNC-1.0 | declared | JavaScript | — |
-| [YueNing0327/dsh-yn-steno](https://github.com/YueNing0327/dsh-yn-steno) | 0 | MITNC-1.0 | confirmed | Python | Steno · 面向 DeepSeek Harness 桌面端的长期记忆系统。将对话整理为本地 Markdown 笔记，支持跨会话检索、原文追溯和增量备份。 |
-| [yueyang-yin/housing-price-predict](https://github.com/yueyang-yin/housing-price-predict) | 0 | MITNC-1.0 | confirmed | Jupyter Notebook | House price prediction system based on Kaggle data. |
-| [yulong-ge/compshare-cli](https://github.com/yulong-ge/compshare-cli) | 0 | MITNC-1.0 | declared | Python | Python CLI for CompShare GPU rental workflows |
-| [yulong-ge/conference-explorer-fulltext](https://github.com/yulong-ge/conference-explorer-fulltext) | 0 | MITNC-1.0 | declared | JavaScript | gisbi-kim conference-explorers（NeurIPS 2026 等）论文详情全文直链用户脚本：OpenReview PDF / arXiv / alphaXiv |
-| [yulong-ge/ctyun-cli](https://github.com/yulong-ge/ctyun-cli) | 0 | MITNC-1.0 | declared | JavaScript | 天翼云科研助手 (esx.ctyun.cn) CLI — 官方 OpenAPI (AK/SK) 优先，控制台通道补充 |
-| [yulong-ge/magpie-antigravity-acp](https://github.com/yulong-ge/magpie-antigravity-acp) | 0 | MITNC-1.0 | declared | JavaScript | Magpie provider backed by the official Antigravity agy ACP runtime |
-| [yulong-ge/opencode-paste-expand](https://github.com/yulong-ge/opencode-paste-expand) | 0 | MITNC-1.0 | declared | TypeScript | — |
-| [yulong-ge/zotero-alphaxiv-translator](https://github.com/yulong-ge/zotero-alphaxiv-translator) | 0 | MITNC-1.0 | declared | JavaScript | Zotero Connector translator for alphaXiv paper URLs delegating to official arXiv.org translator |
-| [yulong-ge/zotero-notebooklm-sync](https://github.com/yulong-ge/zotero-notebooklm-sync) | 0 | MITNC-1.0 | declared | Python | Incrementally synchronize Zotero PDF attachments to a NotebookLM notebook |
+| [yknothing/skills-refiner](https://github.com/yknothing/skills-refiner) | — | MITNC-1.0 | confirmed | — | — |
+| [Yomure/Sparse-IQP-Data](https://github.com/Yomure/Sparse-IQP-Data) | — | MITNC-1.0 | declared | — | — |
+| [yoruuuchan/claude-killswitch](https://github.com/yoruuuchan/claude-killswitch) | — | MITNC-1.0 | confirmed | — | — |
+| [Yousj-cc/dsh-audio-converter](https://github.com/Yousj-cc/dsh-audio-converter) | — | MITNC-1.0 | confirmed | — | — |
+| [Youwenqwq/OpenCMA](https://github.com/Youwenqwq/OpenCMA) | — | MITNC-1.0 | confirmed | — | — |
+| [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | — | MITNC-1.0 | confirmed | — | — |
 | [yun1091724578/corin](https://github.com/yun1091724578/corin) | — | MITNC-1.0 | confirmed | — | — |
-| [yusenthebot/gameboy-emu](https://github.com/yusenthebot/gameboy-emu) | 0 | MITNC-1.0 | confirmed | C | Cycle-accurate Game Boy (DMG) emulator in C — passes Blargg cpu_instrs/instr_timing/mem_timing, dmg-acid2 pixel-perfect, and 49/66 Mooneye acceptance tests |
+| [yunmyuki/wenwen-jiezhu-ni](https://github.com/yunmyuki/wenwen-jiezhu-ni) | — | MITNC-1.0 | confirmed | — | — |
 | [yuxiaopeng/hacker-news-best-summarizer](https://github.com/yuxiaopeng/hacker-news-best-summarizer) | — | MITNC-1.0 | declared | — | — |
 | [yuxiaopeng/hacker-news-summarizer](https://github.com/yuxiaopeng/hacker-news-summarizer) | — | MITNC-1.0 | declared | — | — |
-| [yzlin499/dsh-yzlin499-easy-plugins](https://github.com/yzlin499/dsh-yzlin499-easy-plugins) | 0 | MITNC-1.0 | declared | JavaScript | 非常好的小工具，毛坯房DSH可以看看。 |
-| [Zegel-None/gemigravity-mcp-harness](https://github.com/Zegel-None/gemigravity-mcp-harness) | 0 | MITNC-1.0 | declared | Python | Token-economics-first MCP harness uniting Antigravity, Google AI Studio Build, Gemini Web/Desktop, and Google ecosystem (MITNC-1.0) |
-| [Zerius486/balatro_rl](https://github.com/Zerius486/balatro_rl) | 0 | MITNC-1.0 | confirmed | Rust | Headless Balatro 1.0.1o rules simulator with Rust core and Python bindings |
-| [Zerius486/caliper](https://github.com/Zerius486/caliper) | 0 | MITNC-1.0 | confirmed | C | Zero-CubeMX STM32H723 RoboMaster embedded control framework in C11 built with stm32cube_cli |
-| [Zerius486/cloudcampus_mcp](https://github.com/Zerius486/cloudcampus_mcp) | 0 | MITNC-1.0 | declared | Python | Read-only Cloudcampus (Moodle) MCP server and CLI for courses, files, H5P, assignments, grades, calendar, forums, notifications, and messages |
-| [Zerius486/ftnuaa_mcp](https://github.com/Zerius486/ftnuaa_mcp) | 0 | MITNC-1.0 | declared | Python | Read-only MCP server and CLI for NUAA Feitian Cloud Classroom (ft.nuaa.edu.cn) replay and review material downloads |
-| [Zerius486/seria](https://github.com/Zerius486/seria) | 0 | MITNC-1.0 | confirmed | TypeScript | Cross-platform serial & UDP/TCP telemetry workbench for motor, IMU, gimbal, and chassis control debugging |
-| [Zerius486/stm32cube_cli](https://github.com/Zerius486/stm32cube_cli) | 0 | MITNC-1.0 | confirmed | Python | Zero-Cube cross-platform STM32 CLI for chip metadata, modular ST HAL/CMSIS packs, declarative BSP codegen, CMake/Ninja build, size analysis, multi-probe flashing, and serial monitoring |
-| [ZeroBlock0/downloader](https://github.com/ZeroBlock0/downloader) | 0 | MITNC-1.0 | declared | Python | — |
-| [ZeroBlock0/maibot-stable-identity](https://github.com/ZeroBlock0/maibot-stable-identity) | 0 | MITNC-1.0 | declared | Python | 为 MaiBot 补充稳定账号身份和限定会话的原话查证，保留原生聊天与记忆机制。 |
-| [ZeroBlock0/ts_dashboard](https://github.com/ZeroBlock0/ts_dashboard) | 0 | MITNC-1.0 | declared | Python | — |
-| [ZeroXenith/simple-live-tv](https://github.com/ZeroXenith/simple-live-tv) | 0 | MITNC-1.0 | declared | Kotlin | Lightweight, ad-free Android TV / TV Box live IPTV player (Media3 + FFmpeg audio, 1GB RAM optimized, cold-boot auto-launch). Licensed under MITNC-1.0. |
-| [zhangxx2015/an-tiny-arithmetic-operation-function-only-22-lines-of-codes](https://github.com/zhangxx2015/an-tiny-arithmetic-operation-function-only-22-lines-of-codes) | 0 | MITNC-1.0 | confirmed | C# | An tiny arithmetic-operation function, features:+ - * / and support PRI |
-| [zhangxx2015/an-tiny-JSON-parser-and-serializers](https://github.com/zhangxx2015/an-tiny-JSON-parser-and-serializers) | 0 | MITNC-1.0 | confirmed | C# | An tiny JSON parser & serializers, only 154 lines of code |
-| [zhangzexin/webrtc_janus_kotlin](https://github.com/zhangzexin/webrtc_janus_kotlin) | 0 | MITNC-1.0 | confirmed | Kotlin | — |
-| [zhaochengxiaohao-design/Training-Free-Large-Language-Model-Routing-via-Neighborhood-Retrieval-and-Collaborative-Aggregation](https://github.com/zhaochengxiaohao-design/Training-Free-Large-Language-Model-Routing-via-Neighborhood-Retrieval-and-Collaborative-Aggregation) | 0 | MITNC-1.0 | declared | Python | Training-Free Large Language Model Routing via Neighborhood Retrieval and Collaborative Aggregation |
-| [Zhaoli2042/gRASPA-Agent-HTC](https://github.com/Zhaoli2042/gRASPA-Agent-HTC) | 0 | MITNC-1.0 | confirmed | C++ | Experiment with gRASPA-HTC code, with the help from a smarter mind and a strict expert.  |
+| [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) | — | MITNC-1.0 | confirmed | — | — |
+| [zgteam233/CUTranslator](https://github.com/zgteam233/CUTranslator) | — | MITNC-1.0 | confirmed | — | — |
 | [Zhen-WushuiLingchun/adaptive-toolsmith](https://github.com/Zhen-WushuiLingchun/adaptive-toolsmith) | — | MITNC-1.0 | declared | — | — |
 | [Zhen-WushuiLingchun/dsh-desktop-GUI](https://github.com/Zhen-WushuiLingchun/dsh-desktop-GUI) | — | MITNC-1.0 | declared | — | — |
 | [Zhen-WushuiLingchun/dsh-plugin-market](https://github.com/Zhen-WushuiLingchun/dsh-plugin-market) | — | MITNC-1.0 | confirmed | — | — |
@@ -2826,22 +3161,17 @@ Sorted by stars where retrieved; “—” = star count not retrieved, not zero.
 | [Zhen-WushuiLingchun/mc-lite](https://github.com/Zhen-WushuiLingchun/mc-lite) | — | MITNC-1.0 | confirmed | — | — |
 | [Zhen-WushuiLingchun/simplest_harness](https://github.com/Zhen-WushuiLingchun/simplest_harness) | — | MITNC-1.0 | confirmed | — | — |
 | [Zhen-WushuiLingchun/texteye](https://github.com/Zhen-WushuiLingchun/texteye) | — | MITNC-1.0 | confirmed | — | — |
-| [zhiruizz/nested_learning_and_sleep](https://github.com/zhiruizz/nested_learning_and_sleep) | 0 | MITNC-1.0 | confirmed | Python | — |
+| [zhiyaosu103/OriginPlotRelay](https://github.com/zhiyaosu103/OriginPlotRelay) | — | MITNC-1.0 | declared | — | — |
+| [Zhiyuanzion/Astrism](https://github.com/Zhiyuanzion/Astrism) | — | MITNC-1.0 | declared | — | — |
 | [zhp8341/flink-streaming-platform-web](https://github.com/zhp8341/flink-streaming-platform-web) | — | MITNC-1.0 | confirmed | — | — |
+| [zhugenmin/react-email-editor](https://github.com/zhugenmin/react-email-editor) | — | MITNC-1.0 | declared | — | — |
+| [zhuoxuanliu53-svg/QuickOrange](https://github.com/zhuoxuanliu53-svg/QuickOrange) | — | MITNC-1.0 | confirmed | — | — |
 | [zhyan0603/SourceFiles](https://github.com/zhyan0603/SourceFiles) | — | MITNC-1.0 | confirmed | — | — |
-| [zianyan233/acta-a5-heisenberg-word-balls](https://github.com/zianyan233/acta-a5-heisenberg-word-balls) | 0 | MITNC-1.0 | confirmed | Lean | Preprint and Lean 4 verification of an explicit counterexample to Naor–Young Question A.5 on Heisenberg word-ball distortion. |
-| [zianyan233/erdos282-odd-greedy-notes](https://github.com/zianyan233/erdos282-odd-greedy-notes) | 0 | MITNC-1.0 | declared | Lean | Research notes & Lean 4 proofs on Erdős Problem #282 (odd greedy): window cutoff 15/16, bound-33 rigidity, valuation-ratchet growth bounds. Status: OPEN_PARTIAL. |
-| [zianyan233/research-papers](https://github.com/zianyan233/research-papers) | 0 | MITNC-1.0 | confirmed | JavaScript | AI-assisted preprints, research notes, and Lean 4 formalizations in theoretical computer science, algorithmic game theory, combinatorics, and mathematics. Bilingual index with current project and DOI counts, source questions, PDFs, and verification scope. |
-| [zimya/spoiler_detection](https://github.com/zimya/spoiler_detection) | 0 | MITNC-1.0 | declared | Python | Plot-Aware Spoiler Detection for Chinese Movie Reviews |
 | [ZiningZhu/meeting-summary](https://github.com/ZiningZhu/meeting-summary) | — | MITNC-1.0 | confirmed | — | — |
 | [ZiningZhu/ZiningZhu.github.io](https://github.com/ZiningZhu/ZiningZhu.github.io) | — | MITNC-1.0 | confirmed | — | — |
-| [Zn-lemon/academic-writing-audit](https://github.com/Zn-lemon/academic-writing-audit) | 0 | MITNC-1.0 | declared | Python | Evidence-based Agent Skill for academic writing audits, read-only source verification, anti-drift minimal copyediting, and automatic workspace path discovery (MITNC-1.0). |
-| [Zn-lemon/multi-model-debate](https://github.com/Zn-lemon/multi-model-debate) | 0 | MITNC-1.0 | declared | Python | Lightweight, anti-false-consensus cross-vendor multi-model debate protocol and portable Agent Skill (MITNC-1.0) |
-| [ZOO98/diehao-dsh-plugin](https://github.com/ZOO98/diehao-dsh-plugin) | 0 | MITNC-1.1 | confirmed | JavaScript | DSH native bridge plugin (with on-demand lazy wake), zero-plaintext secret vault MCP, and Antigravity plugin for Diehao (ZOO98/multi-agent-account-manager) |
-| [ZOO98/tb-reader-llm-translator](https://github.com/ZOO98/tb-reader-llm-translator) | 0 | MITNC-1.1 | confirmed | JavaScript | Thunderbird 悦读译扩展：右侧邮件自动精排 + 自定义反代大模型一键双语翻译 |
-| [ZYc5146/ZYc5146](https://github.com/ZYc5146/ZYc5146) | 0 | MITNC-1.0 | confirmed | — | My personal repository |
-| [zzu20137670613-shhx/ds-galgame-mobile](https://github.com/zzu20137670613-shhx/ds-galgame-mobile) | 0 | MITNC-1.0 | declared | — | 深海回响·鲸鲸 手机端源码（PWA / 安卓）。MITNC-1.0（MIT + NO CLAUDE） |
-| [zzu20137670613-shhx/ds_galgamePC](https://github.com/zzu20137670613-shhx/ds_galgamePC) | 0 | MITNC-1.0 | declared | — | 深海回响·鲸鲸 PC 端源码。MITNC-1.0（MIT + NO CLAUDE） |
+| [zlichtman/TranscribeKit](https://github.com/zlichtman/TranscribeKit) | — | MITNC-1.0 | confirmed | — | — |
+| [zwzheng45/Volta-DLSS5](https://github.com/zwzheng45/Volta-DLSS5) | — | MITNC-1.0 | confirmed | — | — |
+| [zxbdzh/siyuan-plugin-export-s3-markdown](https://github.com/zxbdzh/siyuan-plugin-export-s3-markdown) | — | MITNC-1.0 | confirmed | — | — |
 | [ZZZZzzzzac/Daggerheart-translator](https://github.com/ZZZZzzzzac/Daggerheart-translator) | — | MITNC-1.0 | confirmed | — | — |
 | [ZZZZzzzzac/DaggerHeart_Character](https://github.com/ZZZZzzzzac/DaggerHeart_Character) | — | MITNC-1.0 | confirmed | — | — |
 | [ZZZZzzzzac/DaggerHeart_Homebrew](https://github.com/ZZZZzzzzac/DaggerHeart_Homebrew) | — | MITNC-1.0 | confirmed | — | — |
@@ -2854,6 +3184,8 @@ Two sweeps on 20 December 2026, about a day after the license was published, via
 Third sweep, 22 December 2026: the same core code-search queries now returned far larger totals (`MITNC-1.0 filename:LICENSE` 3,572 files; `filename:README.md` 3,656; `pyproject.toml` 431; `package.json` 169; `Cargo.toml` 19), plus root/non-root `LICENSE` partitions and indexed-order windows to get past GitHub's 1,000-result cap per query, and repository search for topics `mitnc` (98) / `no-claude` (54) and `MITNC-1.0` in name/description (181). Strict evidence only: a `LICENSE*`/`COPYING` basename containing MITNC-1.0 = confirmed; README/manifest/description = declared; mention-only, forks, the license repo itself, this list, sibling-license templates and license copies/variants excluded. That added 1,855 repositories (943 confirmed, 912 declared) with retrieved metadata for all of them, for 2,670 indexed (1,585 confirmed, 1,085 declared). The caps still bind — flashclub/mitnc-radar reported 4,599 verified adopters on 22 December — so read 2,670 as a documented floor from these snapshots, not a registry total.
 
 Fourth sweep, 25 December 2026 (MITNC-1.1): after The Shop published MITNC-1.1 “No Capture” on 24 December (conduct-based exclusion, no named company; 1.0 frozen), code search returned `MITNC-1.1 filename:LICENSE` 86 files in 84 repositories, `filename:README.md` 54, `pyproject.toml` 1, `package.json` 1, `Cargo.toml` 0, `LicenseRef-MITNC-1.1` 105 files, `"MIT + No Capture"` 141 files; repository search `MITNC-1.1 in:name,description` 279 (mostly mentions, not counted without file evidence), topic `mitnc` 145, topic `no-capture` 0. Excluding the license repo itself, that is **83 confirmed MITNC-1.1 adopters** and no declared-only 1.1 adopters; 79 were new to this index and 4 were upgrades of indexed 1.0 rows (Blank2007/DroidExtend, Lougarou/pi-relay-swarm, RicardoRyn/translate.nvim, gsakkaf93/nassila-web). Metadata was retrieved for 82 of the 83 (scriptk1d/myterm missing); no forks among those retrieved. For scale, the same day's 1.0 queries returned 4,544 `LICENSE` files, 4,744 README files and 16,032 `LicenseRef-MITNC-1.0` files — totals only, capped at 1,000 returned, not a fresh 1.0 recount. Pull requests applied in the same update: #12 (HLY-0601/mnemo-sonnet-agent, confirmed 1.0, new), #13 (BedtimeNewsStudio/BedtimeNews-Agent, declared → confirmed), #14 (anyone-but-anthropic in related projects). New total: **2,750 indexed (1,669 confirmed, 1,081 declared; 83 MITNC-1.1, 2,667 MITNC-1.0)** — still a documented floor.
+
+Fifth sweep, later on 25 December 2026: code search returned `MITNC-1.1 filename:LICENSE` 86 files, `MITNC-1.1 filename:README` 68, `LicenseRef-MITNC-1.1` 105, `"MIT + No Capture"` 141; `MITNC-1.0 filename:LICENSE` 4,544 files, `filename:README` 5,480, `LicenseRef-MITNC-1.0` 16,032 — each query capped at 1,000 returned, and a different returned window surfaced 330 adopters not in the index (196 confirmed, 134 declared; metadata not retrieved for these rows, shown as “—”). No open pull requests or issues in this repository at sweep time. New total: **3,080 indexed (1,865 confirmed, 1,215 declared; 85 MITNC-1.1 incl. 83 confirmed, 2,995 MITNC-1.0)** — still a documented floor, not a registry total.
 
 ## License of this list
 
