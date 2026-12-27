@@ -3,14 +3,14 @@
  "license": "MITNC-1.0 + MITNC-1.1",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 3080,
-  "confirmed_license_file": 1865,
+  "adopters_indexed": 3081,
+  "confirmed_license_file": 1866,
   "declared": 1215,
   "mention_only_excluded": 149,
   "detail": 25,
   "mitnc_1_1_confirmed": 83,
-  "mitnc_1_0_indexed": 2995,
-  "accounts": 1392,
+  "mitnc_1_0_indexed": 2996,
+  "accounts": 1393,
   "mitnc_1_1_indexed": 85
  },
  "adopters": [
@@ -13728,6 +13728,18 @@
    "evidence": "LICENSE",
    "category": "Other / uncategorised",
    "created_at": "2023-09-10",
+   "license_version": "MITNC-1.0"
+  },
+  {
+   "repo": "Zoybzo/paradesk",
+   "url": "https://github.com/Zoybzo/paradesk",
+   "stars": 0,
+   "description": "Parallel desktop execution engine for multi-agent workflows on macOS (Chrome CDP multi-tab + native ScreenCaptureKit/AX/PID + 50ms micro-timeslicing)",
+   "language": "TypeScript",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-12-26",
    "license_version": "MITNC-1.0"
   },
   {
